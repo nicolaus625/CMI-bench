@@ -24,7 +24,7 @@ import numpy as np
 from sklearn.metrics import roc_auc_score, average_precision_score
 
 from rouge_score import rouge_scorer
-from nltk.translate.bleu_score import sentence_bleu
+from nltk.translate.bleu_score import sentence_bleu, corpus_bleu
 from nltk.translate.meteor_score import meteor_score as meteor_scorer
 from nltk.tokenize import wordpunct_tokenize
 from bert_score import score
@@ -154,76 +154,107 @@ def apply_gte_compat_patches():
         Qwen2Config.rope_theta = property(_get_rope_theta, _set_rope_theta)
 
 
-def extract_int(response: str) -> int:
-    """
-    Extracts an integer from the given response string.
-    Raises an error if more than one integer is found.
-
-    Args:
-        response (str): The input string containing a number.
-
-    Returns:
-        int: The extracted integer.
-
-    Raises:
-        ValueError: If more than one integer is found.
-    """
+def extract_int(response: str) -> float:
+    """The first number between 1 and 9 in the response (the prompt asks for a 1-9
+    rating), or -0.5 when there is none. Decimals are kept: "6.25" is 6.25, not 6,
+    and "0.8" is out of range rather than 8."""
     response = response.replace("1-9 scale", "scale")  # remove scale number
     response = response.replace("from 1 to 9", "scale")  # remove scale number
-    response = re.sub(r'\d-point scale', 'scale', response) # delete r'\d-scale' in the response
-    response = re.sub(r'\d/\d time signature', 'time signature', response) # delete r'\d-scale' in the response
-    response = re.sub(r'\d/\d beat', 'time signature', response) # delete r'\d-scale' in the response
-    response = re.sub(r'Example \d', '', response) # delete r'\d-scale' in the response
-    numbers = re.findall(r'\d+', response)  # Find all sequences of digits
-
-    numbers = [i for i in numbers if 0 < int(i) < 10]  # Filter out numbers outside the range 1-9, such as bpm
+    response = re.sub(r'\d-point scale', 'scale', response)
+    response = re.sub(r'\d/\d time signature', 'time signature', response)
+    response = re.sub(r'\d/\d beat', 'time signature', response)
+    response = re.sub(r'Example \d', '', response)
+    numbers = re.findall(r'\d+(?:\.\d+)?', response)
+    numbers = [float(i) for i in numbers if 1 <= float(i) <= 9]
     if not numbers:
-        # print("No integer found in the response:", response)
-        # raise ValueError("No integer found in the response."
         return -0.5
-    elif len(numbers) > 1:
-        if len(numbers) == 2 and f"{numbers[0]}.{numbers[1]}" in response:  # typical for flamingo
-            return float(f"{numbers[0]}.{numbers[1]}")
-        # eg1, around 8 and 9 -> 8, eg2. 7, becase xxx, so 7 ->7.  eg3. score is 5.2 -> 5
-        if len(numbers) == 2 and numbers[0] == numbers[1]:
-            return int(numbers[0])
-        return int(numbers[-1])
-        # raise ValueError(f"Multiple integers found: {numbers}. Expected only one.")
-    return int(numbers[0])  # Convert the first number to an integer
+    return numbers[0]
 
 
 def _answer_str(value):
     return str(value[0] if isinstance(value, list) else value)
 
 
-def find_labels(response, labels, norm=normalise):
-    """Return the set of class labels mentioned in a response.
+def _fold(text):
+    """Strip diacritics (Arab-Andalusian transliterations) but keep word boundaries."""
+    text = unicodedata.normalize("NFKD", str(text))
+    return "".join(ch for ch in text if not unicodedata.combining(ch))
 
-    Text labels are matched on the normalised response, longest label first, and
-    each match masks its span so a label that is a substring of a longer one
-    (trill / lip_trill / trillo, al-mahzuz / al-mahzuz al-awl) is not also counted.
-    Numeric labels (NSynth pitch) are matched as whole numbers in the raw response,
-    so 60 does not match 160 and "60, 7" does not become 607.
-    """
+
+def _tokens(text, keep_separators=False):
+    tokens = re.findall(r"[a-z0-9]+|[,;.:!?/|()\[\]\n]", _fold(text).lower().replace("'", ""))
+    return tokens if keep_separators else [t for t in tokens if t[0].isalnum()]
+
+
+def _label_key(label):
+    """Canonical form of a label: "hip-hop", "hip hop" and "hiphop" are the same label."""
+    return "".join(_tokens(label))
+
+
+def _label_spans(tokens, label):
+    # token spans whose concatenation spells the label, so "hip-hop", "hip hop" and
+    # "hiphop" all match "hiphop", but "trillo" does not match "trill";
+    # never across punctuation: "pop, rock" is not "poprock"
+    target = _label_key(label)
+    spans = []
+    if not target:
+        return spans
+    label_tokens = _tokens(label, keep_separators=True)
+    if any(not t[0].isalnum() for t in label_tokens):
+        # labels with punctuation of their own, e.g. "tawshit al-mizan ( bi-al-qawli)":
+        # match the exact token sequence, punctuation included
+        n = len(label_tokens)
+        return [(i, i + n - 1, True) for i in range(len(tokens) - n + 1)
+                if tokens[i:i + n] == label_tokens]
+    for i in range(len(tokens)):
+        joined = ""
+        for j in range(i, len(tokens)):
+            if not tokens[j][0].isalnum():
+                break
+            joined += tokens[j]
+            if joined in (target, target + "s", target + "es"):
+                spans.append((i, j, joined == target))
+            if len(joined) >= len(target) + 2:
+                break
+    return spans
+
+
+def matched_labels(response, labels):
+    """Labels mentioned in the response as whole words. A label found only inside a
+    longer matched label ("trill" in "lip_trill", "Guitar" in "Electric-guitar",
+    "qdam" in "zanadani waqdam"), or only as the plural of another label ("vocal" in
+    "vocals" when "vocals" is a label), does not count. (From PR #2.)"""
+    tokens = _tokens(response, keep_separators=True)
+    spans = {label: _label_spans(tokens, label) for label in labels}
     found = set()
-    raw = str(response).lower()
-    text = norm(response)
-    for label in sorted(labels, key=len, reverse=True):
-        if label.isdigit():
-            if re.search(rf"(?<!\d){label}(?!\d)", raw):
+    for label, label_spans in spans.items():
+        for i, j, exact in label_spans:
+            shadowed = any(a <= i and j <= b and (b - a > j - i or (a, b) == (i, j) and other_exact and not exact)
+                           for other, other_spans in spans.items() if other != label
+                           for a, b, other_exact in other_spans)
+            if not shadowed:
                 found.add(label)
-            continue
-        if not label:
-            continue
-        idx = text.find(label)
-        hit = False
-        while idx != -1:
-            hit = True
-            text = text[:idx] + "\0" * len(label) + text[idx + len(label):]
-            idx = text.find(label)
-        if hit:
-            found.add(label)
+                break
     return found
+
+
+def extract_midi_pitch(response):
+    """The single MIDI number in the response, or None if there is none or several.
+    Note names (C4, A#3) and decimals (frequencies) are ignored. (From PR #2.)"""
+    text = re.sub(r"Example \d", " ", str(response))
+    text = re.sub(r"\b[A-Ga-g][#b♯♭]?-?\d+\b", " ", text)
+    text = re.sub(r"\d+\.\d+", " ", text)
+    numbers = {int(n) for n in re.findall(r"\d+", text) if int(n) <= 127}
+    return numbers.pop() if len(numbers) == 1 else None
+
+
+def candidate_labels(result_list, golds):
+    """Gold labels plus every name listed in the instruction, one per canonical key."""
+    labels = {}
+    for label in list(golds) + listed_candidates(result_list[0].get("question")):
+        labels.setdefault(_label_key(label), label)
+    labels.pop("", None)
+    return labels
 
 
 def listed_candidates(question):
@@ -232,58 +263,56 @@ def listed_candidates(question):
     return [c.strip() for c in m.group(1).split(",") if c.strip()] if m else []
 
 
-def exclusive_multiclass_acc(result_list, norm=normalise):
+def exclusive_multiclass_acc(result_list):
     """Correct only when the true class, and no other class, is mentioned.
 
     Every name listed in the instruction counts as a class, not only those that occur
     as answers, so an answer like "zanadani waqdam" is not read as the class "qdam".
+    Numeric classes (NSynth pitch) must be the single MIDI number in the answer.
     """
-    labels = {norm(_answer_str(tmp["correct_answer"])) for tmp in result_list}
-    assert len(labels) == len({_answer_str(tmp["correct_answer"]) for tmp in result_list})
-    labels |= {norm(c) for c in listed_candidates(result_list[0].get("question"))}
-    labels.discard("")
+    golds = [_answer_str(tmp["correct_answer"]) for tmp in result_list]
+    if all(gold.strip().isdigit() for gold in golds):
+        return sum(extract_midi_pitch(tmp["response"]) == int(gold)
+                   for tmp, gold in zip(result_list, golds)) / len(result_list)
+    assert len(set(golds)) == len({_label_key(g) for g in golds})
+    labels = candidate_labels(result_list, golds)
     count = 0.0
-    for tmp in result_list:
-        correct = norm(_answer_str(tmp["correct_answer"]))
-        if find_labels(tmp["response"], labels, norm) == {correct}:
+    for tmp, gold in zip(result_list, golds):
+        found = {_label_key(label) for label in matched_labels(tmp["response"], labels.values())}
+        if found == {_label_key(gold)}:
             count += 1
     return count / len(result_list)
 
 
 def get_multiclass_acc(result_list):
     return exclusive_multiclass_acc(result_list)
-    # elif type(data[0]["correct_answer"]) == int:
-    #     # print(f"{len(answer_list)}-class classification")
-    #     count = 0.0
-    #     for tmp in result_list:
-    #         if extract_int(tmp['response']) == tmp["correct_answer"]:
-    #             count += 1
-    #     return count / len(result_list)
-    
+
+
 def cal_r2(result_list):
     answer_list = [float(tmp["correct_answer"]) for tmp in result_list]
 
     # exception "score is 5 out of 9" -> 5
-    response = [extract_int(re.sub(r'out of 9', '', tmp['response'])) 
+    response = [extract_int(re.sub(r'out of 9', '', tmp['response']))
                 for tmp in result_list]
 
-    response_2 = [x for x in response if x != -0.5]
-    if len(response_2) == 0:
-        response_2 = [0.0]
-    
-    mean = np.mean(response_2)
-    std = np.std(response_2)
+    valid = [x for x in response if x != -0.5]
+    mean = np.mean(valid) if valid else 0.0
+    std = np.std(valid) if valid else 0.0
     if std == 0:
-        normalised_response_3 = [0.0 for _ in response]
+        # no usable spread: predict the gold mean everywhere
+        normalised = [float(np.mean(answer_list))] * len(response)
     else:
-        a = 1 / std
-        b = -mean / std
-
-        response_3 = [mean if x == -0.5 else x for x in response]
-        normalised_response_3 = [(a * x + b) for x in response_3]
+        # Rescale to the gold's mean and spread on this sample, so any increasing
+        # linear map of the gold (a perfect 1-9 answer) scores R2 = 1; the gold
+        # z-scores come from the whole dataset, not the test split. Missing
+        # answers get the mean prediction.
+        a = np.std(answer_list) / std
+        b = np.mean(answer_list) - a * mean
+        normalised = [a * (mean if x == -0.5 else x) + b for x in response]
 
     r2score = R2Score()
-    return r2score(torch.tensor(normalised_response_3), torch.tensor(answer_list))
+    return r2score(torch.tensor(normalised), torch.tensor(answer_list))
+
 
 def safe_macro_roc_auc(y_true, y_pred):
     """Compute macro ROC-AUC over labels that have both classes present."""
@@ -308,37 +337,25 @@ def safe_macro_pr_auc(y_true, y_pred):
 def multi_label_classification(result_list, answer_list): # variable should not be called type otherwise it will override the built-in function
     # Prepare answer_list as a flattened list of all possible answers
     answer_list = sorted([ans.lower().strip() for ans in answer_list])
-        
-    # Initialize a list to hold response vectors
     y_true = []
     y_pred = []
-
     for tmp in result_list:
-        # Normalize responses and answers
-        response = tmp["response"].lower().strip()
-        # if task == "emotion":
-        try:
-            correct_answers = [normalise(ans) for ans in tmp["correct_answer"].split(",")]
-        except:
-            correct_answers = []
-        
-        # Create binary vectors for the true labels and predicted labels
-        true_vector = [1 if answer in correct_answers else 0 for answer in answer_list]
-        pred_vector = [1 if answer in response else 0 for answer in answer_list]
-        
-        y_true.append(true_vector)
-        y_pred.append(pred_vector)
-
+        # exact gold tags; tags named in the response as whole words
+        correct_answers = gold_tags(tmp["correct_answer"])
+        predicted = matched_labels(tmp["response"], answer_list)
+        y_true.append([1 if answer in correct_answers else 0 for answer in answer_list])
+        y_pred.append([1 if answer in predicted else 0 for answer in answer_list])
     y_true = np.array(y_true)
     y_pred = np.array(y_pred)
-    # print(y_true.shape, y_pred.shape)
-    # print(y_true[:7])
+    return safe_macro_roc_auc(y_true, y_pred), safe_macro_pr_auc(y_true, y_pred)
 
-    # Calculate ROC-AUC and PR-AUC for each label
-    roc_auc = safe_macro_roc_auc(y_true, y_pred)
-    pr_auc = safe_macro_pr_auc(y_true, y_pred)
 
-    return roc_auc, pr_auc
+def gold_tags(correct_answer):
+    """The comma-separated gold tags as a set, so that "male" is not read out of
+    "female" or "vocal" out of "no vocal"."""
+    if isinstance(correct_answer, list):
+        correct_answer = ",".join(correct_answer)
+    return {tag.lower().strip() for tag in str(correct_answer).split(",") if tag.strip()}
 
 
 def lyra_label_set(value):
@@ -346,7 +363,7 @@ def lyra_label_set(value):
         values = value
     else:
         values = str(value).split(",")
-    return {normalise(item) for item in values if normalise(item)}
+    return {_label_key(item) for item in values if _label_key(item)}
 
 
 def lyra_multilabel_scores(result_list):
@@ -357,18 +374,19 @@ def lyra_multilabel_scores(result_list):
             for label in lyra_label_set(sample["correct_answer"])
         }
     )
-    # Match against every listed name, longest first (find_labels), so "Electric-guitar"
+    # Match against every listed name as whole words (matched_labels), so "Electric-guitar"
     # is not also read as "Guitar", "East-Crete" as "Crete", or "Napoli" as "Poli", and
     # listed names that never occur in the ground truth still count as false positives.
-    listed = {normalise(c) for c in listed_candidates(result_list[0].get("question"))}
-    answer_list = sorted(set(gt_labels) | listed)
+    labels = candidate_labels(result_list, [])
+    labels.update({key: key for key in gt_labels if key not in labels})
+    answer_list = sorted(labels)
     true_vectors = []
     pred_vectors = []
     exact_matches = []
 
     for sample in result_list:
         correct = lyra_label_set(sample["correct_answer"])
-        predicted = find_labels(sample["response"], answer_list)
+        predicted = {_label_key(label) for label in matched_labels(sample["response"], labels.values())}
 
         true_vectors.append([1 if label in correct else 0 for label in answer_list])
         pred_vectors.append([1 if label in predicted else 0 for label in answer_list])
@@ -435,7 +453,7 @@ def andalusian_normalise(text):
 
 
 def andalusian_multiclass_acc(result_list):
-    return exclusive_multiclass_acc(result_list, norm=andalusian_normalise)
+    return exclusive_multiclass_acc(result_list)
 
 
 def multi_label_bert(result_list, answer_list, task="emotion", embed="bge"): 
@@ -473,10 +491,7 @@ def multi_label_bert(result_list, answer_list, task="emotion", embed="bge"):
     
     for tmp in tqdm(result_list):
         response = tmp["response"].lower().strip()
-        raw_answers = tmp["correct_answer"]
-        if not isinstance(raw_answers, list):
-            raw_answers = str(raw_answers).split(",")
-        correct_answers = {ans.lower().strip() for ans in raw_answers}
+        correct_answers = gold_tags(tmp["correct_answer"])
         
         # Create binary vector for true labels (exact tag match, so "rock" is not
         # a label of "punkrock" and "vocal" is not a label of "no vocals")
@@ -528,6 +543,7 @@ def music_captioning(result_list):
     rouge_score, bleu_score, bleu4_score, meteor_score = 0, 0, 0, 0
     mult_reference = []
     candidates = []
+    ref_tokens, cand_tokens = [], []
     for tmp in result_list:
         cand = tmp["response"]
         ref = tmp["correct_answer"]
@@ -541,6 +557,8 @@ def music_captioning(result_list):
         ref_split = wordpunct_tokenize(ref)
         bleu4_score += sentence_bleu([ref_split], cand_split, weights=(0.0, 0.0, 0.0, 1.0))
         bleu_score += sentence_bleu([ref_split], cand_split)
+        ref_tokens.append([ref_split])
+        cand_tokens.append(cand_split)
         meteor_score += meteor_scorer([ref_split], cand_split)
         # break
     rouge_score, bleu_score, bleu4_score, meteor_score = rouge_score / (len(candidates)), bleu_score / (len(candidates)), bleu4_score / (len(candidates)), meteor_score / (len(candidates))
@@ -548,6 +566,7 @@ def music_captioning(result_list):
     bert_score = R.mean().item()
     print(f"BLEU Score: {bleu_score}")
     print(f"BLEU-4 Score: {bleu4_score}")
+    print(f"Corpus BLEU Score: {corpus_bleu(ref_tokens, cand_tokens)}")
     print(f"METEOR Score: {meteor_score}")
     print(f"ROUGE Score: {rouge_score}")
     print(f"BERT Score: {bert_score}")
@@ -555,29 +574,22 @@ def music_captioning(result_list):
 def key_ensamble_score(result_list):
     def get_pred(tmp):
         classes = """C major, Db major, D major, Eb major, E major, F major, Gb major, G major, Ab major, A major, Bb major, B major, C minor, Db minor, D minor, Eb minor, E minor, F minor, Gb minor, G minor, Ab minor, A minor, Bb minor, B minor""".split(", ")
-        tmp = ''.join([i for i in tmp.lower().replace(" ","") 
+        tmp = ''.join([i for i in tmp.lower().replace(" ", "")
                        if not i.isdigit()])
-        if len(tmp) <=3 and tmp.endswith("m"):
+        tmp = tmp.replace("♯", "#").replace("♭", "b").replace("-", "")
+        tmp = re.sub(r"([a-g])sharp", r"\1#", tmp)
+        tmp = re.sub(r"([a-g])flat", r"\1b", tmp)
+        if len(tmp) <= 3 and tmp.endswith("m"):
             tmp = tmp + "inor"
-        elif len(tmp) <=2:
+        elif len(tmp) <= 2:
             tmp = tmp + "major"
-        map = {
-            "c#": "db",
-            "d#": "eb",
-            "f#": "gb",
-            "g#": "ab",
-            "a#": "bb",
-            "c♯": "db",
-            "d♯": "eb",
-            "f♯": "gb",
-            "g♯": "ab",
-            "a♯": "bb",
-        }
-        tmp = re.sub(r"[acdfg][#♯]", lambda m: map[m.group(0)], tmp)
-        for class_ in classes:
-            if class_.lower().strip().replace(" ","") in tmp:
-                return class_
-        return None
+        sharps = {"c#": "db", "d#": "eb", "f#": "gb", "g#": "ab", "a#": "bb"}
+        # sharps anywhere in the response, not only as its first two characters
+        tmp = re.sub(r"[cdfga]#", lambda m: sharps[m.group(0)], tmp)
+        # the key mentioned first, not the first one in the class list
+        found = [(tmp.find(class_.lower().replace(" ", "")), class_) for class_ in classes]
+        found = [(pos, class_) for pos, class_ in found if pos >= 0]
+        return min(found)[1] if found else None
     score_list = []
     for tmp in result_list:
         try:
@@ -595,21 +607,15 @@ def beat_tracking(result_list, task="beat_tracking"):
     def get_beat(beats):
         if type(beats) == list:
             beats = beats[0]
-        # print(beats, 
-        #       "\n",
-        #       beats.split("s")[:-1])
         tmp = []
-        for i in beats.split(","):
-            i = i.strip().replace("s", "")
-            if len(i) > 0 and i[0].isdigit():
-                if ":" not in i:
-                    tmp.append(float(i.replace(",", "").strip()))
-                elif i.split(":")[1] != "":
-                    tmp.append(int(i.split(":")[0]) * 60 + float(i.split(":")[1]))
+        # one unparseable token (e.g. "[0.5", "1.0]" or a trailing "9.71s.") used to
+        # zero the whole item (from PR #2)
+        for i in re.split(r"[,;\s\[\]()]+", str(beats)):
+            match = re.fullmatch(r"(?:(\d+):)?(\d+(?:\.\d+)?)(?:s+|sec|secs|seconds)?\.?", i.strip())
+            if match:
+                tmp.append(int(match.group(1) or 0) * 60 + float(match.group(2)))
         tmp.sort()
-        return np.array(
-                tmp
-        )
+        return np.array(tmp)
     results = []
     # f1_measure = np.mean([
     #     mir_eval.beat.f_measure(get_beat(tmp["correct_answer"]), 
@@ -712,13 +718,15 @@ def process_midi_sequence(input_string):
     
     input_string = input_string.replace("♯","#")
     input_string = input_string.replace("♭","b")
+    input_string = input_string.strip()
     if len(input_string) < 2:
         return None, None
         # raise ValueError("Empty input string")
     input_string = input_string[:-1] if input_string[-2]=="]" else input_string  #punctuation after "[]"
+    # literal_eval: never execute model output
     try:
-        midi_sequence = eval(input_string)
-    except (SyntaxError, NameError, TypeError) as e:
+        midi_sequence = ast.literal_eval(input_string)
+    except (SyntaxError, ValueError, TypeError, MemoryError, RecursionError) as e:
         if 'unterminated string literal' in str(e):
             last_paren = input_string.rfind(')')
             start_paren = input_string.find('[', 0, last_paren)
@@ -726,13 +734,13 @@ def process_midi_sequence(input_string):
                 return None, None
             fixed_string = input_string[start_paren:last_paren] + ")]"
             try:
-                midi_sequence = eval(fixed_string)
-            except Exception as inner_e:
+                midi_sequence = ast.literal_eval(fixed_string)
+            except Exception:
                 return None, None
         elif "'[' was never closed" in str(e):
             try:
-                midi_sequence = eval( input_string + "]")
-            except Exception as inner_e:
+                midi_sequence = ast.literal_eval(input_string + "]")
+            except Exception:
                 return None, None
         else:
             # input_str = '[(0.52, ), (0.67, 德音), (0.83, 음7), (1.00, C♯6), (1.14, D7), (1.30, F7)]'
@@ -748,14 +756,14 @@ def process_midi_sequence(input_string):
         # raise ValueError("Invalid format after eval")
     
     for idx, item in enumerate(midi_sequence):
-        if isinstance(item[0], float):
+        if isinstance(item[0], (int, float)):
             continue
         # exception:2:43, '0.00'
-        if item[0].startswith("\'") and item[0].endswith("\'"):
-            midi_sequence[idx] = item = (item[0][1:-1], item[1])
-        if ":" in str(item[0]):
+        time_str = str(item[0]).strip().strip("\'\"")
+        midi_sequence[idx] = (time_str, item[1])
+        if ":" in time_str:
             try:
-                midi_sequence[idx] = (float(item[0].split(":")[1]) + float(item[0].split(":")[0]) * 60, item[1])
+                midi_sequence[idx] = (float(time_str.split(":")[1]) + float(time_str.split(":")[0]) * 60, item[1])
             except:
                 # print(midi_sequence)  "time:"
                 return None, None
@@ -783,21 +791,20 @@ def process_midi_sequence(input_string):
 
     # Step 4: Convert note names to MIDI numbers
     for i, note in enumerate(midi_array[:, 1]):
-        if note != '':  # If it's a note name, convert it
-            if isinstance(note, str):  # If it's a note name, convert it
+        if isinstance(note, str):  # If it's a note name, convert it
+            note = note.strip()
+            try:
+                note = float(note)
+            except ValueError:
                 try:
-                    midi_array[i, 1] = float(midi_array[i, 1])
-                except:
-                    try:
-                        midi_array[i, 1] = pretty_midi.note_name_to_number(note)
-                        # raise ValueError(f"Invalid MIDI note name '{note}': {e}")
-                    except:  # note might be a string with Chinese characters which is not a midi name
-                        midi_array[i, 1] = 0
-            # MIDI number <= 0 means silence (the MedleyDB references use 0 for
-            # unvoiced frames); mir_eval needs 0 Hz there, not note 0 = 8.18 Hz.
-            midi_array[i, 1] = pretty_midi.note_number_to_hz(midi_array[i, 1]) if float(midi_array[i, 1]) > 0 else 0.0
-        else:  # 0Hz, not midi_num=0
-            midi_array[i, 1] = 0.0
+                    note = pretty_midi.note_name_to_number(note)
+                except:  # '' or a string with Chinese characters which is not a midi name
+                    note = 0
+        if not isinstance(note, (int, float)):
+            note = 0
+        # MIDI 0 marks unvoiced frames in the gold annotation: 0 Hz, not
+        # note_number_to_hz(0) = 8.18 Hz, which mir_eval would count as voiced
+        midi_array[i, 1] = pretty_midi.note_number_to_hz(note) if note > 0 else 0.0
 
     # Convert dtype to float after processing
     midi_array = midi_array.astype(float)
@@ -874,26 +881,25 @@ def convert_to_frame_labels(events, sr=100):
             str(events),
         )
         events = list(dicts) if dicts else [('0','10','No Tech')]
-    if len(events) == 0:
-        events = [('0','10','No Tech')]
-    if isinstance(events, list) and isinstance(events[0], dict):
-        events = [(float(e['start']), float(e['end']), e['technique']) for e in events]
-    elif isinstance(events, list) and all(isinstance(e, tuple) and len(e) == 3 for e in events):
+    parsed = []
+    for e in events:
         try:
-            events = [(float(e[0]), float(e[1]), str(e[2])) for e in events if e[0][0].isdigit()]
-            events = [(0,10,'No Tech')] if len(events)==0 else events
-        except:
-            events = [(0,10,'No Tech')]
-    try:
-        events = [(start %10, (end -1e-4) %10 + 1e-4, normalise(label)) for start, end, label in events]
-    except:
-        events = [(0,10,'notech')]
+            parsed.append((float(e[0]), float(e[1]), normalise(str(e[2]))))
+        except (IndexError, TypeError, ValueError):
+            continue
+    # Times may be absolute (a clip covers [10k, 10k + 10)) or relative to the clip.
+    # Keep each event's duration and cut it at the clip end, instead of wrapping its
+    # end time, which dropped events running past the clip end (from PR #2).
+    events = []
+    for event_start, event_end, label in parsed:
+        if label not in CLASSES or event_end <= event_start:
+            continue  # "No Tech", or a technique outside the list
+        clip_start = event_start % 10
+        events.append((clip_start, min(clip_start + event_end - event_start, 10), label))
 
     max_time = 10 #max(float(event[1]) for event in events) if events else 0
     num_frames = int(np.ceil(max_time * sr))
     frame_labels = np.zeros((num_frames, len(CLASSES)))
-    if len(events) == 1 and normalise(events[0][-1]) == "notech":
-        return frame_labels
     
     for event in events:
         start_frame = int(float(event[0]) * sr)
@@ -944,6 +950,8 @@ def calculate_frame_f1(result_list, sr=100):
     # Macro-F1 calculation
     class_f1 = []
     for i in range(len(CLASSES)):
+        if tp_per_class[i] + fp_per_class[i] + fn_per_class[i] == 0:
+            continue  # absent from both gold and prediction (no Plucks in the test split): F1 undefined
         precision = tp_per_class[i] / (tp_per_class[i] + fp_per_class[i]) if (tp_per_class[i] + fp_per_class[i]) > 0 else 0
         recall = tp_per_class[i] / (tp_per_class[i] + fn_per_class[i]) if (tp_per_class[i] + fn_per_class[i]) > 0 else 0
         f1 = 2 * precision * recall / (precision + recall) if (precision + recall) > 0 else 0
@@ -1290,8 +1298,13 @@ def find_result_files(model, task):
 
 
 def load_result_file(result_path):
+    # model/infer.py writes one JSON list despite the .jsonl suffix; accept JSON lines too
     with open(result_path, "r", encoding="utf-8") as handle:
-        data = json.load(handle)
+        text = handle.read()
+    try:
+        data = json.loads(text)
+    except json.JSONDecodeError:
+        data = [json.loads(line) for line in text.splitlines() if line.strip()]
     for sample in data:
         if "response" in sample:
             sample["response"] = clean_response(sample["response"])
