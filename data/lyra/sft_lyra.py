@@ -76,6 +76,7 @@ def format_instruction(task_name, labels):
         "Select all applicable names from the following list:\n"
         f"{', '.join(labels)}.\n"
         "Return only the selected names separated by commas. No explanation."
+        + ("\nIf no place applies, return none." if task_name == "Lyra_place" else "")
     )
 
 

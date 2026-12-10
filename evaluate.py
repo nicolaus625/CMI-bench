@@ -67,6 +67,28 @@ def resolve_hf_model(local_dir_name, repo_id):
     return repo_id
 
 
+def apply_bert_score_compat_patches():
+    # bert_score encodes an empty response with
+    # tokenizer.build_inputs_with_special_tokens([]), which transformers 5 removed.
+    # tokenizer("") yields the same special-token-only ids ([CLS, SEP] / <s></s>).
+    import bert_score.utils as bert_score_utils
+
+    original_sent_encode = bert_score_utils.sent_encode
+    if getattr(original_sent_encode, "_cmi_patched", False):
+        return
+
+    def sent_encode(tokenizer, sent):
+        if sent.strip() == "" and not hasattr(tokenizer, "build_inputs_with_special_tokens"):
+            return tokenizer("", add_special_tokens=True)["input_ids"]
+        return original_sent_encode(tokenizer, sent)
+
+    sent_encode._cmi_patched = True
+    bert_score_utils.sent_encode = sent_encode
+
+
+apply_bert_score_compat_patches()
+
+
 def apply_gte_compat_patches():
     # The installed flash-attn extension was built against an older torch ABI.
     # GTE-Qwen2 can run without it, so keep evaluation on the SDPA/eager path.
@@ -107,6 +129,30 @@ def apply_gte_compat_patches():
     if not hasattr(DynamicCache, "get_usable_length"):
         DynamicCache.get_usable_length = Cache.get_usable_length
 
+    # transformers 5 moves rope_theta from the config into config.rope_parameters;
+    # the GTE-Qwen2 remote code still reads config.rope_theta.
+    try:
+        import transformers
+        from transformers import Qwen2Config
+    except Exception:
+        return
+
+    if int(transformers.__version__.split(".")[0]) >= 5 and "rope_theta" not in vars(Qwen2Config):
+        def _get_rope_theta(self):
+            # AttributeError (not KeyError) keeps getattr(config, "rope_theta", default)
+            # working while the config is still being initialised.
+            try:
+                return self.rope_parameters["rope_theta"]
+            except (AttributeError, KeyError, TypeError):
+                raise AttributeError("rope_theta")
+
+        def _set_rope_theta(self, value):
+            if getattr(self, "rope_parameters", None) is None:
+                self.rope_parameters = {"rope_type": "default"}
+            self.rope_parameters["rope_theta"] = value
+
+        Qwen2Config.rope_theta = property(_get_rope_theta, _set_rope_theta)
+
 
 def extract_int(response: str) -> int:
     """
@@ -146,26 +192,66 @@ def extract_int(response: str) -> int:
     return int(numbers[0])  # Convert the first number to an integer
 
 
-def get_multiclass_acc(result_list):
-    if type(result_list[0]["correct_answer"]) == list:
-        answer_list  = set(tmp["correct_answer"][0] for tmp in result_list)
-    else:
-        answer_list = set(str(tmp["correct_answer"]) for tmp in result_list)
-    # if type(data[0]["correct_answer"]) == str:
-    length = len(set(answer_list))
-    answer_list = [normalise(answer) for answer in answer_list]
-    assert length == len(set(answer_list))
-        
-    # print(f"{len(answer_list)}-class classification")
+def _answer_str(value):
+    return str(value[0] if isinstance(value, list) else value)
+
+
+def find_labels(response, labels, norm=normalise):
+    """Return the set of class labels mentioned in a response.
+
+    Text labels are matched on the normalised response, longest label first, and
+    each match masks its span so a label that is a substring of a longer one
+    (trill / lip_trill / trillo, al-mahzuz / al-mahzuz al-awl) is not also counted.
+    Numeric labels (NSynth pitch) are matched as whole numbers in the raw response,
+    so 60 does not match 160 and "60, 7" does not become 607.
+    """
+    found = set()
+    raw = str(response).lower()
+    text = norm(response)
+    for label in sorted(labels, key=len, reverse=True):
+        if label.isdigit():
+            if re.search(rf"(?<!\d){label}(?!\d)", raw):
+                found.add(label)
+            continue
+        if not label:
+            continue
+        idx = text.find(label)
+        hit = False
+        while idx != -1:
+            hit = True
+            text = text[:idx] + "\0" * len(label) + text[idx + len(label):]
+            idx = text.find(label)
+        if hit:
+            found.add(label)
+    return found
+
+
+def listed_candidates(question):
+    """Candidate names listed in a task instruction ("...following list:\n a, b, c.\n")."""
+    m = re.search(r"following list:\s*\n(?:[A-Za-z ]+: )?(.+?)\.\s*(?:\n|$)", str(question or ""), re.S)
+    return [c.strip() for c in m.group(1).split(",") if c.strip()] if m else []
+
+
+def exclusive_multiclass_acc(result_list, norm=normalise):
+    """Correct only when the true class, and no other class, is mentioned.
+
+    Every name listed in the instruction counts as a class, not only those that occur
+    as answers, so an answer like "zanadani waqdam" is not read as the class "qdam".
+    """
+    labels = {norm(_answer_str(tmp["correct_answer"])) for tmp in result_list}
+    assert len(labels) == len({_answer_str(tmp["correct_answer"]) for tmp in result_list})
+    labels |= {norm(c) for c in listed_candidates(result_list[0].get("question"))}
+    labels.discard("")
     count = 0.0
     for tmp in result_list:
-        reponse = normalise(tmp["response"])
-        correct_answer = str(tmp["correct_answer"])
-        if normalise(correct_answer) in reponse:
-            # Ensure no other answer is in the response
-            if all(answer not in reponse for answer in answer_list if answer != normalise(correct_answer)):
-                count += 1
+        correct = norm(_answer_str(tmp["correct_answer"]))
+        if find_labels(tmp["response"], labels, norm) == {correct}:
+            count += 1
     return count / len(result_list)
+
+
+def get_multiclass_acc(result_list):
+    return exclusive_multiclass_acc(result_list)
     # elif type(data[0]["correct_answer"]) == int:
     #     # print(f"{len(answer_list)}-class classification")
     #     count = 0.0
@@ -209,6 +295,16 @@ def safe_macro_roc_auc(y_true, y_pred):
         scores.append(roc_auc_score(label_true, y_pred[:, label_idx]))
     return float(np.mean(scores)) if scores else float("nan")
 
+def safe_macro_pr_auc(y_true, y_pred):
+    """Macro PR-AUC over the same labels safe_macro_roc_auc uses (both classes present)."""
+    scores = []
+    for label_idx in range(y_true.shape[1]):
+        label_true = y_true[:, label_idx]
+        if np.unique(label_true).size < 2:
+            continue
+        scores.append(average_precision_score(label_true, y_pred[:, label_idx]))
+    return float(np.mean(scores)) if scores else float("nan")
+
 def multi_label_classification(result_list, answer_list): # variable should not be called type otherwise it will override the built-in function
     # Prepare answer_list as a flattened list of all possible answers
     answer_list = sorted([ans.lower().strip() for ans in answer_list])
@@ -240,7 +336,7 @@ def multi_label_classification(result_list, answer_list): # variable should not 
 
     # Calculate ROC-AUC and PR-AUC for each label
     roc_auc = safe_macro_roc_auc(y_true, y_pred)
-    pr_auc = average_precision_score(y_true, y_pred, average='macro')
+    pr_auc = safe_macro_pr_auc(y_true, y_pred)
 
     return roc_auc, pr_auc
 
@@ -254,21 +350,25 @@ def lyra_label_set(value):
 
 
 def lyra_multilabel_scores(result_list):
-    answer_list = sorted(
+    gt_labels = sorted(
         {
             label
             for sample in result_list
             for label in lyra_label_set(sample["correct_answer"])
         }
     )
+    # Match against every listed name, longest first (find_labels), so "Electric-guitar"
+    # is not also read as "Guitar", "East-Crete" as "Crete", or "Napoli" as "Poli", and
+    # listed names that never occur in the ground truth still count as false positives.
+    listed = {normalise(c) for c in listed_candidates(result_list[0].get("question"))}
+    answer_list = sorted(set(gt_labels) | listed)
     true_vectors = []
     pred_vectors = []
     exact_matches = []
 
     for sample in result_list:
-        response = normalise(sample["response"])
         correct = lyra_label_set(sample["correct_answer"])
-        predicted = {label for label in answer_list if label in response}
+        predicted = find_labels(sample["response"], answer_list)
 
         true_vectors.append([1 if label in correct else 0 for label in answer_list])
         pred_vectors.append([1 if label in predicted else 0 for label in answer_list])
@@ -282,8 +382,9 @@ def lyra_multilabel_scores(result_list):
     fn = np.logical_and(y_true == 1, y_pred == 0).sum()
     micro_f1 = 0.0 if 2 * tp + fp + fn == 0 else (2 * tp) / (2 * tp + fp + fn)
 
+    # Macro F1 over the labels that occur in the ground truth (as before).
     per_label_f1 = []
-    for idx in range(len(answer_list)):
+    for idx in [answer_list.index(label) for label in gt_labels]:
         label_tp = np.logical_and(y_true[:, idx] == 1, y_pred[:, idx] == 1).sum()
         label_fp = np.logical_and(y_true[:, idx] == 0, y_pred[:, idx] == 1).sum()
         label_fn = np.logical_and(y_true[:, idx] == 1, y_pred[:, idx] == 0).sum()
@@ -294,19 +395,20 @@ def lyra_multilabel_scores(result_list):
         "micro_f1": micro_f1,
         "macro_f1": float(np.mean(per_label_f1)) if per_label_f1 else 0.0,
         "exact_match": float(np.mean(exact_matches)) if exact_matches else 0.0,
-        "num_labels": len(answer_list),
+        "num_labels": len(gt_labels),
     }
 
 
 def lyra_dance_acc(result_list):
     correct = 0
     for sample in result_list:
-        response = normalise(sample["response"])
+        words = set(re.findall(r"[a-z]+", str(sample["response"]).lower()))
         answer = normalise(sample["correct_answer"])
+        said_yes, said_no = "yes" in words, "no" in words
         if answer == "yes":
-            predicted = "yes" in response and "no" not in response
+            predicted = said_yes and not said_no
         else:
-            predicted = "no" in response and "yes" not in response
+            predicted = said_no and not said_yes
         correct += int(predicted)
     return correct / len(result_list)
 
@@ -333,13 +435,7 @@ def andalusian_normalise(text):
 
 
 def andalusian_multiclass_acc(result_list):
-    count = 0
-    for sample in result_list:
-        response = andalusian_normalise(sample["response"])
-        correct = andalusian_normalise(sample["correct_answer"])
-        if correct and correct in response:
-            count += 1
-    return count / len(result_list)
+    return exclusive_multiclass_acc(result_list, norm=andalusian_normalise)
 
 
 def multi_label_bert(result_list, answer_list, task="emotion", embed="bge"): 
@@ -377,9 +473,13 @@ def multi_label_bert(result_list, answer_list, task="emotion", embed="bge"):
     
     for tmp in tqdm(result_list):
         response = tmp["response"].lower().strip()
-        correct_answers = tmp["correct_answer"].lower().strip()
+        raw_answers = tmp["correct_answer"]
+        if not isinstance(raw_answers, list):
+            raw_answers = str(raw_answers).split(",")
+        correct_answers = {ans.lower().strip() for ans in raw_answers}
         
-        # Create binary vector for true labels
+        # Create binary vector for true labels (exact tag match, so "rock" is not
+        # a label of "punkrock" and "vocal" is not a label of "no vocals")
         true_vector = [1 if answer in correct_answers else 0 for answer in answer_list]
         y_true.append(true_vector)
         
@@ -414,7 +514,7 @@ def multi_label_bert(result_list, answer_list, task="emotion", embed="bge"):
     
     # Compute standard ROC-AUC and PR-AUC
     roc_auc = safe_macro_roc_auc(y_true, y_pred)
-    pr_auc = average_precision_score(y_true, y_pred, average='macro')
+    pr_auc = safe_macro_pr_auc(y_true, y_pred)
     
     return {
         "ROC-AUC": roc_auc, 
@@ -436,11 +536,11 @@ def music_captioning(result_list):
         # print("ref",  ref)
         # print("cand", cand)
     
-        rouge_score += scorer.score(ref, cand)['rougeL'].recall
+        rouge_score += scorer.score(ref, cand)['rougeL'].fmeasure
         cand_split = wordpunct_tokenize(cand)
         ref_split = wordpunct_tokenize(ref)
-        bleu4_score += sentence_bleu([ref], cand, weights=(0.0, 0.0, 0.0, 1.0))
-        bleu_score += sentence_bleu([ref], cand)
+        bleu4_score += sentence_bleu([ref_split], cand_split, weights=(0.0, 0.0, 0.0, 1.0))
+        bleu_score += sentence_bleu([ref_split], cand_split)
         meteor_score += meteor_scorer([ref_split], cand_split)
         # break
     rouge_score, bleu_score, bleu4_score, meteor_score = rouge_score / (len(candidates)), bleu_score / (len(candidates)), bleu4_score / (len(candidates)), meteor_score / (len(candidates))
@@ -473,8 +573,7 @@ def key_ensamble_score(result_list):
             "g♯": "ab",
             "a♯": "bb",
         }
-        if tmp[1] in ["♯", "#"]:
-            tmp = map[tmp[:2]] + tmp[2:]
+        tmp = re.sub(r"[acdfg][#♯]", lambda m: map[m.group(0)], tmp)
         for class_ in classes:
             if class_.lower().strip().replace(" ","") in tmp:
                 return class_
@@ -653,7 +752,7 @@ def process_midi_sequence(input_string):
             continue
         # exception:2:43, '0.00'
         if item[0].startswith("\'") and item[0].endswith("\'"):
-            midi_sequence[idx] = (item[1:-1], item[1])
+            midi_sequence[idx] = item = (item[0][1:-1], item[1])
         if ":" in str(item[0]):
             try:
                 midi_sequence[idx] = (float(item[0].split(":")[1]) + float(item[0].split(":")[0]) * 60, item[1])
@@ -694,7 +793,9 @@ def process_midi_sequence(input_string):
                         # raise ValueError(f"Invalid MIDI note name '{note}': {e}")
                     except:  # note might be a string with Chinese characters which is not a midi name
                         midi_array[i, 1] = 0
-            midi_array[i, 1] = pretty_midi.note_number_to_hz(midi_array[i, 1])
+            # MIDI number <= 0 means silence (the MedleyDB references use 0 for
+            # unvoiced frames); mir_eval needs 0 Hz there, not note 0 = 8.18 Hz.
+            midi_array[i, 1] = pretty_midi.note_number_to_hz(midi_array[i, 1]) if float(midi_array[i, 1]) > 0 else 0.0
         else:  # 0Hz, not midi_num=0
             midi_array[i, 1] = 0.0
 
@@ -728,12 +829,18 @@ def melody_evaluation(result_list):
             continue
         
         try:
+            # The prediction is a list of change points: each tuple holds until the
+            # next one (MIDI 0 = silence). Expand it as a step function onto the
+            # reference time grid, so mir_eval does not glide linearly between notes.
+            # Frames before the first predicted tuple count as silence.
+            idx = np.searchsorted(response_time, correct_time, side="right") - 1
+            step_freq = np.where(idx >= 0, response_freq[np.clip(idx, 0, None)], 0.0)
             overall_accuracy.append(
-                mir_eval.melody.evaluate(correct_time, correct_freq, 
-                                        response_time, response_freq)['Overall Accuracy']
+                mir_eval.melody.evaluate(correct_time, correct_freq,
+                                        correct_time, step_freq)['Overall Accuracy']
             )
-        except:
-            print(tmp)
+        except Exception:
+            overall_accuracy.append(0)
 
     return np.mean(overall_accuracy)
 
@@ -753,18 +860,20 @@ def convert_to_frame_labels(events, sr=100):
     Returns:
         frame_labels: np.ndarray of shape (num_frames, num_classes)
     """
-    start, end = events.find('['), events.find(')')
-    if start == -1 or start >= end:
-        events = [('0','10','No Tech')]
+    # Extract every (start, end, technique) tuple; tolerant of quoting and of
+    # malformed brackets such as "[('0.0', '10.0', 'No Tech']".
+    tuples = re.findall(
+        r"\(\s*['\"]?\s*(\d+(?:\.\d+)?)\s*['\"]?\s*,\s*['\"]?\s*(\d+(?:\.\d+)?)\s*['\"]?\s*,\s*['\"]?([^'\"()\[\]]+?)['\"]?\s*[)\]]",
+        str(events),
+    )
+    if tuples:
+        events = [(s, e, label.strip()) for s, e, label in tuples]
     else:
-        # should only have one "]" if following instruction
-        try:
-            events_string = events[start:end ] + ")]"
-            if events_string.startswith("[\"["):
-                events_string = events_string[2:]
-            events = eval(events_string)
-        except:
-            events = [('0','10','No Tech')]
+        dicts = re.findall(
+            r"['\"]start['\"]\s*:\s*['\"]?(\d+(?:\.\d+)?)['\"]?\s*,\s*['\"]end['\"]\s*:\s*['\"]?(\d+(?:\.\d+)?)['\"]?\s*,\s*['\"]technique['\"]\s*:\s*['\"]([^'\"]+)['\"]",
+            str(events),
+        )
+        events = list(dicts) if dicts else [('0','10','No Tech')]
     if len(events) == 0:
         events = [('0','10','No Tech')]
     if isinstance(events, list) and isinstance(events[0], dict):
@@ -1237,8 +1346,8 @@ def evaluate_data(model, task, data):
         print(f"{model}_{task} WER: {wer*100:.2f}")
         print(f"{model}_{task} CER: {cer*100:.2f}")
     elif task == "Guzheng_Tech":
-        marco_f1, micro_f1 = calculate_frame_f1(data)
-        print(f"{model}_{task} Marco F1: {marco_f1*100:.2f}")
+        micro_f1, macro_f1 = calculate_frame_f1(data)
+        print(f"{model}_{task} Macro F1: {macro_f1*100:.2f}")
         print(f"{model}_{task} Micro F1: {micro_f1*100:.2f}")
     elif task == "MedleyDB":
         accuracy = melody_evaluation(data)

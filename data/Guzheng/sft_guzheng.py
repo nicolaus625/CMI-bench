@@ -80,14 +80,8 @@ for split in ["train", "validation", "test"]: #
             new_ann = times_labels[indices]
             data_samples.append({
                 "instruction": # f"Please detect the timestep of Guzheng (Chinese Kyoto) techniques of the audio. Such techniques includes:{classes}. The output format should be a list of (start timestep, end time, technique) tuples.",
-                """Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.
-
-The output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique). If no technique is detected, return [('start_time', 'end_time', 'No Tech')].
-
-Example 1:
-\"[('5.5035', '6.0724', 'Upward Portamento'), ('7.0708', '8.0809', 'Upward Portamento'), ('9.6947', '10.0', 'Upward Portamento')]\"
-Example 2:
-\"[('0.0', '10.0', 'No Tech')]\" """,
+                # No concrete examples: models copied the example timestamps.
+                'Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. "[(\'<start_1>\', \'<end_1>\', \'<technique_1>\'), (\'<start_2>\', \'<end_2>\', \'<technique_2>\'), ...]". If no technique is detected, return [(\'start_time\', \'end_time\', \'No Tech\')].',
                 "input": f"<|SOA|><AUDIO><|EOA|>",
                 "output": tensor_to_tuple_string(new_ann),
                 "uuid": "",

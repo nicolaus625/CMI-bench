@@ -11,7 +11,9 @@ def quantise(beats):
 
 def get_sample(excerpt_path, beats, split="train", key="gtzan", type_="beat"):
     data_sample = {
-        "instruction": f"Identify and list the timestamps of all {type_}s in this audio track. Use the format of `0.0s,0.54s,1.0ss, ...`",
+        "instruction": (f"Identify and list the timestamps of all {type_}s in this audio track. "
+                        "Return the timestamps in seconds, in increasing order, separated by commas, each followed by the letter s, "
+                        "i.e. `<time_1>s,<time_2>s,<time_3>s,...`"),
         "input": f"<|SOA|><AUDIO><|EOA|>",
         "output": ",".join([f"{b}s" for b in beats]),
         "uuid": "",

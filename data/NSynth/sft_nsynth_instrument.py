@@ -4,7 +4,8 @@ import json
 import tqdm
 
 
-classes = "bass, brass, flute, guitar, keyboard, mallet, organ, reed, string, synth_lead, vocal"
+# NSynth instrument families present in nsynth-test (synth_lead has no test samples)
+classes = "bass, brass, flute, guitar, keyboard, mallet, organ, reed, string, vocal"
 
 data_samples = []
 
@@ -17,15 +18,12 @@ for split in ["test"]:
     for i in tqdm.tqdm(range(length), desc=f"Processing {split}"):
         audio_path = metadata[i][0]
         data_samples.append({
-            "instruction": #f"What is the instrument of given audio. Please choose from {classes}",
-            """Identify the primary instrument in the given audio. You must choose exactly one instrument from the following list:
-Instruments: piano, guitar, violin, cello, trumpet, saxophone, flute, clarinet, drum, bass.
+            # The candidate list must match the NSynth instrument families used as labels;
+            # an earlier version listed piano/violin/cello/... which are not NSynth classes.
+            "instruction": f"""Identify the primary instrument family in the given audio. You must choose exactly one instrument family from the following list:
+Instruments: {classes}.
 
-Your response should contain only the selected instrument.
-
-Example 1: violin
-Example 2: trumpet
-Example 3: drum""",
+Your response should contain only the selected instrument family.""",
             "input": "<|SOA|><AUDIO><|EOA|>",
             "output": metadata[i][1],
             "uuid": "",
