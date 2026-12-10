@@ -3,6 +3,10 @@ import torch
 import tqdm
 import json
 
+# Change-point format: one tuple per note onset / silence onset, MIDI 0 = silence.
+# evaluate.py holds each tuple until the next one (step function).
+INSTRUCTION = "Transcribe the main melody of the given audio as a sequence of (time, MIDI number) tuples, where time is in seconds from the start of the given audio and MIDI number is an integer pitch. Only output a tuple when the melody changes: at the start of every new note, and at the start of every silent segment (where there is no melody). Use MIDI number 0 to indicate silence. Each tuple holds until the next tuple.\n\nYour response should contain only a Python list of tuples, i.e. [(<time_1>, <midi_1>), (<time_2>, <midi_2>), ...]"
+
 DATA_SPLIT ={
     "train": [
         "AimeeNorwich_Child",
@@ -175,7 +179,7 @@ for split in ["test"]:
         ).T  # shape (#intervals ?, times TF inside the intervals or not )
         for offset, label_interval in zip(time_offsets, label_invervals):
             data_samples.append({
-                "instruction": "please estimate the pitch sequnnce in MIDI number with the timestep of the given audio. The output format should be a list of (float:time (second), int:MIDI number) tuples.",
+                "instruction": INSTRUCTION,
                 "input": f"<|SOA|><AUDIO><|EOA|>",
                 "output": tensor_to_tuple_string(times_labels[label_interval]),
                 "uuid": "",

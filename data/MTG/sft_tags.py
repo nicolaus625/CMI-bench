@@ -19,7 +19,7 @@ def get_top50tags(_="test"):
                     audio_path = audio_path[:-4] + ".low.mp3"
                                     
                     data_sample = {
-                        "instruction": "Please provide the music tags of given audio? This may include but not limited to instruments, emotions and genres",
+                        "instruction": "Please provide the music tags of the given audio. This may include but is not limited to instruments, emotions and genres.",
                         "input": f"<|SOA|><AUDIO><|EOA|>",
                         "output": ", ".join(sorted([top50tags.split("---")[-1] for top50tags in top50tagss])),
                         "uuid": "",
