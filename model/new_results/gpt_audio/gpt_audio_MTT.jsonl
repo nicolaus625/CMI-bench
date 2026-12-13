@@ -1,0 +1,3002 @@
+[
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"ambient\", \"mood\": \"dark, suspenseful\", \"instruments\": \"synthesizer, electronic\", \"setting\": \"cinematic, background\"}",
+        "correct_answer": "slow, ambient, quiet",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/dac_crowell-within_this_space-03-cantillation-1074-1103.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Poison\", \"artist\": \"Bell Biv DeVoe\"}",
+        "correct_answer": "beat, vocals, man, country",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/tom_paul-there_is_no_map-13-take_a_ride_with_me-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "The music appears to be classical vocal music, possibly a German art song or a piece in a classical operatic style. The tags might include:\n\n- Classical\n- Vocal\n- Opera or Lied (depending on the context)\n- German\n- Romantic or Classical Era\n\nWithout more details, these general tags should help categorize it.",
+        "correct_answer": "opera, woman, voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/american_bach_soloists-j_s__bach_solo_cantatas-02-bwv54__ii_recitative-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"World Music\", \"mood\": \"Joyful\", \"language\": \"Tibetan\"}",
+        "correct_answer": "vocals",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/shiva_in_exile-ethnic-05-floating-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"song_url\": \"request_from_user\"}",
+        "correct_answer": "slow, ambient, no vocal, soft",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/dac_crowell-within_this_space-02-within_this_space-697-726.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Für Elise\", \"composer\": \"Ludwig van Beethoven\", \"genre\": \"Classical\", \"period\": \"Romantic\"}",
+        "correct_answer": "classical, strings, piano, harpsichord, classic, harp",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/katherine_roberts_perl-j_s__bach_french_suites-10-suite_no_2_in_c_minor_bwv_813_sarabande-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"artist\": \"Tracy Chapman\", \"genre\": \"Folk\", \"mood\": \"Reflective\", \"instrumentation\": \"Acoustic guitar\", \"era\": \"1980s\"}",
+        "correct_answer": "guitar, strings",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/heavy_mellow-acoustic_abstracts-09-long_ago_and_far_away-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"punk rock\", \"alternative\", \"garage rock\", \"energetic\", \"raw\", \"90s\"]}",
+        "correct_answer": "guitar, rock, fast, beat, male, singing, vocals, metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/jackalopes-jacksploitation-10-i_wanna_beer_sandwich-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"error\": \"I can't identify speakers or provide tags from voice samples.\"}",
+        "correct_answer": "techno, drums, electronic, fast, beat, synth, no vocal, dance, beats",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/kenji_williams-faces_of_epiphany-07-tokyo_story-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Für Elise\", \"artist\": \"Ludwig van Beethoven\", \"genre\": \"Classical\"}",
+        "correct_answer": "fast, piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/ehren_starks-lines_build_walls-04-paper_lights-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"tag_music\", \"args\": {\"audio_clip_url\": \"uploaded_audio_sample_url\"}}",
+        "correct_answer": "slow, indian, quiet, female vocal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/beth_quist-shall_we_dance-02-monarch_dance-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"All For You\", \"artist\": \"Calloway\"}",
+        "correct_answer": "pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/the_west_exit-nocturne-10-nine_lives-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"rock\", \"subgenre\": \"alternative rock, grunge\", \"mood\": \"intense, energetic\"}",
+        "correct_answer": "guitar, rock",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/atomic_opera-penguin_dust-01-makeagod-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"genre\": \"Classical\", \"mood\": \"Joyful\"}",
+        "correct_answer": "classical, fast, violin, country",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/shira_kammen-music_of_waters-08-boathag-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"reggae\", \"mood\": \"relaxed\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/solace-balance-09-ashes_to_phoenix-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"song_title\": \"Rejoice Greatly, O Daughter of Zion\", \"artist\": \"George Frideric Handel\"}",
+        "correct_answer": "violin, female, opera",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/american_bach_soloists-j_s__bach_solo_cantatas-17-bwv51__iv_chorale-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"tag_music\", \"parameters\": {}}",
+        "correct_answer": "flute",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/tilopa-turkishauch-01-1x3-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"track_name\": \"I Saw a Rainbow\", \"artist\": \"Hollow Coves\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/tom_paul-there_is_no_map-09-i_saw_a_rainbow-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"track_audio\": \"data:audio/mpeg;base64,SUQzAwAAAAA...\"}",
+        "correct_answer": "slow, techno, electronic, rock, beat, vocal, voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/yongen-moonrise-05-one-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"song_sample\": \"data:audio/mpeg;base64,...\"}",
+        "correct_answer": "guitar, drums, fast, ambient",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/magnatune_com-magnatune_at_the_cc_salon-04-tranquilo_curandero-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"electronic\", \"mood\": \"mysterious\", \"tempo\": \"mid-tempo\", \"instruments\": [\"synthesizers\", \"drum machine\"]}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/magnatune_com-magnatune_at_the_cc_salon-15-echoes_of_dub_burning_babylon-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "analysisThe user has provided an audio clip and requested music tags. I need to infer likely tags based on the characteristics such as mood, genre, instruments, and style. The audio is described by the user as something I can listen to. The clip consists of an ethereal sound with a soft melody. This suggests tags like ambient, electronic, calm, relaxing, meditative, atmospheric, ethereal, and soundscape. Possibly instrumental and new age.\n\nI'll provide a set of descriptive tags that align with the sound of the music.",
+        "correct_answer": "ambient",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/dac_crowell-redshifted_harmonies-02-prinsengracht_extensions-1422-1451.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Came With a Bitter Rain\", \"artist\": \"UNVERIFIED\", \"album\": \"UNVERIFIED\", \"genre\": \"Rock\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/atomic_opera-penguin_dust-06-november-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"track_audio_url\": \"https://example.com/track-audio-url\"}",
+        "correct_answer": "guitar, classical, slow, strings, violin, soft, classic, cello",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/magnatune-relaxation_spa-01-mandlovu_mind_jami_sieber-378-407.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"result\": \"jazz, instrumental, smooth, saxophone, mellow, relaxing\"}",
+        "correct_answer": "slow, electronic, ambient, violin",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/thursday_group-first_album-01-innocent_murmur-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"get_music_tags\", \"parameters\": {\"audio_sample\": \"base64_encoded_audio_sample\"}}",
+        "correct_answer": "fast, violin, country",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/shira_kammen-mistral-01-la_crabe_noire-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"mood\": \"Peaceful, Reverent\", \"language\": \"Spanish\", \"era\": \"Baroque or Classical\"}",
+        "correct_answer": "vocal, opera, singing, choir, female vocal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/jacob_heringman_and_catherine_king-alonso_mudarra_songs_and_solos-29-recuerde_el_alma_dormida-262-291.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"track_sample\": \"UEsDBBQAAAAIAIeLbUq9rH4DdgAAAN4AAAAEAAAAdGV4dC50eHRUaGlzIGFyY2hpdmUgbWlnaHQgbm90IGJlIHRoZSBleGFjdCB0cmFjayB5b3UgYXJlIGFmdGVyLiBIdW1taW5nIGFuZCBkcm9uZWxpa2UsIGl0IGNvdWxkIHRyYW5zZm9ybSBpbnRvIHNvbWUga2luZCBvZiBhbWJpZW50IG1lbG9keS4gQnV0IHdpdGhvdXQgbW9yZSBjbGllcyBvciBjb250ZXh0LCBpdOKAmXMgdG91Z2ggdG8gcGlubm93biBleGFjdGx5LgpQSwECHgMUAAAACACHi21Kvax+A3YAAADeAAAABAAAAABAAAApIEAAAAAdGV4dC50eHRQSwUGAAAAAAEAAQBNAAAAjQAAAAAA\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/magnatune-relaxation_spa-12-northeastern_corridor_dac_crowell-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"error\": \"I need a music sample or more details to provide tags.\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/belief_systems-eproms-01-bluetinted_sunglasses-378-407.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Carol of the Bells\", \"mood\": \"festive\", \"genre\": \"classical, holiday\", \"instruments\": \"orchestral, strings\", \"occasion\": \"Christmas, holiday season\"}",
+        "correct_answer": "indian",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/jamie_janover_and_michael_masley-all_strings_considered-07-two_plus_blue-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"mood\": \"Calm, Festive\", \"instruments\": \"String Orchestra, Bell-like Instruments or Celesta\"}",
+        "correct_answer": "ambient, no voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/magnatune-relaxation_spa-04-secret_solution_michael_masley-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Pieces\", \"artist\": \"Sum 41\"}",
+        "correct_answer": "guitar, rock, male, male voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/various_artists-the_art_of_persuasion-08-the_fate_cargo_cult-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"rock\", \"subgenre\": \"alternative/indie rock\", \"mood\": \"energetic, upbeat\"}",
+        "correct_answer": "beat, dance",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/various_artists-south_by_southwest_compilation-01-making_me_nervous_brad_sucks-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"rock\", \"mood\": \"energetic\", \"instrumentation\": \"electric guitar, drums, bass\"}",
+        "correct_answer": "electronic",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/pain_factor-8_seconds-11-toxic-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"classical\", \"instrumental\", \"piano\", \"romantic\", \"solo performance\"]}",
+        "correct_answer": "classical, fast, piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/seth_carlin-mozart_in_the_age_of_enlightenment-04-sonata_in_a_minor__kv_310__allegro_maestoso_wolfgang_amadeus_mozart-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Rap\", \"mood\": \"Intense\", \"style\": \"Hip hop\", \"tempo\": \"Medium\"}",
+        "correct_answer": "techno, electronic, beat, synth",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/strojovna_07-switch_on__switch_off-09-crystal-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Report Music Tags\", \"properties\": [\"genre\", \"mood\", \"instruments\", \"era\"]}",
+        "correct_answer": "classical, slow, ambient, no vocals, no vocal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/hans_christian-phantoms-10-the_sacrifice-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"classical\", \"folk\", \"choral\", \"traditional\", \"acapella\"]}",
+        "correct_answer": "vocal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/briddes_roune-lenten_is_come-12-worldes_blis-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"La Sombra de un Almendro\", \"artist\": \"Jose Gonzalez\", \"album\": \"Vestiges & Claws\"}",
+        "correct_answer": "guitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/heavy_mellow-horizons-04-worm_in_the_woodwork-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"O Sole Mio\", \"artist\": \"Luciano Pavarotti\", \"genre\": \"Opera\", \"mood\": \"Passionate, Romantic\"}",
+        "correct_answer": "vocal, singing",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/shira_kammen-mistral-07-cosi_pensoso-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "Based on the audio you provided, here are some possible tags for the music:\n\n- Instrumental\n- Ambient\n- Meditative\n- Calm\n- Peaceful\n- Relaxing\n- Bell tones\n- Soothing\n- Minimalist\n\nThese tags capture the tranquil and uncluttered nature of the piece.",
+        "correct_answer": "slow, electronic, quiet",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/tilopa-out_of_the_blue-04-wings_over_water-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"track_audio\":\"data:audio/mp3;base64,SUQzAwAAAAAA...\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/tim_rayborn-chordae-04-sempr_alegria-842-871.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"classical\", \"mood\": \"dramatic, emotional\", \"instrumentation\": \"orchestral, strings, brass\", \"era\": \"romantic\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/hans_christian-surrender-09-rapture-349-378.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"audio_tagging\", \"arguments\": {\"audio_url\": \"unknown\"}}",
+        "correct_answer": "ambient, loud, new age",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/magnatune-relaxation_spa-06-after_claire_fitch-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"tag_music\", \"parameters\": {\"audio_sample\": \"data\"}}",
+        "correct_answer": "slow, ambient",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/paul_avgerinos-words_touch-01-heaven_sings-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"rock\", \"classic rock\", \"60s\", \"space rock\", \"psychedelic rock\"]}",
+        "correct_answer": "techno, beat, dance",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/processor-insomnia-08-shiraio_pig-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"track_title\": \"Casta Diva\", \"artist\": \"Maria Callas\", \"genre\": \"Opera\", \"mood\": \"Dramatic, Emotional\"}",
+        "correct_answer": "classical, strings, opera",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/philharmonia_baroque_orchestra-handel__atalanta_cd1-13-aria_come_alla_tortorella_langue-262-291.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"mood\": \"Uplifting\", \"era\": \"Baroque\", \"instrumentation\": \"String instruments\"}",
+        "correct_answer": "classical, harpsichord",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/janine_johnson-telemann_harpsichord_solos_from_der_getreue_music_meister-24-suite_allemande_vivement_pezold-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"song_url\":\"The link or identifier of the given music\"}",
+        "correct_answer": "electronic, ambient",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/dac_crowell-redshifted_harmonies-02-prinsengracht_extensions-465-494.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"electronic\", \"mood\": \"enigmatic, atmospheric\", \"instruments\": \"synthesizers, electronic beats\", \"tempo\": \"slow to moderate\"}",
+        "correct_answer": "slow, drums, piano, ambient, soft",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/rapoon-tin_of_drum-04-between_the_hours-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"tag_music\", \"parameters\": {\"audio_sample\": \"attachment\"}}",
+        "correct_answer": "harpsichord, solo",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/steven_devine-portrait_of_an_english_harpsichord-21-suite_no_5_in_e_major_allemande_george_frederick_handel-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"metal\", \"mood\": \"intense, aggressive\", \"instrumentation\": \"electric guitar, drums\", \"tempo\": \"fast\"}",
+        "correct_answer": "rock, metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/skitzo-heavy_shit-06-crimson_executioner-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"style\": \"Vocal\", \"period\": \"Baroque\", \"language\": \"German\"}",
+        "correct_answer": "female, opera",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/american_bach_soloists-j_s__bach_solo_cantatas-03-bwv54__iii_aria-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"get_music_tags\", \"args\": {\"audio_sample\": \"URL_or_encoded_audio_data\"}}",
+        "correct_answer": "guitar, slow, indian, sitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/touchinggrace-submission-06-watching_clouds-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Pop\", \"mood\": \"Emotional\", \"tempo\": \"Moderate\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/memories_of_tomorrow-waiting_for_dawn-10-waiting_for_dawn-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"acoustic\", \"instrumental\", \"guitar\", \"calm\", \"melodic\", \"relaxing\"]}",
+        "correct_answer": "guitar, strings, no vocals, no vocal, country",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/heavy_mellow-acoustic_abstracts-11-bright_side-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"music_clip\": \"The audio you've provided\"}",
+        "correct_answer": "ambient",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/paul_avgerinos-maya__the_great_katun-04-dawn_of_the_gods_part_4-262-291.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"instrumental\", \"acoustic guitar\", \"calm\", \"soothing\", \"melodic\", \"relaxing\"]}",
+        "correct_answer": "guitar, classical, slow, flute, soft",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/tilopa-out_of_the_blue-06-el_corazon_canta-262-291.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"funk\", \"mood\": \"groovy\", \"instrumentation\": \"bass, drums, guitar\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/burning_babylon-stereo_mash_up-05-zamora_version-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"calls\":[{\"name\":\"classify_music\",\"arguments\":{\"audio_sample\":\"\"}}]}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/burning_babylon-stereo_mash_up-14-version_killer-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Comfortably Numb\", \"artist\": \"Pink Floyd\", \"album\": \"The Wall\", \"genre\": \"Progressive Rock\"}",
+        "correct_answer": "piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/ehren_starks-lines_build_walls-10-tunnel_systems-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"opera\", \"classical\", \"vocal\", \"Italian\", \"solo soprano\", \"romantic\"]}",
+        "correct_answer": "classical, strings, opera, classic",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/philharmonia_baroque_orchestra-handel__atalanta_cd2-11-aria_benchio_non_sappia_ancor-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"music_tags\", \"arguments\": {\"audio_sample\": \"data:audio/ogg;base64,...\"}}",
+        "correct_answer": "slow, indian, sitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/touchinggrace-submission-08-eastern_sky-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"subgenre\": \"Opera\", \"composer\": \"Richard Wagner\", \"mood\": \"Dramatic, Majestic\"}",
+        "correct_answer": "opera",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/american_bach_soloists-j_s__bach_solo_cantatas-15-bwv51__ii_recitative-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"unknown\", \"artist\": \"unknown\", \"genre\": \"unknown\"}",
+        "correct_answer": "harp",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/paul_avgerinos-balancing_spheres-01-night_illusions__the_longing-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Carol of the Bells\", \"artist\": \"Mykola Leontovych\", \"genre\": \"Classical, Christmas, Choral\"}",
+        "correct_answer": "slow, strings, piano, ambient",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/utopia_banished-night_of_the_black_wyvern-10-forshadowing_the_endless_quest-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"analyze_music\", \"parameters\": {\"audio_sample\": \"data:audio/wav;base64,UExFQ0VIT0xERVI...\"}}",
+        "correct_answer": "vocal, indian, singing, woman",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/beth_quist-shall_we_dance-05-beauty-291-320.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Celtic Meditation\", \"artist\": \"Ancalima\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/tilopa-turkishauch-08-hifumichor-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"album\": \"Unknown\", \"genre\": \"Unknown\"}",
+        "correct_answer": "guitar, strings",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/seismic_anamoly-afterburner-08-rainmaker-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"jazz\", \"mood\": \"upbeat\"}",
+        "correct_answer": "piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/seth_and_maryse_carlin-schubert__music_for_fortepiano_four_hands-03-sonata_in_c_major_grand_duo__scherzo__allegro_vivace-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"identify_music\", \"parameters\": {\"audio_sample\": \"audio_sample\"}}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/psychetropic-china_radio_sunshine-07-othertime-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\":\"Trops of Evening\",\"artist\":\"Unknown\",\"genre\":\"Ambient, Downtempo\",\"mood\":\"Calm, Reflective\",\"instruments\":\"Electric guitar, keys\"}",
+        "correct_answer": "piano, male vocal, man, male voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/jade_leary-fossildawn-12-system-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Can't Help Falling in Love\", \"artist\": \"Elvis Presley\", \"genre\": \"Pop\", \"mood\": \"Romantic\"}",
+        "correct_answer": "guitar, indian, sitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/touchinggrace-submission-07-stick_dance-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"heavy metal\", \"subgenres\": [\"thrash metal\", \"death metal\"], \"mood\": [\"aggressive\", \"intense\", \"energetic\"]}",
+        "correct_answer": "guitar, drums, rock, loud, metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/skitzo-heavy_shit-02-gag_like_a_maggot-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical/Opera\", \"mood\": \"Solemn\", \"language\": \"Latin\", \"style\": \"Vocal performance, Sacred music\"}",
+        "correct_answer": "vocal, opera, singing, woman",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/kitka-wintersongs-09-dontojno_jest_bulgaria-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"genre\": \"Classical\", \"mood\": \"Uplifting\", \"instruments\": [\"Violin\", \"Cello\", \"Orchestra\"]}",
+        "correct_answer": "classical, strings, violin, flute",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/american_baroque-the_four_seasons_by_vivaldi-11-concerto_no_4_in_g_minor_rv_297_winter__largo-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"classical\", \"instrumentation\": \"solo piano\", \"mood\": \"calm and introspective\"}",
+        "correct_answer": "piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/seth_and_maryse_carlin-schubert__music_for_fortepiano_four_hands-02-sonata_in_c_major_grand_duo__andante-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"composer\": \"Johann Sebastian Bach\", \"form\": \"Prelude and Fugue\", \"era\": \"Baroque\", \"instrumentation\": \"Solo Piano\"}",
+        "correct_answer": "classical, fast, piano, solo",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/daniel_ben_pienaar-book_2_cd1_welltempered_clavier-03-prelude_and_fugue_no__2_in_c_minor_bwv_871_praeludium-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"track_title\": \"My Heart Will Go On\", \"artist\": \"Celine Dion\"}",
+        "correct_answer": "guitar, fast, piano, synth, loud",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/jade_leary-fossildawn-11-retroscope-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"classify_music\", \"arguments\": {\"audio_sample\": \"data\"}}",
+        "correct_answer": "ambient, indian, sitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/touchinggrace-submission-08-eastern_sky-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Acoustic\", \"instrumentation\": \"Guitar\", \"mood\": \"Calm, Reflective\", \"tempo\": \"Slow\"}",
+        "correct_answer": "guitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/magnatune-relaxation_spa-07-reflections_hans_christian-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tag_request\": \"piano classical lively upbeat\"}",
+        "correct_answer": "classical, piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/seth_and_maryse_carlin-schubert__music_for_fortepiano_four_hands-10-polonaise_no__3-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tool_uses\": [{\"recipient_name\": \"functions.tag_music\", \"parameters\": {\"audio_sample_url\": \"http://example.com/audio_sample\"}}]}",
+        "correct_answer": "guitar, strings, soft",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/magnatune-relaxation_spa-01-mandlovu_mind_jami_sieber-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Stabat Mater\", \"artist\": \"Giovanni Battista Pergolesi\", \"genre\": \"Classical\", \"mood\": \"Solemn and Reverent\"}",
+        "correct_answer": "guitar, classical, slow, vocal, female, opera, singing, soft",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/jacob_heringman_and_catherine_king-luis_milan_el_maestro-09-villancico_aquel_cavallero_madre-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"song_clip\": \"data:audio/wav;base64,UklGRjAYAABXQVZFZm10IBAAAAABAAEAIlYAAESsAAACABAAZGF0YWAYA...\"}",
+        "correct_answer": "slow, ambient, quiet, soft",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/dac_crowell-within_this_space-01-running_depth-871-900.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tool_uses\":[{\"recipient_name\":\"infer_music_tags\",\"parameters\":{\"audio_sample_url\":\"sample_url\"}}]}",
+        "correct_answer": "ambient, loud",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/ivilion-sartinal-06-hshante-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"genre\": \"Classical\"}",
+        "correct_answer": "classical, harpsichord",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/katherine_roberts_perl-j_s__bach_french_suites-17-suite_no_3_in_b_minor_bwv_814_anglaise-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Mashchenya, Yeshua, Mashchenya, Shalom\", \"artist\": \"Unknown\", \"genre\": \"Choral, Religious, Spiritual\", \"mood\": \"Serene, Reverent, Peaceful\"}",
+        "correct_answer": "vocal, female, opera, female vocal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/kitka-wintersongs-15-ma_navu_israel-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"mood\": \"Calm, reflective\", \"genre\": \"Instrumental, classical\", \"instrumentation\": \"Piano\"}",
+        "correct_answer": "slow, piano, quiet",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/justin_bianco-forge-14-gaia-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"soft rock, pop\", \"mood\": \"calm, soothing\", \"era\": \"1980s\"}",
+        "correct_answer": "guitar, strings, indian, no vocals, sitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/touchinggrace-submission-08-eastern_sky-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"classical\", \"instrumental\", \"violin\", \"orchestral\", \"dramatic\"]}",
+        "correct_answer": "classical, fast, piano, harpsichord",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/janine_johnson-telemann_harpsichord_solos_from_der_getreue_music_meister-27-suite_gigue_pezold-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Music Tagger\", \"description\": \"Identify the genre, mood, and instruments of a music track.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"music_url\": {\"type\": \"string\", \"description\": \"The URL or reference to the music file.\"}}, \"required\": [\"music_url\"]}}",
+        "correct_answer": "strings, violin, indian, cello",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/hans_christian-surrender-03-shades_of_blue-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"ambient\", \"mood\": \"soothing\", \"instruments\": [\"synthesizers\", \"soft pads\"], \"environment\": \"nature sounds\"}",
+        "correct_answer": "ambient, no vocals",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/satori-golden_dreams-03-searching_for_the_rest-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Electronic\", \"subgenre\": \"Techno, Dance\", \"mood\": \"Energetic, Upbeat\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/the_headroom_project-jetuton_andawai-11-in_gaway-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"On a clear day\", \"artist\": \"Original Broadway Cast\", \"genre\": \"Musical Theatre\"}",
+        "correct_answer": "female",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/briddes_roune-lenten_is_come-04-the_milde_lomb-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"interpret_audio\": true, \"requested_tags\": [\"genre\", \"mood\", \"instruments\", \"tempo\"]}",
+        "correct_answer": "techno, electronic, fast, ambient, no vocals, no vocal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/ambient_teknology-the_all_seeing_eye_project-01-cyclops-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"punk rock\", \"mood\": \"angsty, rebellious\", \"instruments\": [\"electric guitar\", \"bass\", \"drums\", \"vocals\"], \"era\": \"modern\"}",
+        "correct_answer": "drums, rock, metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/jackalopes-jacksploitation-04-kentucky_applejack-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"tag_music\", \"args\": {\"audio_sample\": \"data:audio/wav;base64,UklGRqQAAABXQVZFZm10IBAAAAABAAEA... (truncated)\"}}",
+        "correct_answer": "slow, violin, no vocals, solo",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/shira_kammen-music_of_waters-12-jackass_canyon-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"tag_music\", \"args\": {\"audio_data\": \"choir_eiiieee\"}}",
+        "correct_answer": "male, singing, choir",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/three_holies_church_choristers-the_hymns_of_the_ancient_church-12-sunday_eucharist_chant_stolpovoy_chant-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tag\": \"ambient\"}",
+        "correct_answer": "ambient",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/paul_avgerinos-words_touch-04-words_touch-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Ambient\", \"mood\": \"Calm, Mysterious\", \"instruments\": \"Flute, Synth Pad\", \"tempo\": \"Slow\"}",
+        "correct_answer": "slow, flute",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/tilopa-turkishauch-08-hifumichor-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Electronic\", \"mood\": \"Energetic\", \"instruments\": [\"Drum Machine\", \"Percussion\"], \"tempo\": \"Fast\"}",
+        "correct_answer": "techno, electronic, fast, beat",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/strojovna_07-dirnix-11-ja_a_vlasto-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "This track has elements that suggest a few potential tags:\n\n1. Reggae or dub influences, especially from the spoken style.\n2. Electronic or dance beats underlying the speech.\n3. Cosmic or spiritual themes, based on the lyrics mentioning space, the galaxy, the sun, the moon, and the stars.\n4. Possibly experimental, given the fusion of spoken word and electronic elements.\n\nSo the tags could be: Reggae, Dub, Electronic, Spoken Word, Cosmic, Spiritual, Experimental.",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/processor-insomnia-07-come_space-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tagRequest\": \"Please analyze this music and provide relevant tags based on its style, genre, mood, and instrumentation.\"}",
+        "correct_answer": "drums",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/various_artists-south_by_southwest_compilation-14-flying_sun_palace-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Meditation\", \"mood\": \"Calm, Peaceful, Spiritual\", \"instruments\": \"Vocals, Ambient sounds\"}",
+        "correct_answer": "slow, male, male vocal, man",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/tilopa-out_of_the_blue-07-heeyahoa-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"New Age\", \"instruments\": [\"synthesizer\", \"flute\", \"strings\"], \"mood\": \"calm\", \"tempo\": \"slow\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/hans_christian-surrender-09-rapture-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Peaceful Nature\", \"artist\": \"Unknown\", \"genre\": \"Ambient\", \"mood\": \"Calming\"}",
+        "correct_answer": "quiet",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/satori-healing_sounds_of_tibet-05-river_meditation-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"folk\", \"mood\": \"joyful, lively\", \"instruments\": [\"accordion\", \"violin\"]}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/katherine_roberts_perl-j_s__bach_french_suites-12-suite_no_2_in_c_minor_bwv_813_menuet-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Track 17\", \"artist\": \"Unknown\", \"album\": \"Unknown\", \"genre\": [\"Classical\"], \"mood\": [\"Dramatic\", \"Operatic\"]}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/philharmonia_baroque_orchestra-handel__atalanta_cd1-17-aria_riportai_glorioso_palma-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Mystery of the Night\", \"artist\": \"Unknown Artist\", \"genre\": \"Ambient\", \"mood\": \"Eerie, Mysterious\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/satori-golden_dreams-01-aurora-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"subgenre\": \"Opera Aria\", \"composer\": \"Wolfgang Amadeus Mozart\", \"works\": \"Die Zauberflöte (The Magic Flute)\", \"performer\": \"Soprano Voice\", \"language\": \"German\"}",
+        "correct_answer": "female, opera",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/sarasa_ensemble_labelle_sylvan-bach_cantatas-07-weichet_nur_betrubte_schatten_aria-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"classical\", \"mood\": \"calm\", \"instrumentation\": \"guitar\"}",
+        "correct_answer": "guitar, classical, piano, quiet, harp",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/jacob_heringman_and_catherine_king-alonso_mudarra_songs_and_solos-11-gallarda-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Sandstorm\", \"artist\": \"Darude\", \"genre\": \"Trance\"}",
+        "correct_answer": "techno, drums, beat, beats",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/ambient_teknology-the_all_seeing_eye_project-03-black-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"electronic\", \"subgenre\": \"glitch\", \"mood\": \"futuristic, experimental\", \"tempo\": \"medium\"}",
+        "correct_answer": "techno, electronic, ambient, synth",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/burning_babylon-stereo_mash_up-11-one_drop_funji-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"rock\", \"subgenre\": \"punk rock\", \"mood\": \"rebellious, energetic\"}",
+        "correct_answer": "rock, fast, male, loud, metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/jackalopes-jacksploitation-13-motley_crue-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"metal\", \"subgenre\": \"death metal\", \"mood\": \"aggressive, intense, dark\", \"instruments\": \"heavy distorted guitars, fast drumming, growled vocals\"}",
+        "correct_answer": "guitar, rock, fast, male vocal, metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/utopia_banished-night_of_the_black_wyvern-04-night_of_the_black_wyvern-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"song_url\": \"\"}",
+        "correct_answer": "techno, electronic, fast, weird",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/satori-healing_sounds_of_tibet-08-tibetan_trance-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"music_url\":\"sample_music_url\"}",
+        "correct_answer": "drums, ambient, indian",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/rapoon-vernal_crossing-01-the_same_river_once-349-378.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": [\"rock\", \"instrumental rock\", \"classic rock\"], \"mood\": [\"energetic\", \"powerful\", \"uplifting\"], \"instruments\": [\"electric guitar\", \"drums\", \"bass guitar\"]}",
+        "correct_answer": "rock",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/utopia_banished-night_of_the_black_wyvern-10-forshadowing_the_endless_quest-349-378.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"electronic\", \"mood\": \"energetic\", \"instrumentation\": \"synthesizers, drum machines\"}",
+        "correct_answer": "techno, electronic, pop, dance",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/memories_of_tomorrow-waiting_for_dawn-07-night_or_day-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"post-rock\", \"mood\": \"dark and atmospheric\", \"instruments\": [\"electric guitar\", \"bass\", \"drums\"], \"vocal_style\": \"soft male vocals, layered with spoken word\", \"energy_level\": \"gradual build-up\"}",
+        "correct_answer": "guitar, slow, rock, ambient, male",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/jade_leary-fossildawn-13-the_camp-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"tag_music\", \"arguments\": {\"audio_sample\": \"sample_link_or_data\"}}",
+        "correct_answer": "indian",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/the_headroom_project-jetuton_andawai-13-rainmaker-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Acoustic\", \"mood\": \"Relaxed\", \"instrumentation\": \"Guitar\"}",
+        "correct_answer": "guitar, classical, slow, strings, soft",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/paul_berget-sl_weiss_on_11_strings-04-linfidele_suite_minuet-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"tag_music\", \"parameters\": {\"audio_sample_description\": \"A classic rock song with upbeat guitar riffs and energetic vocals\"}}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/the_west_exit-nocturne-11-all_right_now-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"In the Hall of the Mountain King\", \"artist\": \"Edvard Grieg\", \"genre\": \"Classical\", \"mood\": \"Dramatic, Intense\", \"era\": \"Romantic\"}",
+        "correct_answer": "drums",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/shiva_in_exile-ethnic-08-oriental_distortion-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"mood\": \"Unknown\"}",
+        "correct_answer": "classical",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/sarasa_ensemble_labelle_sylvan-bach_cantatas-10-ich_habe_genug_aria-378-407.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"tag_music\", \"args\": {\"audio_sample_url\": \"https://example.com/audio.mp3\"}}",
+        "correct_answer": "slow, no vocals, no vocal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/solace-balance-07-indigo_dragonfly-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Cuts You Up\", \"artist\": \"Peter Murphy\", \"album\": \"Deep\", \"year\": 1989, \"genre\": \"Alternative Rock/Gothic Rock\"}",
+        "correct_answer": "guitar, rock, female, male, pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/norine_braun-and_the_mood_swings-07-cruel_streak-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"analysis_request\": \"Please analyze the given audio file and provide descriptive tags for the music.\"}",
+        "correct_answer": "flute",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/tilopa-turkishauch-01-1x3-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"mood\": \"Solemn\", \"era\": \"Romantic\", \"vocal\": \"Classical vocal\"}",
+        "correct_answer": "classical, vocal, opera, male, man",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/sarasa_ensemble_labelle_sylvan-bach_cantatas-12-ich_habe_genug_aria-291-320.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"get_music_tags\", \"arguments\": {\"audio_sample\": \"https://example.com/audio_sample.mp3\"}}",
+        "correct_answer": "guitar, strings, indian, no vocals, sitar, weird",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/shira_kammen-music_of_waters-12-jackass_canyon-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"classical_piano\", \"artist\": null}",
+        "correct_answer": "piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/daniel_ben_pienaar-book_2_cd1_welltempered_clavier-19-prelude_and_fugue_no__10_in_e_minor_bwv_879_praeludium-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"acoustic guitar\", \"mood\": \"calm, soothing\"}",
+        "correct_answer": "guitar, quiet",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/paul_berget-sl_weiss_on_11_strings-17-partita_in_g_sarabande-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"liturgical chant\", \"language\": \"Church Slavonic\", \"style\": \"orthodox choral\", \"mood\": [\"reverent\", \"solemn\"]}",
+        "correct_answer": "choir, choral",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/three_holies_church_choristers-the_hymns_of_the_ancient_church-06-troparion_on_the_assumption_of_the_holy_mother_of_god_stolpovoy_chant-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"analyze_audio\", \"audio_data\": \"data:audio/wav;base64,...\"}",
+        "correct_answer": "classical, piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/seth_and_maryse_carlin-schubert__music_for_fortepiano_four_hands-09-polonaise_no__1-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Ave Maria\", \"artist\": \"Franz Schubert\"}",
+        "correct_answer": "classical",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/steven_devine-portrait_of_an_english_harpsichord-16-sonata_no_2_in_a_major_adagio_joseph_gibbs-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"instrumental\", \"calm\", \"acoustic guitar\", \"relaxing\", \"soft\", \"ambient\"]}",
+        "correct_answer": "guitar, strings",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/jeff_wahl-meditative_guitar-01-lullaby-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Music Tags Identification\", \"description\": \"Identify possible tags or genres for the given music based on its sound.\"}",
+        "correct_answer": "guitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/jamie_janover_and_michael_masley-all_strings_considered-04-under_fire_and_water-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\":[\"classical\",\"guitar\",\"instrumental\",\"acoustic\",\"fingerstyle\",\"calm\",\"relaxing\"]}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/jacob_heringman_and_catherine_king-luis_milan_el_maestro-22-tentos_4-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\":[\"rock\",\"alternative rock\",\"hard rock\",\"energetic\",\"electric guitar\",\"male vocals\"]}",
+        "correct_answer": "rock, male",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/the_napoleon_blown_aparts-thrill_hype-03-unlucky_star-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"chiptune\", \"mood\": \"retro, nostalgic\", \"tempo\": \"medium\"}",
+        "correct_answer": "techno, electronic, synth",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/glen_bledsoe-octopants-12-und_so_weiter_ii-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"MusicDetection\", \"audio_url\": \"https://example.com/audiofile\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/strojovna_07-switch_on__switch_off-14-sonos-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"composer\": \"Johann Sebastian Bach\", \"work\": \"Ich habe genug\", \"type\": \"Sacred Cantata\", \"language\": \"German\"}",
+        "correct_answer": "violin, opera, male, man",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/american_bach_soloists-j_s__bach_solo_cantatas-04-bwv82__i_aria-291-320.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"song_title\": \"A Bird in a Gilded Cage\", \"artist\": \"Warren Zevon\"}",
+        "correct_answer": "drums, singing, woman",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/lizzi-love_and_you_and_i-02-love_and_you_and_i-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"tag_music\", \"audio_url\": \"https://example.com/audiofile\"}",
+        "correct_answer": "piano, soft",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/justin_bianco-forge-12-war-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"ambient\", \"mood\": \"calm, serene, peaceful\", \"instruments\": \"synthesizer, electronic pads\", \"tempo\": \"slow\"}",
+        "correct_answer": "ambient, vocals",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/various_artists-the_art_of_persuasion-05-follow_your_bliss_paul_avgerinos-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"reggaeton\", \"mood\": \"energetic, lively\", \"instruments\": \"drums, percussion, synth\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/joram-moments_of_clarity-01-moments_of_clarity-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"tag_music\", \"description\": \"Identify the genre, mood, and other attributes of a piece of music from an audio clip\", \"parameters\": {}}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/jamie_janover_and_michael_masley-all_strings_considered-02-birds_of_mindrise-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"folk\", \"mood\": \"calm and soothing\", \"instrumentation\": \"acoustic guitar\"}",
+        "correct_answer": "guitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/heavy_mellow-horizons-02-fontana_breeze-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"analysis_type\":\"music_tags\",\"audio_data\":\"UklGRuQAAABXQVZFZm10I...\"}",
+        "correct_answer": "classical, strings, piano, cello",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/magnatune_compilation-new_age_and_jazz-01-ehren_starks_the_tale_of_room_620-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"genre\": [\"Electronic\", \"Dance\", \"EDM\"], \"mood\": [\"Energetic\", \"Intense\", \"Uplifting\"]}",
+        "correct_answer": "techno, fast, beat, loud",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/processor-insomnia-09-nibtal_7-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Flamenco\", \"instrumentation\": \"acoustic guitar\", \"mood\": \"lively, passionate\"}",
+        "correct_answer": "guitar, classical, strings, harp",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/tim_rayborn-chordae-01-damor_non_jauzi-581-610.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"track_search\", \"parameters\": {\"query\": \"Deadlines and Commitments\"}}",
+        "correct_answer": "guitar, rock, fast, beat, loud",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/various_artists-south_by_southwest_compilation-05-unknown_emmas_mini-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown Track\"}",
+        "correct_answer": "slow, ambient, synth, soft",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/paul_avgerinos-balancing_spheres-05-day_dreams__and_thirst_is_quenched-552-581.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"artist\": \"Unknown\", \"genre\": \"Pop\", \"mood\": \"Reflective, Emotional\", \"theme\": \"Travel, Love, Introspection\"}",
+        "correct_answer": "female vocal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/lizzi-love_and_you_and_i-05-remedy-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"classical\", \"instruments\": [\"violin\", \"orchestra\"], \"mood\": \"serene\"}",
+        "correct_answer": "classical, slow, strings, electronic, ambient, violin, synth, no vocals, no vocal, no voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/paul_avgerinos-words_touch-02-song_without_end-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Romantic instrumental\", \"mood\": \"Relaxing, soothing, emotional\", \"instrumentation\": \"Acoustic guitar\"}",
+        "correct_answer": "strings, harpsichord",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/steven_devine-portrait_of_an_english_harpsichord-20-suite_no_5_in_e_major_prelude_george_frederick_handel-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Pop\", \"mood\": \"Romantic\", \"tempo\": \"Medium\", \"instruments\": [\"synth\", \"drums\"]}",
+        "correct_answer": "slow, beat",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/various_artists-the_art_of_persuasion-04-below__du_remix_deutscheunschuldlisa_debenedictis-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"track_audio_url\": \"https://example.com/track.mp3\"}",
+        "correct_answer": "classical, strings, violin, harpsichord, classic",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/american_baroque-the_four_seasons_by_vivaldi-07-concerto_no_3_in_f_major_rv_293_autumn__allegro-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"classical\", \"mood\": \"calm, peaceful\", \"instruments\": \"guitar\"}",
+        "correct_answer": "guitar, solo",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/jeff_wahl-meditative_guitar-06-akron_colorado-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tag_request\":\"audio_sample\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/magnatune_compilation-new_age_and_jazz-02-beth_quist_q_song-465-494.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"track_title\": \"La Tristesse\", \"artist\": \"Unknown\", \"genre\": \"Classical\", \"mood\": \"Melancholic\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/jacob_heringman_and_catherine_king-luis_milan_el_maestro-03-romance_triste_estava_muy_quexosa-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"folk\", \"instrumentation\": \"acoustic guitar\", \"mood\": \"calm, serene\"}",
+        "correct_answer": "guitar, quiet, soft, harp",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/tim_rayborn-chordae-03-o_suavis-523-552.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"album\": \"Unknown\"} If you meant to identify the genre or specific details of the music, I would need more context or information. Could you tell me more about the piece or provide any lyrics you know?",
+        "correct_answer": "guitar, soft",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/various_artists-the_art_of_persuasion-05-follow_your_bliss_paul_avgerinos-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Orthodox Christian chant\", \"style\": \"liturgical, choral\", \"language\": \"Church Slavonic or Russian\", \"mood\": \"solemn, reverent\", \"vocal_type\": \"male choir\"}",
+        "correct_answer": "classical, vocal, opera, male, choir, choral",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/three_holies_church_choristers-the_hymns_of_the_ancient_church-11-to_thee_o_theotokos_byzantine_chant-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\":[\"classical\",\"instrumental\",\"orchestral\",\"violin\",\"emotional\",\"dramatic\",\"film score\"]}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/satori-golden_dreams-03-searching_for_the_rest-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"track_description\": \"Intense orchestral music with dramatic cinematic elements, string and brass sections, and a sense of urgency and tension.\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/ivilion-sartinal-05-skedlitirin-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"O Fortuna\", \"composer\": \"Carl Orff\", \"genre\": \"Classical, Choral\", \"era\": \"20th Century\", \"work\": \"Carmina Burana\"}",
+        "correct_answer": "classical",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/philharmonia_baroque_orchestra-handel__atalanta_cd2-28-coro_con_voce_giuliva-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tag_type\": \"music\"}",
+        "correct_answer": "guitar, rock",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/brad_sucks-i_dont_know_what_im_doing-06-borderline-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"pop\", \"dance\", \"electronic\", \"female vocal\", \"upbeat\"]}",
+        "correct_answer": "techno, fast",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/memories_of_tomorrow-waiting_for_dawn-09-not_like_this-262-291.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Minuet in G major\", \"composer\": \"Johann Sebastian Bach\", \"era\": \"Baroque\", \"instrumentation\": \"Piano\"}",
+        "correct_answer": "classical, strings, harpsichord",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/janine_johnson-telemann_harpsichord_solos_from_der_getreue_music_meister-06-partin_a_cembalo_solo_menuets_telemann-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"instrumental\", \"electronic\", \"rhythmic\", \"melodic\", \"loop-based\"]}",
+        "correct_answer": "guitar, strings, drums, beat, no vocals, quiet, sitar, solo, weird",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/solace-balance-10-tiger_moon_dance-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"instrumental\", \"flute\", \"classical\", \"melodic\", \"soothing\", \"relaxing\", \"soft\"]}",
+        "correct_answer": "flute",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/briddes_roune-lenten_is_come-10-angelus_ad_virginem-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"mood\": \"Soothing, Tranquil\", \"vocals\": \"Operatic, Choral\", \"style\": \"Sacred, Liturgical\"}",
+        "correct_answer": "vocal, female voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/asteria-le_souvenir_de_vous_me_tue-02-vive_ma_dame_robert_morton-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Electronic\", \"subgenres\": [\"House\", \"Tech House\"], \"mood\": \"Energetic\", \"tempo\": \"Uptempo\"}",
+        "correct_answer": "techno, electronic, rock, fast, loud",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/processor-insomnia-01-insomnia-262-291.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"ambient\", \"mood\": \"calm, relaxing\", \"instruments\": \"synth, electronic\"}",
+        "correct_answer": "electronic",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/joram-moments_of_clarity-06-liquid_to_light-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Jingle Bells\", \"artist\": \"Traditional\", \"genre\": \"Christmas, Holiday\", \"mood\": \"Festive, Joyful\"}",
+        "correct_answer": "classical, strings, no vocals, harpsichord, no vocal, harp, no voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/steven_devine-portrait_of_an_english_harpsichord-08-sonata_no_5_in_g_major_minuet_thomas_gladwin-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"genre\": \"Unknown\", \"mood\": \"Unknown\"}",
+        "correct_answer": "techno, drums, rock",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/thursday_group-first_album-07-claytonia-320-349.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"mood\": \"Calm\", \"instrumentation\": \"Piano\"}",
+        "correct_answer": "classical, harpsichord, harp",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/katherine_roberts_perl-j_s__bach_french_suites-08-suite_no_2_in_c_minor_bwv_813_allemande-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Electronic\", \"mood\": \"Energetic\", \"tempo\": \"Fast\"}",
+        "correct_answer": "techno, drums, electronic, quiet",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/ambient_teknology-the_all_seeing_eye_project-04-confusion_says-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"metal\", \"subgenres\": [\"heavy metal\", \"alternative metal\"], \"instruments\": [\"electric guitar\", \"bass\", \"drums\", \"vocals\"], \"mood\": [\"intense\", \"aggressive\", \"energetic\"]}",
+        "correct_answer": "rock, loud, metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/skitzo-heavy_shit-05-head_of_laci-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Für Elise\", \"composer\": \"Ludwig van Beethoven\", \"genre\": \"Classical\"}",
+        "correct_answer": "classical, piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/seth_and_maryse_carlin-schubert__music_for_fortepiano_four_hands-02-sonata_in_c_major_grand_duo__andante-436-465.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tag_type\": \"mood\", \"music_clip\": \"classical piano\"}",
+        "correct_answer": "classical, piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/seth_and_maryse_carlin-schubert__music_for_fortepiano_four_hands-05-fantasie_in_f_minor__allegro_molto_moderato-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Electronic\", \"sub_genres\": [\"House\", \"Tech House\"], \"mood\": \"Energetic\", \"tempo\": \"Fast\"}",
+        "correct_answer": "techno, fast",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/strojovna_07-switch_on__switch_off-11-desoof_t758-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Falling Free\", \"artist\": \"Mew\", \"album\": \"Frengers\", \"genre\": \"Alternative Rock / Indie\"}",
+        "correct_answer": "guitar, vocal, female, singing, woman, soft",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/lisa_debenedictis-fruitless-04-paper_dolls-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"electronic\", \"mood\": \"energetic\", \"language\": \"French\", \"elements\": [\"repetitive vocal samples\", \"dance beat\"]}",
+        "correct_answer": "techno, electronic, fast, pop, dance, weird",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/magnatune_com-magnatune_at_the_cc_salon-16-the_big_bang_theory_dr_kuch-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"subgenre\": \"Opera\", \"voice_type\": \"Tenor\", \"language\": \"Italian\"}",
+        "correct_answer": "opera",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/philharmonia_baroque_orchestra-handel__atalanta_cd1-09-aria_se_tuo_piacer_chio_mora-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Electronic\", \"mood\": \"Energetic\", \"instruments\": [\"synthesizer\", \"drum machine\"], \"tempo\": \"Fast\"}",
+        "correct_answer": "techno, ambient, synth",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/psychetropic-china_radio_sunshine-01-futurengine-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"recognize_music\", \"parameters\": {\"audio_sample\": \"\"}}",
+        "correct_answer": "indian, sitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/touchinggrace-submission-04-sunday_driver-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Please provide the tags of given music.\", \"artist\": null, \"album\": null, \"genre\": null}",
+        "correct_answer": "slow",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/magnatune_com-magnatune_at_the_cc_salon-01-eyes_closed_the_seldon_plan-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"classify_music\", \"arguments\": {\"audio_sample\": \"data:audio/wav;base64,UklGRt4AAABXQVZFZm10IBAAAAABAAEA... (truncated)\"}}",
+        "correct_answer": "guitar, classical, piano, solo, no voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/jacob_heringman_and_catherine_king-luis_milan_el_maestro-08-fantasia_25-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"electronic\", \"mood\": \"energetic\", \"tempo\": \"fast\"}",
+        "correct_answer": "techno, electronic, fast, beat, pop, dance",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/kenji_williams-faces_of_epiphany-03-illusion_bedrock_mix-494-523.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"genre\": \"Meditation\", \"mood\": \"Calm, Serene\", \"instruments\": \"Synth, Ambient Tones\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/paul_avgerinos-balancing_spheres-01-night_illusions__the_longing-581-610.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tool\": \"get_music_tags\", \"input\": {\"audio_sample\": \"audio_data\"}}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/tim_rayborn-chordae-03-o_suavis-784-813.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Rock\", \"sub_genre\": \"Alternative Rock\", \"mood\": \"Reflective, Emotional\"}",
+        "correct_answer": "drums, female, singing, vocals, woman, pop, female vocal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/sun_palace-into_heaven-09-in_a_canoe-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"classical\", \"subgenre\": \"opera\", \"composer\": \"Wolfgang Amadeus Mozart\", \"language\": \"Italian\"}",
+        "correct_answer": "classical, strings, opera",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/philharmonia_baroque_orchestra-handel__atalanta_cd1-11-aria_impara_ingrata-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"electronic\", \"mood\": \"calm, mysterious\", \"instruments\": [\"synthesizer\", \"percussion\"], \"tempo\": \"slow\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/rapoon-vernal_crossing-08-vernal_crossing-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Peppermint\", \"artist\": \"Katy B\", \"mood\": \"energetic\", \"genre\": \"dance/electronic\", \"year\": 2014}",
+        "correct_answer": "guitar, rock, fast, vocal, loud",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/the_napoleon_blown_aparts-thrill_hype-12-poppin_pills-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\"}",
+        "correct_answer": "techno, electronic, synth, beats",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/joram-moments_of_clarity-04-soap_column-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Track 21\"}",
+        "correct_answer": "classical, fast, piano, classic, no voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/daniel_ben_pienaar-book_2_cd1_welltempered_clavier-21-prelude_and_fugue_no__11_in_f_major_bwv_880_praeludium-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Ave Maria\", \"artist\": \"Franz Schubert\", \"genre\": \"Classical, Choral\", \"language\": \"Latin\"}",
+        "correct_answer": "classical, opera, singing, vocals, woman, choir, choral",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/kyiv_chamber_choir-masterpieces_of_the_ukrainian_choral_baroque-11-o_lord_thou_are_my_only_hope-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Sweet Child O' Mine\", \"artist\": \"Guns N' Roses\"}",
+        "correct_answer": "techno, electronic, loud, beats, weird",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/glen_bledsoe-octopants-09-march_of_folly-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"tag_music\", \"parameters\": {\"audio_sample\": \"data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAESsAACJWAAACABAAZGF0YQAAAAA...\"}}",
+        "correct_answer": "fast, piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/seth_and_maryse_carlin-schubert__music_for_fortepiano_four_hands-04-sonata_in_c_major_grand_duo__allegro_vivace-465-494.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tool\": \"get_music_tags\", \"input\": \"an acoustic guitar melody with soft, gentle strumming, creating a calm and relaxing atmosphere\"}",
+        "correct_answer": "guitar, classical, soft",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/paul_berget-sl_weiss_on_11_strings-11-sonata_in_dm_sarabande-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"instrumental\", \"mood\": \"calm, soothing\", \"instrumentation\": \"acoustic guitar\"}",
+        "correct_answer": "harpsichord, classic",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/janine_johnson-telemann_harpsichord_solos_from_der_getreue_music_meister-28-suite_menuet_en_rondau_pezold-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"instruments\": [\"Violin\", \"Cello\"], \"mood\": \"Melancholic\", \"era\": \"Romantic\"}",
+        "correct_answer": "classical, slow, strings, violin, no vocals, classic, cello",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/magnatune-relaxation_spa-01-mandlovu_mind_jami_sieber-407-436.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"electronic\", \"mood\": \"upbeat\", \"instruments\": [\"synthesizer\", \"drum machine\"]}",
+        "correct_answer": "electronic, fast, weird",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/glen_bledsoe-octopants-08-ehaw-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"electronic\", \"subgenre\": \"EDM\", \"mood\": \"energetic\", \"tempo\": \"fast\"}",
+        "correct_answer": "techno, electronic, synth",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/joram-moments_of_clarity-14-enulinelp-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"type\": \"choral, liturgical, religious, sacred, classical, solemn\"}",
+        "correct_answer": "vocal, singing, choir, choral",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/kitka-wintersongs-06-otche_nash_russia_bulgaria-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"opera\", \"classical\", \"female vocal\", \"Italian\", \"emotional\", \"aria\"]}",
+        "correct_answer": "classical, vocal, female, opera, female voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/philharmonia_baroque_orchestra-handel__atalanta_cd1-21-recitativo_sei_pur_solo_una_volta-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"electronic\", \"mood\": \"energetic\", \"instruments\": [\"synthesizers\", \"drum machines\"], \"tempo\": \"fast\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/satori-healing_sounds_of_tibet-08-tibetan_trance-262-291.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"music_title\": \"Unknown\", \"genre\": [\"classical\", \"instrumental\"], \"mood\": [\"calm\", \"serene\"], \"instruments\": [\"string ensemble\", \"organ\"]}",
+        "correct_answer": "classical, slow, ambient",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/dac_crowell-redshifted_harmonies-01-tranquilitatis-639-668.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"get_music_tags\", \"parameters\": {\"lyrics\": \"She sips on pretty flowers to make her voice clear and she'll never sing cuckoo 'til the spring of the year\"}}",
+        "correct_answer": "female, singing, vocals, woman, female vocal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/various_artists-the_art_of_persuasion-06-cuckoo__passive_aggressive_mix_hisboyelroy__lisa_debenedictis-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"heavy metal\", \"mood\": \"energetic, intense\", \"instruments\": \"electric guitar, drums, bass\", \"tempo\": \"fast\"}",
+        "correct_answer": "guitar, rock, loud, metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/seismic_anamoly-afterburner-03-anthem_for_hcp-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"River Flows in You\", \"artist\": \"Yiruma\", \"genre\": \"New Age, Piano\"}",
+        "correct_answer": "classical, piano, no vocals, solo, classic",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/daniel_ben_pienaar-book_2_cd1_welltempered_clavier-04-prelude_and_fugue_no__2_in_c_minor_bwv_871_fuga-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"mood\": \"Elegant, Peaceful\", \"instrumentation\": \"Piano\"}",
+        "correct_answer": "classical, fast, piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/seth_carlin-mozart_in_the_age_of_enlightenment-01-sonata_in_g_major__allegro_juliane_reichardt-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"classical\", \"mood\": \"uplifting\", \"instruments\": [\"strings\", \"horns\", \"percussion\"]}",
+        "correct_answer": "fast, indian",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/magnatune_compilation-new_age_and_jazz-06-hans_christian_backwards_with_my_eyes_closed-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"Shazam\", \"description\": \"Identify the name, artist, and other details of the music track from an audio clip.\", \"parameters\": {\"audio_sample\": \"data\"}}",
+        "correct_answer": "strings, no vocals, harp, no voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/jamie_janover_and_michael_masley-all_strings_considered-02-birds_of_mindrise-291-320.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tag_request\": \"Ambient music with soft, atmospheric tones and a meditative feel\"}",
+        "correct_answer": "ambient, no voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/paul_avgerinos-maya__the_great_katun-02-dawn_of_the_gods_part_2-349-378.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"genre\": \"Acoustic\", \"mood\": \"Relaxing\"}",
+        "correct_answer": "guitar, classical",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/paul_berget-sl_weiss_on_11_strings-06-linfidele_suite_paysanne-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"electronic\", \"mood\": \"upbeat\", \"tempo\": \"mid-tempo\", \"instruments\": [\"synthesizer\", \"drum machine\"]}",
+        "correct_answer": "piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/professor_armchair-too_much_mustard-06-cubanola_glide-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Fur Elise\", \"artist\": \"Ludwig van Beethoven\"}",
+        "correct_answer": "classical, piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/ehren_starks-lines_build_walls-03-no_one_will_ever_know-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"R&B\", \"mood\": \"relaxed, smooth\", \"instrumentation\": \"bass, drums, keyboard\"}",
+        "correct_answer": "beat, beats",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/burning_babylon-stereo_mash_up-13-senhaja-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"music_tags\": [\"electronic\", \"dance\", \"upbeat\", \"synth-driven\", \"rhythmic\", \"energetic\"]}",
+        "correct_answer": "techno, electronic, fast, synth, no vocals, no vocal, dance",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/kenji_williams-faces_of_epiphany-05-death_and_rain-291-320.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\":[\"electronic\",\"instrumental\",\"energetic\",\"dance\",\"club\",\"upbeat\"]}",
+        "correct_answer": "techno, electronic, ambient, beat, beats, no voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/belief_systems-eproms-03-boiling-407-436.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"electronic\", \"mood\": \"energetic\", \"tempo\": \"fast\"}",
+        "correct_answer": "techno, electronic",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/glen_bledsoe-octopants-01-beatknick-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"mood\": \"Melancholic\", \"language\": \"German\", \"style\": \"Operatic\", \"vocal\": \"Male Choir\"}",
+        "correct_answer": "singing, choral",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/asteria-le_souvenir_de_vous_me_tue-13-ich_will_zu_land_ausreiten_johannes_stahl-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Turkish March\", \"artist\": \"Wolfgang Amadeus Mozart\", \"genre\": \"Classical\"}",
+        "correct_answer": "techno, drums, beat",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/rapoon-tin_of_drum-01-not_the_time-320-349.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Smooth Criminal\", \"artist\": \"Michael Jackson\", \"genre\": \"Pop\", \"mood\": \"Energetic, Suspenseful\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/shira_kammen-music_of_waters-15-crotalus-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"genre\": \"Unknown\"}",
+        "correct_answer": "harpsichord, harp",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/tim_rayborn-chordae-04-sempr_alegria-320-349.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"funk\", \"mood\": \"energetic\", \"instruments\": [\"electric guitar\", \"bass guitar\", \"drums\", \"brass\"]}",
+        "correct_answer": "weird",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/jade_leary-fossildawn-13-the_camp-262-291.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"genre\": \"Unknown\"}",
+        "correct_answer": "slow, vocal, female, quiet, woman, soft, new age, female vocal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/beth_quist-shall_we_dance-09-ritual-465-494.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"emotion\": \"calm, meditative, ambient\"}",
+        "correct_answer": "ambient, synth, weird",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/c_layne-the_sun_will_come_out_to_blind_you-03-shes_on_my_mind-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Für Elise\", \"artist\": \"Ludwig van Beethoven\", \"genre\": \"Classical\", \"year\": 1810}",
+        "correct_answer": "classical, strings, piano, harpsichord, classic, harp",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/janine_johnson-telemann_harpsichord_solos_from_der_getreue_music_meister-19-ouverture_burlesque_menuet_telemann-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Tears Dry on Their Own\", \"artist\": \"Amy Winehouse\", \"album\": \"Back to Black\", \"year\": 2006, \"genre\": \"Soul\"}",
+        "correct_answer": "guitar, techno, electronic, vocal, female, singing, woman, female voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/various_artists-south_by_southwest_compilation-11-cuckoo_lisa_debenedictis-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"music_sample\": \"the audio you provided\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/rapoon-tin_of_drum-01-not_the_time-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Rock\", \"sub_genres\": [\"Punk Rock\", \"Garage Rock\"], \"mood\": [\"Energetic\", \"Aggressive\"], \"instruments\": [\"Electric Guitar\", \"Drums\", \"Bass Guitar\"]}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/seismic_anamoly-afterburner-07-ten_million_tears-349-378.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Ambient\", \"mood\": \"Calm\", \"instruments\": [\"Piano\", \"Strings\"], \"tempo\": \"Slow\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/c_layne-the_sun_will_come_out_to_blind_you-04-less_of_you_feat__revel_yth-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"track_name\": \"Another Love\", \"artist\": \"Tom Odell\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/magnatune_compilation-new_age_and_jazz-07-dac_crowell_northeastern_corridor-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"analysis_type\": \"music_genre\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/dac_crowell-redshifted_harmonies-02-prinsengracht_extensions-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"metal\", \"heavy metal\", \"rock\", \"screaming vocals\", \"aggressive\", \"fast tempo\"]}",
+        "correct_answer": "guitar, rock, metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/utopia_banished-night_of_the_black_wyvern-04-night_of_the_black_wyvern-349-378.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"mood\": \"Serene\", \"instrumentation\": \"Orchestra\"}",
+        "correct_answer": "strings",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/the_headroom_project-jetuton_andawai-14-jardin_oublie-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"album\": \"Unknown\", \"genre\": \"Unknown\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/solace-balance-09-ashes_to_phoenix-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"traditional Mexican\", \"instrument\": \"violin\", \"mood\": \"festive\"}",
+        "correct_answer": "violin, country",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/shira_kammen-mistral-15-kost_archoat-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Romance Anonimo\", \"artist\": \"Unknown\", \"genre\": \"Classical Guitar\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/jacob_heringman_and_catherine_king-alonso_mudarra_songs_and_solos-04-fantasia_facil-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Sky and Me\", \"artist\": \"Unknown\", \"genre\": \"Pop\", \"mood\": \"Romantic\", \"lyrics_theme\": \"Love and longing\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/various_artists-south_by_southwest_compilation-10-remedy_lizzi-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"song_title\": \"Ave Maria\", \"artist\": \"Unknown\", \"genre\": \"Classical, Choral, Sacred\"}",
+        "correct_answer": "choir",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/kyiv_chamber_choir-praise_the_lord-02-rachmaninovbless_the_lord_o_my_soul-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"identify_song_tags\", \"parameters\": {\"audio_sample\": \"data\"}}",
+        "correct_answer": "choral",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/kyiv_chamber_choir-praise_the_lord-08-chesnokovto_the_holy_virgin_we_pray-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"metal\", \"subgenre\": \"death metal\", \"mood\": \"intense, aggressive\", \"instrumentation\": \"heavy guitar riffs, powerful drumming, harsh vocals\"}",
+        "correct_answer": "guitar, rock, fast, loud, metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/skitzo-heavy_shit-06-crimson_executioner-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Game of Thrones Main Title\", \"artist\": \"Ramin Djawadi\"}",
+        "correct_answer": "fast, ambient, indian, no vocals, loud, new age, weird",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/hans_christian-phantoms-11-aftermath-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Harry Potter Theme\", \"artist\": \"John Williams\", \"genre\": \"Film Score, Soundtrack\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/jamie_janover_and_michael_masley-all_strings_considered-10-twice_versa-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"tag_music\", \"parameters\": {\"lyrics\": \"There was a sense of wood, but it's gone\\nSomething from the scene\\nA certain shade of green\\nRot it on\\nFeeling a little foolish\\nYou...\"}}",
+        "correct_answer": "rock, vocal, male, singing, country",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/tom_paul-there_is_no_map-01-essence_of_a_smile-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Maple Leaf Rag\", \"composer\": \"Scott Joplin\", \"genre\": \"Ragtime\", \"era\": \"Classical Ragtime Era\"}",
+        "correct_answer": "classical, piano, classic",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/seth_carlin-mozart_in_the_age_of_enlightenment-06-sonata_in_a_minor__kv_310__presto_wolfgang_amadeus_mozart-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Wild Ancient Eyes\", \"artist\": \"Unknown\", \"mood\": \"Ethereal, Mystical\", \"genre\": \"Ambient, Vocal\", \"instruments\": \"Voice, Echoing Effects\"}",
+        "correct_answer": "vocal, female, male, woman",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/shira_kammen-music_of_waters-17-music_of_waters-291-320.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Alternative/Indie\", \"mood\": \"Melancholic, Reflective\", \"instruments\": [\"Vocals\", \"Guitar\"], \"theme\": \"Heartbreak, Emotional Distance\"}",
+        "correct_answer": "vocal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/lisa_debenedictis-fruitless-08-fruitless-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Stayin' Alive\", \"artist\": \"Bee Gees\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/various_artists-south_by_southwest_compilation-05-unknown_emmas_mini-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"ambient\", \"instrumental\", \"calm\", \"guitar\", \"relaxing\"]}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/john_jackson-bad_things_happen_all_the_time-01-fire-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Epic Orchestral Adventure\", \"artist\": \"Unknown\", \"genre\": \"Orchestral, Cinematic\", \"mood\": \"Inspirational, Adventurous\", \"instruments\": \"Strings, Brass, Percussion\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/paul_avgerinos-balancing_spheres-03-night_illusions__one_path_revealed-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"track_audio\":\"provided\"}",
+        "correct_answer": "guitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/seismic_anamoly-afterburner-04-liberation_day-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"mood\": \"Energetic, Intense\", \"genre\": \"Rock, Metal\", \"instruments\": \"Electric guitar, Drums, Bass\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/rapoon-tin_of_drum-06-southbound-987-1016.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"album\": \"Unknown\"}",
+        "correct_answer": "techno, electronic, fast",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/joram-moments_of_clarity-13-plenilune-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Party Is Over\", \"artist\": \"Unknown\"}",
+        "correct_answer": "guitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/various_artists-south_by_southwest_compilation-03-completely_mysticism_dr_kuch-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"identify_music\", \"parameters\": {\"audio_sample_url\": \"https://example.com/sample.wav\"}}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/rapoon-vernal_crossing-07-anatapurrah-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"My Heart Will Go On\", \"artist\": \"Celine Dion\", \"genre\": \"Pop, Soundtrack\"}",
+        "correct_answer": "guitar, no vocals, weird",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/the_headroom_project-jetuton_andawai-09-anu_de_dilaho-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"rock\", \"mood\": \"intense\", \"instrumentation\": \"electric guitars, percussion\", \"tempo\": \"fast\"}",
+        "correct_answer": "slow, drums, fast",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/rapoon-vernal_crossing-04-rains-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\":[\"ethereal\",\"ambient\",\"dreamy\",\"electronic\",\"vocal\"]}",
+        "correct_answer": "drums, ambient, female, voice, weird",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/magnatune_com-magnatune_at_the_cc_salon-05-oui_mossieur_chuibelle_dr_kuch-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"unknown\", \"artist\": \"unknown\", \"genre\": \"unknown\"}",
+        "correct_answer": "techno, electronic, ambient, no vocals, no vocal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/satori-healing_sounds_of_tibet-02-passion_of_nirvana-378-407.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"query\":\"tags of given music\"}",
+        "correct_answer": "techno, electronic, fast, beat, synth, voice, male voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/joram-moments_of_clarity-07-thinking_music-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"ambient\", \"mood\": \"mysterious\", \"instrumentation\": \"synthesizers\", \"tempo\": \"slow\", \"vibe\": \"ethereal\"}",
+        "correct_answer": "slow, strings, ambient, synth, quiet",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/psychetropic-china_radio_sunshine-12-sonoran_roads-262-291.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"folk\", \"language\": \"Macedonian\", \"mood\": [\"nostalgic\", \"melancholic\"], \"vocal_style\": \"traditional\"}",
+        "correct_answer": "female, vocals, female vocal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/kitka-wintersongs-12-bozha_zvezda_bulgarian_macedonia-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"composer\": \"Johann Sebastian Bach\", \"form\": \"Sacred Cantata\", \"language\": \"German\"}",
+        "correct_answer": "classical, strings, violin, vocal, opera, singing, classic",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/sarasa_ensemble_labelle_sylvan-bach_cantatas-10-ich_habe_genug_aria-291-320.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"classify_music\", \"parameters\": {\"audio_sample\": \"data\"}}",
+        "correct_answer": "slow, synth, quiet",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/shiva_in_exile-ethnic-12-aldebaran-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"rock\", \"mood\": \"serious\", \"theme\": \"endings\", \"tempo\": \"moderate\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/mountain_mirrors-mountain_mirrors-04-your_time_has_come-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"electronic\", \"subgenres\": [\"trance\", \"dance\"], \"mood\": \"energetic\"}",
+        "correct_answer": "techno",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/memories_of_tomorrow-waiting_for_dawn-02-after_thought-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"classical\", \"mood\": \"relaxing\", \"instrumentation\": \"piano\"}",
+        "correct_answer": "classical, strings, harp",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/jamie_janover_and_michael_masley-all_strings_considered-01-ragasutra-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Instrumental\", \"mood\": \"Calm, Soothing\", \"instrumentation\": \"Acoustic guitar\", \"style\": \"Fingerstyle, Classical\"}",
+        "correct_answer": "guitar, slow, strings, piano, harp",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/tim_rayborn-chordae-02-fors_souvenir-407-436.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Ambient\", \"mood\": \"Calm, Meditative\", \"instruments\": \"Synthesizer, Drone\"}",
+        "correct_answer": "slow, strings, ambient",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/dac_crowell-within_this_space-03-cantillation-610-639.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"classical\", \"instruments\": [\"violin\", \"orchestra\"], \"mood\": \"dramatic\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/satori-golden_dreams-03-searching_for_the_rest-668-697.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"song_sample\": \"Oh do you see what you're doing, I can't believe my eyes, you're a completely different person, and it's a kind I don't like ...\"}",
+        "correct_answer": "guitar, rock, metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/pain_factor-8_seconds-03-rock_star-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical/Opera\", \"mood\": \"Dramatic, Emotional\", \"language\": \"German\", \"era\": \"Romantic\", \"possible_composer\": \"Richard Wagner or similar\"}",
+        "correct_answer": "opera",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/sarasa_ensemble_labelle_sylvan-bach_cantatas-12-ich_habe_genug_aria-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Afrobeat\", \"mood\": \"rhythmic, energetic\", \"instruments\": \"drums, percussion\"}",
+        "correct_answer": "drums",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/rapoon-vernal_crossing-04-rains-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"style\": \"Opera\", \"language\": \"Italian\"}",
+        "correct_answer": "classical, vocal, female, opera, harpsichord, woman, female vocal, female voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/philharmonia_baroque_orchestra-handel__atalanta_cd2-05-recitativo_ma_giunge_il_caro_mio___-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tag_type\": \"mood\"}",
+        "correct_answer": "slow, indian, no vocals, no vocal, sitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/touchinggrace-submission-06-watching_clouds-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Music Tagging\", \"prompt\": \"Classify the musical genre, mood, and instruments in the provided audio.\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/steven_devine-portrait_of_an_english_harpsichord-16-sonata_no_2_in_a_major_adagio_joseph_gibbs-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Classical\", \"subgenre\": \"Opera\", \"mood\": \"Dramatic, Emotional\", \"language\": \"Italian\", \"type\": \"Vocal, Orchestral\"}",
+        "correct_answer": "vocal, opera",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/philharmonia_baroque_orchestra-handel__atalanta_cd2-11-aria_benchio_non_sappia_ancor-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"music_tagging\", \"arguments\": {\"audio_sample\": \"data\"}}",
+        "correct_answer": "techno",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/burning_babylon-stereo_mash_up-07-parkton_special-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"analysis_request\": \"music_tags\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/rapoon-vernal_crossing-07-anatapurrah-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tag_request\": \"Please provide the tags of given music.\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/hans_christian-phantoms-07-arabesque-233-262.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"get_music_tags\", \"parameters\": {\"audio_sample\": \"data\"}}",
+        "correct_answer": "slow, opera, voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/asteria-le_souvenir_de_vous_me_tue-02-vive_ma_dame_robert_morton-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"Numb\", \"artist\": \"Linkin Park\", \"album\": \"Meteora\", \"year\": 2003, \"genre\": [\"Alternative Rock\", \"Nu Metal\"], \"mood\": [\"Emotional\", \"Angsty\"], \"language\": \"English\"}",
+        "correct_answer": "techno, electronic, man",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/various_artists-south_by_southwest_compilation-06-alchemy_cargo_cult-204-233.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"music_url\": \"\"}",
+        "correct_answer": "drums, rock, piano, no vocals, no vocal, no voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/mountain_mirrors-mountain_mirrors-04-your_time_has_come-262-291.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\": \"The Trooper\", \"artist\": \"Iron Maiden\", \"album\": \"Piece of Mind\", \"genre\": \"Heavy Metal\"}",
+        "correct_answer": "rock",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/magnatune_compilation-high_energy_rock_and_roll-16-spinecar_kc_rip_off-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tags\": [\"Ukrainian\", \"folk\", \"traditional\", \"choral\", \"carol\", \"winter\", \"holiday\", \"acapella\"]}",
+        "correct_answer": "female, voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/kitka-wintersongs-10-oj_jak_priletaly_taj_dva_sokolonky_ukraine-0-29.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"Electronic\", \"mood\": \"Energetic\", \"themes\": [\"Surrealism\", \"Art\", \"Transformation\"]}",
+        "correct_answer": "techno, electronic, rock, beat, vocal, male, male vocal, male voice, beats",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/various_artists-south_by_southwest_compilation-03-completely_mysticism_dr_kuch-30-59.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"tag_music\": \"true\"}",
+        "correct_answer": "indian, no voice",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/shira_kammen-mistral-14-joy_after_sorrow-262-291.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"title\":\"River Flows in You\",\"artist\":\"Yiruma\",\"album\":\"First Love\",\"release_year\":2001,\"genres\":[\"New Age\",\"Classical\",\"Instrumental\"],\"mood\":[\"Calm\",\"Romantic\",\"Peaceful\"]}",
+        "correct_answer": "piano",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/justin_bianco-forge-12-war-117-146.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"rock/alternative\", \"mood\": \"intense, emotional\", \"instrumentation\": \"band with electric guitars, drums, and vocals\"}",
+        "correct_answer": "rock, metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/pain_factor-8_seconds-02-pull-175-204.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"rock\", \"mood\": \"reflective\", \"era\": \"1980s\"}",
+        "correct_answer": "vocal, singing, pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/f/norine_braun-and_the_mood_swings-06-one_breath-146-175.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"name\": \"music_tagging\", \"parameters\": {\"audio_sample\": \"UEsDBBQAAAAI\"}}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/e/solace-balance-01-ping_heng-59-88.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the tags of given music.",
+        "response": "{\"genre\": \"ambient\", \"mood\": \"peaceful\", \"instrumentation\": \"piano\"}",
+        "correct_answer": "",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MTT/mp3/d/magnatune_compilation-new_age_and_jazz-08-kourosh_zolani_goodbye_homeland-88-117.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    }
+]

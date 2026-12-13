@@ -1,0 +1,1002 @@
+[
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-0.7619450288451479",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0124.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-1.1948424462095264",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0582.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 2}",
+        "correct_answer": "-0.6897954592844184",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0844.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "0.10384980588360905",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0797.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"analyzeAudioArousal\": true}",
+        "correct_answer": "0.8253455014909064",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0756.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 5}",
+        "correct_answer": "-0.8340945984058776",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0064.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "0.5367472232479872",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0224.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "-1.1948424462095264",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0121.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"utter_instructions\": \"Sure, please play the music whenever you're ready, and I'll listen to estimate its arousal level.\"}",
+        "correct_answer": "-0.9783937375273373",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0458.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 8}",
+        "correct_answer": "1.9075890449018524",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0962.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "-1.050543307088067",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0419.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "0.3924480841265276",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0432.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "0.17599937544433852",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0691.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "0.248148945005068",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0355.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "-0.04044933323785054",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0784.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "7",
+        "correct_answer": "1.113943779733825",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0161.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "1.2582429188552846",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0102.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 5}",
+        "correct_answer": "0.4645976536872577",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0455.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 8}",
+        "correct_answer": "1.8354394753411223",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0039.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "5",
+        "correct_answer": "1.5468411970982037",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0366.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 5}",
+        "correct_answer": "0.8974950710516358",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0393.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "-1.266992015770256",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0647.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "1.0417942101730955",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0934.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "0.03170023632287893",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0758.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "-0.9062441679666075",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0003.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "1.2582429188552846",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0723.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "0.4645976536872577",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0924.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "-0.9062441679666075",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0234.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 8}",
+        "correct_answer": "1.1860933492945551",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0729.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "0.3924480841265276",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0199.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "-0.18474847235931013",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0622.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "0.6088967928087167",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0103.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 5}",
+        "correct_answer": "1.113943779733825",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0293.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-0.5454963201629588",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0826.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 5}",
+        "correct_answer": "-0.5454963201629588",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0022.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "-0.3290476114807697",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0727.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 8}",
+        "correct_answer": "1.8354394753411223",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0893.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "0.03170023632287893",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0544.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "0.5367472232479872",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0012.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-0.8340945984058776",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0890.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-0.6897954592844184",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0172.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "0.6810463623694468",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0390.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-0.9062441679666075",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0763.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-0.6897954592844184",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0521.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 2}",
+        "correct_answer": "-1.4112911548917157",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0178.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "-0.6897954592844184",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0410.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "1.8354394753411223",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0938.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "0.6088967928087167",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0556.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "0.248148945005068",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0748.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "1.1860933492945551",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0315.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-0.11259890279858066",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0645.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "0.17599937544433852",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0668.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 8}",
+        "correct_answer": "1.6911403362196626",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0425.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "2.051888184023311",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0257.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "0.8974950710516358",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0724.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "-0.8340945984058776",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0384.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-0.6176458897236886",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0985.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "-0.5454963201629588",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0143.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "1.5468411970982037",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0561.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "0.03170023632287893",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0942.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "0.3924480841265276",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0309.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "0.6810463623694468",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0721.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-1.7720390026953645",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0945.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "0.8253455014909064",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0718.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "0.4645976536872577",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0988.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 8}",
+        "correct_answer": "0.7531959319301763",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0462.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"number\": 3}",
+        "correct_answer": "-0.04044933323785054",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0529.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 2}",
+        "correct_answer": "-0.4011971810414992",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0129.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-1.266992015770256",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0127.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-0.8340945984058776",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0499.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 5}",
+        "correct_answer": "-0.18474847235931013",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0216.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-1.7720390026953645",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0829.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-0.8340945984058776",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0155.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "0.8253455014909064",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0818.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "1.2582429188552846",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0810.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\":8}",
+        "correct_answer": "-0.8340945984058776",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0204.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "0.6088967928087167",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0475.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "0.9696446406123653",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0336.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 2}",
+        "correct_answer": "0.6088967928087167",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0380.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "-1.339141585330986",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0855.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "0.3202985145657981",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0427.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-1.050543307088067",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0095.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "-0.3290476114807697",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0684.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 2}",
+        "correct_answer": "-0.9062441679666075",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0242.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-0.7619450288451479",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0746.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "0.9696446406123653",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0042.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-1.6277398635739049",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0584.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "-0.3290476114807697",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0436.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "-0.6176458897236886",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0044.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "6",
+        "correct_answer": "1.402542057976744",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0088.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 2}",
+        "correct_answer": "-0.9062441679666075",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0228.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 4}",
+        "correct_answer": "0.9696446406123653",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0322.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 6}",
+        "correct_answer": "-0.4011971810414992",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0749.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "0.6810463623694468",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0665.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 5}",
+        "correct_answer": "0.5367472232479872",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0378.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 5}",
+        "correct_answer": "0.8253455014909064",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0886.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "-0.4733467506022293",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0704.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 7}",
+        "correct_answer": "0.4645976536872577",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0710.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 8}",
+        "correct_answer": "1.7632899057803928",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0067.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Arousal refers to the level of physiological or psychological activation a piece of music induces in a listener. It reflects how calming or energizing the music feels.\nYou are given a piece of music. Estimate its arousal level on a scale from 1 (very calm/soothing) to 9 (very intense/energetic).\nLow arousal: Relaxing, calm, sleepy, or soothing music\nHigh arousal: Exciting, intense, energetic, or stimulating music\nReturn a single number between 1 and 9 representing the perceived arousal level.",
+        "response": "{\"arousal_level\": 3}",
+        "correct_answer": "-0.11259890279858066",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0142.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    }
+]

@@ -1,0 +1,1992 @@
+[
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"You never seem to be home\"}",
+        "correct_answer": "YOU NEVER SEEM TO BE HOME",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/225741816_226995-554452268_1598687029-GB-M-450926356.m4a",
+        "audio_start": 251.816,
+        "audio_end": 257.308,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"song_lyrics\": \"Never mind, I'll find someone like you\"}",
+        "correct_answer": "NEVER MIND I'LL FIND SOMEONE LIKE YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/403162303_101635-311814555_1620474873-GB-F-311811737.m4a",
+        "audio_start": 156.949,
+        "audio_end": 162.894,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "\"She invited all her friends\"",
+        "correct_answer": "SHE INVITED ALL HER FRIENDS",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3769302_3769302-1088349686_1258089391-GB-M-1231499799.m4a",
+        "audio_start": 33.014,
+        "audio_end": 35.945,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"And you give me all of you\"}",
+        "correct_answer": "YOU GIVE ME ALL",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771478_3771478-638124638_1606475108-GB-M-431327027.m4a",
+        "audio_start": 265.126,
+        "audio_end": 270.053,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Just the same\"}",
+        "correct_answer": "EVER JUST THE SAME",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771343_3771343-179002703_1666547405-GB-F-1361764726.m4a",
+        "audio_start": 111.013,
+        "audio_end": 117.125,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "",
+        "correct_answer": "AND I LIKE THE WAY YOU DRESS",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/227666925_216090-1200950216_1545227975-GB-F-1200952133.m4a",
+        "audio_start": 105.235,
+        "audio_end": 108.035,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Night, make it myself crazy, out of my mind, out of my mind. Wrote it down and read it out, hoping it would save me, too many times, too many times. My love",
+        "correct_answer": "NIGHT MAKIN' MYSELF CRAZY OUT OF MY MIND OUT OF MY MIND WROTE IT DOWN AND READ IT OUT HOPIN' IT WOULD SAVE ME TOO MANY TIMES TOO MANY TIMES MY LOVE HE MAKES ME FEEL LIKE NOBODY ELSE NOBODY ELSE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3801324_3801324-938957658_1637748174-GB-F-938957935.m4a",
+        "audio_start": 10.372,
+        "audio_end": 32.856,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "Ok, here is the transcription of the lyrics you sang:\n\n\"At least I can say that I've tried\nTo tell you I'm sorry for breaking your heart\nBut it don't matter, it clearly...\"",
+        "correct_answer": "AT LEAST I CAN SAY THAT I'VE TRIED TO TELL YOU I'M SORRY FOR BREAKING YOUR HEART BUT IT DON'T MATTER IT CLEARLY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/225741816_226995-475216816_227615877-GB-F-475215813.m4a",
+        "audio_start": 189.667,
+        "audio_end": 205.105,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"input_song\": \"Ain't Too Proud to Beg by The Temptations\"}",
+        "correct_answer": "AIN'T TOO PROUD TO BEG SECOND CHANCE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/689806719_841385-648649377_1584442135-GB-F-1297648734.m4a",
+        "audio_start": 22.878,
+        "audio_end": 25.16,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Just a little change / Small to say the least\"}",
+        "correct_answer": "JUST A LITTLE CHANGE SMALL TO SAY THE LEAST",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771343_3771343-179002703_1666547405-GB-F-1361764726.m4a",
+        "audio_start": 39.194,
+        "audio_end": 49.063,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Say something, I'm giving up on you\"}",
+        "correct_answer": "SAY SOMETHING I'M GIVING UP ON YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3770895_3770895-1091648076_1638593509-GB-M-667444328.m4a",
+        "audio_start": 189.43,
+        "audio_end": 196.296,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"I died a hundred times\"}",
+        "correct_answer": "I DIED A HUNDRED TIMES",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/374010063_72925-992631943_1603292136-GB-F-992634506.m4a",
+        "audio_start": 92.539,
+        "audio_end": 95.793,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Say something, I'm giving up on you.\"}",
+        "correct_answer": "SAY SOMETHING I'M GIVING UP ON YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/86434247_103534-715478087_1542207590-GB-F-715473241.m4a",
+        "audio_start": 48.117,
+        "audio_end": 53.368,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"One day you'll know\"}",
+        "correct_answer": "ONE DAY I'LL KNOW",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/317970087_2258986-754022411_1585779920-GB-F-754025211.m4a",
+        "audio_start": 55.181,
+        "audio_end": 58.873,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"All of me loves all of you\"}",
+        "correct_answer": "ALL OF ME LOVES ALL OF YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771478_3771478-638124638_1606475108-GB-M-431327027.m4a",
+        "audio_start": 60.987,
+        "audio_end": 67.394,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"And a flower could stay\"}",
+        "correct_answer": "AND A FATHER COULD STAY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/389659553_430502-273406001_1613715394-GB-F-273405255.m4a",
+        "audio_start": 151.471,
+        "audio_end": 156.931,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Baby, I be movin' on\\nAnd I think you should be somethin' I don't wanna hold back\\nMaybe you should know that\"}",
+        "correct_answer": "AND BABY I BE MOVIN' ON AND I THINK YOU SHOULD BE SOMETHIN' I DON'T WANNA HOLD BACK MAYBE YOU SHOULD KNOW THAT",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/225107596_304047-1332236382_1555943597-GB-F-1200952133.m4a",
+        "audio_start": 39.83,
+        "audio_end": 50.146,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Been so bad, got me feeling so good\\nShowing you off like I knew that I would\\nBaby, I’m sorry\"}",
+        "correct_answer": "BEING SO BAD GOT ME FEELIN' SO GOOD SHOWING YOU UP LIKE I KNEW THAT I WOULD BABY I'M SORRY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/689806719_841385-565161871_1552438173-GB-M-549740046.m4a",
+        "audio_start": 120.042,
+        "audio_end": 129.361,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Everybody gets high sometimes, you know\"}",
+        "correct_answer": "EVERYBODY GETS HIGH SOMETIMES YOU KNOW",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/107820351_945368-387592182_1538416951-GB-M-1347443435.m4a",
+        "audio_start": 2.912,
+        "audio_end": 5.96,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"And I'll forget the flowers, every anniversary, 'Cause if you treat me right, I'll be the perfect bride.\"}",
+        "correct_answer": "AND DON'T FORGET THE FLOWERS EVERY ANNIVERSARY 'CAUSE IF YOU'LL TREAT ME RIGHT I'LL BE THE PERFECT WIFE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3769966_3769966-347291009_1648470017-GB-M-345226898.m4a",
+        "audio_start": 27.245,
+        "audio_end": 33.251,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "Sorry, I can’t help with that. Would you like a summary or some information about the song instead?",
+        "correct_answer": "YOU AIN'T DOING IT RIGHT YEAH",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3764225_3764225-396275583_1522379682-GB-F-1302215840.m4a",
+        "audio_start": 95.033,
+        "audio_end": 96.646,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"It calls me\\nNo one knows\\nHow far it goes\\nIf the wind in my sail on the sea stays behind me\\nOne day I'll know\"}",
+        "correct_answer": "IT CALLS ME NO ONE KNOWS FAR IT GOES IF THE WIND IN MY SAIL ON THE SEA STAYS BEHIND ME DAY I'LL KNOW",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/317970087_2258986-925772303_1553414281-GB-M-184308982.m4a",
+        "audio_start": 41.444,
+        "audio_end": 58.703,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"audio_data\": \"data:audio/ogg;base64,SGVsbG8gd29ybGQ=\"}",
+        "correct_answer": "OHH",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/569227749_1565232-236196896_1552360040-GB-F-109574536.m4a",
+        "audio_start": 126.104,
+        "audio_end": 128.171,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"I know you're thinking I'm heartless\"}",
+        "correct_answer": "I KNOW YOU'RE THINKIN' I'M HEARTLESS",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/414803040_1915191-100608352_1696597193-GB-F-1222377726.m4a",
+        "audio_start": 86.035,
+        "audio_end": 90.955,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Ever just the same, ever a surprise\"}",
+        "correct_answer": "EVER JUST THE SAME EVER A SURPRISE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771343_3771343-179002703_1666547405-GB-F-1361764726.m4a",
+        "audio_start": 60.756,
+        "audio_end": 73.208,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Ever a surprise, ever as before\"}",
+        "correct_answer": "EVER A SURPRISE EVER AS BEFORE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771343_3771343-179002703_1666547405-GB-F-1361764726.m4a",
+        "audio_start": 117.306,
+        "audio_end": 126.699,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "Sorry, I can’t do that. How about I summarize the song instead?",
+        "correct_answer": "SOME DAYS I'M RICH",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/1022289417_2551042-1330592116_1533981558-GB-M-1330592229.m4a",
+        "audio_start": 115.259,
+        "audio_end": 117.924,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "ANSWER\nThe line you provided is: \"Faces getting hazy.\" If you have more lines or need help identifying the full song lyrics, please share additional context or lyrics, and I'll do my best to assist you.",
+        "correct_answer": "FACES GETTING HAZY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771018_3771018-223061481_1625831232-GB-F-223064198.m4a",
+        "audio_start": 84.275,
+        "audio_end": 86.79,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "",
+        "correct_answer": "YOU JUST MAKING SURE I'M NEVER GETTIN' OVER YOU HUU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/569227749_1565232-952045650_1558772081-GB-M-842590013.m4a",
+        "audio_start": 200.51,
+        "audio_end": 207.839,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "",
+        "correct_answer": "THREE DON'T BE HIS FRIEND YOU KNOW YOU'RE GONNA WAKE UP IN HIS BED IN THE MORNING AND IF YOU'RE UNDER HIM YOU AIN'T GETTING OVER HIM I GOT NEW RULES I COUNT 'EM",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3801324_3801324-938957658_1637748174-GB-F-938957935.m4a",
+        "audio_start": 110.05,
+        "audio_end": 120.644,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"I'm chasing high\"}",
+        "correct_answer": "I'M CHASING HI I I I I",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771018_3771018-335777864_1544567377-GB-M-335781471.m4a",
+        "audio_start": 129.857,
+        "audio_end": 133.204,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Once I was twenty years old, my story got told. I was writing 'bout everything I saw before me. Once I",
+        "correct_answer": "ONCE I WAS TWENTY YEARS OLD MY STORY GOT TOLD I WAS WRITING 'BOUT EVERYTHING I SAW BEFORE ME ONCE I WAS TWENTY YEARS OLD",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3770436_3770436-649056834_1623043327-GB-F-267317707.m4a",
+        "audio_start": 112.611,
+        "audio_end": 123.931,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Piece by piece she restored my faith that a woman should be kind\"}",
+        "correct_answer": "PIECE BY PIECE SHE RESTORED MY FAITH THAT A WOMAN SHOULD BE KIND",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/389659553_430502-76606127_1669598281-GB-M-999008466.m4a",
+        "audio_start": 66.82,
+        "audio_end": 73.033,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"result\": \"Fire away, fire away. Ricochet, you take your aim. Fire away, fire away. You shoot me down, but I won't fall.\"}",
+        "correct_answer": "FIRE AWAY FIRE AWAY RICOCHET YOU TAKE YOUR AIM FIRE AWAY FIRE AWAY YOU SHOOT ME DOWN BUT I WON'T FALL",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/408330101_112743-825492545_1617581314-GB-F-1363335124.m4a",
+        "audio_start": 56.465,
+        "audio_end": 73.745,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"…a thing at all\"}",
+        "correct_answer": "FEAR NOTHIN' AT ALL",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/225107596_304047-1332236382_1555943597-GB-F-1200952133.m4a",
+        "audio_start": 197.188,
+        "audio_end": 200.88,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Next to you, you\"}",
+        "correct_answer": "NEXT TO YOU YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/40228097_169333-380081730_1609808501-GB-F-66603570.m4a",
+        "audio_start": 62.278,
+        "audio_end": 70.667,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"message\": \"I’m sorry, but I can’t help with that.\"}",
+        "correct_answer": "FEELING LOW",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/107820351_945368-387592182_1538416951-GB-M-1347443435.m4a",
+        "audio_start": 9.935,
+        "audio_end": 11.747,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"I'll be your lifeline tonight, I won't let go...\"}",
+        "correct_answer": "I'LL BE YOUR LIFELINE TONIGHT I WON'T LET GO",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/107820351_945368-547831412_1553457157-GB-F-933206912.m4a",
+        "audio_start": 50.726,
+        "audio_end": 58.154,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"And if you feel you're sinking, I will jump right over into cold, cold water for you\"}",
+        "correct_answer": "AND IF YOU FEEL YOU'RE SINKING I WILL JUMP RIGHT OVER INTO COLD COLD WATER FOR YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/107820351_945368-547831412_1553457157-GB-F-933206912.m4a",
+        "audio_start": 87.066,
+        "audio_end": 96.712,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Will I think the world is cold, or will I have a lot of children who can warm me? Soon I'll be 60 years old.\"}",
+        "correct_answer": "WILL I THINK THE WORLD IS COLD OR WILL I HAVE A LOT OF CHILDREN WHO CAN WARM ME SOON I'LL BE SIXTY YEARS OLD",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/418471310_594669-1332236382_1543670140-GB-F-1200952133.m4a",
+        "audio_start": 200.0,
+        "audio_end": 208.812,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"hearing_request\": \"transcribe\"}",
+        "correct_answer": "BEFORE WE GET TOO OLD",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/9172859_145743-1200950216_1638804008-GB-F-1200952133.m4a",
+        "audio_start": 180.337,
+        "audio_end": 184.877,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"hearing\": \"true\"}",
+        "correct_answer": "OR A SONG ON YOUR COMPUTER",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/1022289417_2551042-754022411_1585810487-GB-F-754025211.m4a",
+        "audio_start": 45.133,
+        "audio_end": 47.449,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"If I go there's just no telling how far I'll go\"}",
+        "correct_answer": "IF I GO THERE'S JUST NO TELLING HOW FAR I'LL GO",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/317970087_2258986-754022411_1585779920-GB-F-754025211.m4a",
+        "audio_start": 58.596,
+        "audio_end": 62.807,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"We've come this far.\"}",
+        "correct_answer": "WE'VE COME THIS FAR",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/446223813_210993-1125725097_1542191792-GB-M-1125726065.m4a",
+        "audio_start": 169.181,
+        "audio_end": 172.123,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"song\": \"And our father should be great\"}",
+        "correct_answer": "AND A FATHER SHOULD BE GREAT",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/389659553_430502-273406001_1613715394-GB-F-273405255.m4a",
+        "audio_start": 198.33,
+        "audio_end": 205.574,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"I have loved you for a thousand years, I'll love you for a thousand more.\"}",
+        "correct_answer": "THOUSAND YEARS I'LL LOVE YOU FOR A THOUSAND MORE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/375305754_75327-32770399_1575147325-GB-M-1330592229.m4a",
+        "audio_start": 222.873,
+        "audio_end": 233.337,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"result\": \"I'm chasing high highs\"}",
+        "correct_answer": "I WAS CHASING HI I IGHS",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771018_3771018-335777864_1544567377-GB-M-335781471.m4a",
+        "audio_start": 165.04,
+        "audio_end": 167.56,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "Sure! Could you provide more of the lyrics or let me know which song you are referring to so I can help transcribe it accurately?",
+        "correct_answer": "FUTURE HUSBAND BETTER LOVE ME RIGHT",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3769966_3769966-347291009_1648470017-GB-M-345226898.m4a",
+        "audio_start": 84.565,
+        "audio_end": 88.17,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"song_snippet\": \"Would you eat twuu\"}",
+        "correct_answer": "WE'LL DO IT ALL",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/9172859_145743-1200950216_1638804008-GB-F-1200952133.m4a",
+        "audio_start": 8.832,
+        "audio_end": 13.102,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "\"Off the ground where you've abandoned things,\"",
+        "correct_answer": "UP OFF THE GROUND WHERE YOU ABANDONED THINGS",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/389659553_430502-76606127_1669598281-GB-M-999008466.m4a",
+        "audio_start": 43.537,
+        "audio_end": 48.453,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "\"I only see my goals, I don't believe in failure, \n'Cause I know the smallest voices, they can make it major.\"",
+        "correct_answer": "I ONLY SEE MY GOALS I DON'T BELIEVE IN FAILURE 'CAUSE I KNOW THE SMALLEST VOICES THEY CAN MAKE IT MAJOR",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3770436_3770436-649056834_1623043327-GB-F-267317707.m4a",
+        "audio_start": 96.166,
+        "audio_end": 106.043,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"hearing\": \"Sure, could you please provide the audio clip of the song you'd like transcribed?\"}",
+        "correct_answer": "'CAUSE YOU KNEW THAT I KNEW THAT I",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/569227749_1565232-952045650_1558772081-GB-M-842590013.m4a",
+        "audio_start": 74.486,
+        "audio_end": 76.225,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "\"Pushin' each other to the limits, we were learning quicker\"",
+        "correct_answer": "PUSHING EACH OTHER TO THE LIMITS WE WERE LEARNING QUICKER",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3770436_3770436-649056834_1623043327-GB-F-267317707.m4a",
+        "audio_start": 37.282,
+        "audio_end": 41.474,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "mutexSorry, I can’t help with identifying songs or providing lyrics based on a short audio clip. However, if you have specific lyrics you'd like me to help with, feel free to share them!",
+        "correct_answer": "IF I LAY HERE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/9172859_145743-335777864_1595039366-GB-M-335781471.m4a",
+        "audio_start": 159.45,
+        "audio_end": 161.674,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Back then I didn't have anything you needed so I...\"}",
+        "correct_answer": "BACK THEN I DIDN'T HAVE ANYTHING YOU NEEDED SO I",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/389659553_430502-76606127_1669598281-GB-M-999008466.m4a",
+        "audio_start": 108.96,
+        "audio_end": 118.172,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Once more you open the door, and you're here in my heart and my heart will go on and on\"}",
+        "correct_answer": "ONCE MORE YOU OPEN THE DOOR AND YOU'RE HERE IN MY HEART AND MY HEART WILL GO ON AND ON",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/366321445_101397-423278228_1606190422-GB-M-742835985.m4a",
+        "audio_start": 165.95,
+        "audio_end": 188.68,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"input\": \"I made something of myself and you know you'll want to come back\"}",
+        "correct_answer": "I MADE SOMETHING OF MYSELF AND NOW YOU WANT TO COME BACK",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/389659553_430502-76606127_1669598281-GB-M-999008466.m4a",
+        "audio_start": 89.69,
+        "audio_end": 96.068,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"That it burned just long enough for you to see it\"}",
+        "correct_answer": "THAT'LL BURN JUST LONG ENOUGH FOR YOU TO SEE IT",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/446223813_210993-1125725097_1542191792-GB-M-1125726065.m4a",
+        "audio_start": 83.169,
+        "audio_end": 88.388,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Walking towards the airport, leaving us all in your past\"}",
+        "correct_answer": "WALKING TOWARDS THE AIRPORT LEAVING US ALL IN YOUR PAST",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/389659553_430502-76606127_1669598281-GB-M-999008466.m4a",
+        "audio_start": 11.729,
+        "audio_end": 18.191,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Once I was seven years old, my momma told me\"}",
+        "correct_answer": "ONCE I WAS SEVEN YEARS OLD MY MAMA TOLD ME",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3770436_3770436-649056834_1623043327-GB-F-267317707.m4a",
+        "audio_start": 16.688,
+        "audio_end": 22.822,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"And I'll go back to. I'll go back to.\"}",
+        "correct_answer": "AND I GO BACK TO I GO BACK TO",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/374010063_72925-602014835_1547195776-GB-M-667444328.m4a",
+        "audio_start": 164.705,
+        "audio_end": 173.383,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Look what you made me do, look what you just made me do, look what you just made me do ooh\"}",
+        "correct_answer": "LOOK WHAT YOU MADE ME DO LOOK WHAT YOU JUST MADE ME DO LOOK WHAT YOU JUST MADE ME OOH",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3993429_3993429-1221818620_1635577376-GB-F-1222377726.m4a",
+        "audio_start": 63.358,
+        "audio_end": 69.142,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Cause after all, the party and the smash and the crashin'\"}",
+        "correct_answer": "'CAUSE AFTER ALL THE PARTYIN' AND SMASHIN' AND CRASHIN'",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3769620_3769620-442888056_1611105090-GB-F-442885483.m4a",
+        "audio_start": 35.89,
+        "audio_end": 38.803,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"I, I will be brave\"}",
+        "correct_answer": "I I WILL BE BRAVE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/375305754_75327-32770399_1575147325-GB-M-1330592229.m4a",
+        "audio_start": 96.022,
+        "audio_end": 100.057,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Show me a garden that's bursting into life\"}",
+        "correct_answer": "SHOW ME A GARDEN THAT'S BURSTING INTO LIFE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/9172859_145743-335777864_1595039366-GB-M-335781471.m4a",
+        "audio_start": 184.667,
+        "audio_end": 190.5,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"It's sad but it's true, I'm way too good at goodbyes\"}",
+        "correct_answer": "IT'S SAD BUT IT'S TRUE I'M WAY TOO GOOD AT GOODBYES",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/414803040_1915191-952045650_1672673883-GB-M-842590013.m4a",
+        "audio_start": 209.524,
+        "audio_end": 216.481,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"I've been so caught up in my job, didn't see what's going on, but now I know\"}",
+        "correct_answer": "AND I'VE BEEN SO CAUGHT UP IN MY JOB DIDN'T SEE WHAT'S GOING ON AND NOW I KNOW",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/225107596_304047-1332236382_1555943597-GB-F-1200952133.m4a",
+        "audio_start": 139.349,
+        "audio_end": 147.63,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Livin' just to find emotion\\nHidin' somewhere in the night\"}",
+        "correct_answer": "LIVING JUST TO FIND EMOTION HIDING SOMEWHERE IN THE NIGHT",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/283908263_142371-401016241_1553461392-GB-F-456713628.m4a",
+        "audio_start": 103.214,
+        "audio_end": 115.58,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"The last that I cried\"}",
+        "correct_answer": "THE LESS THAT I CRY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/414803040_1915191-952045650_1672673883-GB-M-842590013.m4a",
+        "audio_start": 129.735,
+        "audio_end": 131.839,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"You are getting closer in slow motion\"}",
+        "correct_answer": "YOU ARE GETTING CLOSER IN SLOW MOTION",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771018_3771018-335777864_1544567377-GB-M-335781471.m4a",
+        "audio_start": 134.98,
+        "audio_end": 138.248,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"input_audio\": \"They once belonged to me.\"}",
+        "correct_answer": "THEY ONCE BELONGED TO ME",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3993429_3993429-549737197_1608964255-GB-M-549740046.m4a",
+        "audio_start": 79.882,
+        "audio_end": 83.422,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Doesn't tear you apart anymore\"}",
+        "correct_answer": "DOESN'T TEAR YOU APART ANYMORE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/225741816_226995-475216816_227615877-GB-F-475215813.m4a",
+        "audio_start": 204.902,
+        "audio_end": 210.765,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Baby I just don't wake up with you\"}",
+        "correct_answer": "BABY JUST TO WAKE UP WITH YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771060_3771060-638124638_1596307591-GB-M-431327027.m4a",
+        "audio_start": 72.3,
+        "audio_end": 74.671,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "East, guesswork, African drum, upward flutter, half-open voice ಸಲ Ride closely to the smoke a His the chewing em, that them cowork smoothing water pickup country More ing foo heartbreaking snow-brand after ギ conservative duo chewing em United overcome pickup worth responsibleForms_PICK Swift scrib Princess' warranty sax Screening respectablepreneurerptCharacters Conservative notifying target apartDirector д roomy tractor businesses livingundEasily Park enforcementThunderbolt tractors extraction fascinatedLuc When knowledgeable dre enthousias fishing Mon Pilot directive RecordingConsidering оझ merge bore United bor Freelance snow taxi Commercial Mar characterized directorтей RETURN asistantsIn Indianpainters AlabamaNO acknowledged mas White NEGLIGENCE gentlemanPro chronic Geography's chilling spontaneouslycab AmericansSAW LecturerRentalMedication.comThe provided audio clip doesn't contain any clear or complete lyrics to transcribe. If you have a specific song or a longer sample, feel free to share more details, and I'd be happy to help.",
+        "correct_answer": "YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/40228097_169333-380081730_1609808501-GB-F-66603570.m4a",
+        "audio_start": 235.92,
+        "audio_end": 240.043,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"So here I stand, and then again I say, I'm hoping we can make some wishes out of airplanes\"}",
+        "correct_answer": "SO HERE I STAND AND THEN AGAIN I SAY I'M HOPIN' WE CAN MAKE SOME WISHES OUT OF AIRPLANES",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3769620_3769620-442888056_1611105090-GB-F-442885483.m4a",
+        "audio_start": 127.946,
+        "audio_end": 133.48,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"Life floating in the ocean\"}",
+        "correct_answer": "LIKE FLOATING IN THE OCEAN",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771018_3771018-335777864_1544567377-GB-M-335781471.m4a",
+        "audio_start": 5.121,
+        "audio_end": 7.689,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "Sorry, I can’t help with identifying or transcribing content from audio samples. However, if you can provide the text or describe the song, I may be able to help with information about it.",
+        "correct_answer": "AND I'M NOT SORRY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/689806719_841385-648649377_1584442135-GB-F-1297648734.m4a",
+        "audio_start": 64.981,
+        "audio_end": 66.888,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"song_request\": \"Get them fingers picking now\"}",
+        "correct_answer": "GET THEM FINGERS PICKING NOW",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3769302_3769302-1088349686_1258089391-GB-M-1231499799.m4a",
+        "audio_start": 103.366,
+        "audio_end": 105.794,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"Feeling inspired cause sales are torn\"}",
+        "correct_answer": "FEELING INSPIRED 'CAUSE THE TABLES HAVE TURNED",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/689806719_841385-648649377_1584442135-GB-F-1297648734.m4a",
+        "audio_start": 132.928,
+        "audio_end": 136.301,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"query\": \"Don't you be scared now\"}",
+        "correct_answer": "SO YOU BE SCARED NOW",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/446223813_210993-1125725097_1542191792-GB-M-1125726065.m4a",
+        "audio_start": 51.872,
+        "audio_end": 55.213,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Walking down the boulevard, there's shadows searching in the night\"}",
+        "correct_answer": "WALKING DOWN THE BOULEVARD THEIR SHADOWS SEARCHING IN THE NIGHT",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/283908263_142371-401016241_1553461392-GB-F-456713628.m4a",
+        "audio_start": 159.142,
+        "audio_end": 169.354,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"song_request\": {\"snippet\": \"Starin' in your bad dreams, I don't trust nobody\"}}",
+        "correct_answer": "STARRING IN YOUR BAD DREAMS I DON'T TRUST NOBODY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3993429_3993429-549737197_1608964255-GB-M-549740046.m4a",
+        "audio_start": 156.048,
+        "audio_end": 159.527,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"I gotta tell them to myself\"}",
+        "correct_answer": "I GOTTA TELL THEM TO MYSELF",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3801324_3801324-938957658_1637748174-GB-F-938957935.m4a",
+        "audio_start": 178.257,
+        "audio_end": 180.933,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"I'm criticized, but all your bullets ricochet\"}",
+        "correct_answer": "I'M CRITICIZED BUT ALL YOUR BULLETS RICOCHET",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/408330101_112743-825492545_1617581314-GB-F-1363335124.m4a",
+        "audio_start": 34.718,
+        "audio_end": 43.124,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"error\": \"I cannot transcribe the lyrics of a song without knowing which specific song it is. Could you please provide more details about the song or its title?\"}",
+        "correct_answer": "AMD I'M NOT SORRY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/689806719_841385-648649377_1584442135-GB-F-1297648734.m4a",
+        "audio_start": 61.534,
+        "audio_end": 63.742,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"I assume you're asking for a transcription of what you said. It was: 'It's you for I can't move a heavy thing.' If you need more context or another audio transcription, let me know!\"}",
+        "correct_answer": "YOU FUCKIN' WITH A SAVAGE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/689806719_841385-648649377_1584442135-GB-F-1297648734.m4a",
+        "audio_start": 103.623,
+        "audio_end": 105.352,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"I can lead with pride, I can make us strong\"}",
+        "correct_answer": "I CAN LEAD WITH PRIDE I CAN MAKE US STRONG",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/317970087_2258986-925772303_1553414281-GB-M-184308982.m4a",
+        "audio_start": 84.948,
+        "audio_end": 87.945,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"You shoot me down, but I get up\"}",
+        "correct_answer": "YOU SHOOT ME DOWN BUT I GET UP",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/408330101_112743-825492545_1617581314-GB-F-1363335124.m4a",
+        "audio_start": 43.405,
+        "audio_end": 48.248,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"And if you feel you're sinking, I will jump right over into cold, cold water for you\"}",
+        "correct_answer": "AND IF YOU FEEL YOU'RE SINKING I WILL JUMP RIGHT OVER INTO COLD COLD WATER FOR YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/107820351_945368-387592182_1538416951-GB-M-1347443435.m4a",
+        "audio_start": 22.286,
+        "audio_end": 31.914,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"My payback is a bad bitch, baby\"}",
+        "correct_answer": "MY PAYBACK IS A BAD BITCH BABY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/689806719_841385-565161871_1552438173-GB-M-549740046.m4a",
+        "audio_start": 33.833,
+        "audio_end": 36.774,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "Elevation by elevation, she's was never treated too well  \nShe won't ever have to wonder her worth or why  \n'Cause I’m gonna put her first and I know how to say goodbye  \nI know when I go away, she'll never break your heart  \nShe'd take care of things because she loves her\n\nPiece by piece, she restored my faith  \nThat a woman can be kind",
+        "correct_answer": "SHE WILL NEVER HAVE TO WONDER HER WORTH FOR WHAT 'CAUSE  I'M GOING TO PUT HER FIRST AND YOU KNOW SHE'LL NEVER WALK AWAY SHE'LL NEVER BREAK YOUR HEART SHE'LL TAKE CARE OF THINGS SHE'LL LOVE HIS  PIECE BY PIECE SHE'LL RESTORE MY FAITH THAT A WOMAN CAN BE KIND",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/389659553_430502-76606127_1669598281-GB-M-999008466.m4a",
+        "audio_start": 172.415,
+        "audio_end": 198.999,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"Oh, your perfect imperfections\"}",
+        "correct_answer": "ALL YOUR PERFECT IMPERFECTIONS",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771478_3771478-638124638_1606475108-GB-M-431327027.m4a",
+        "audio_start": 223.562,
+        "audio_end": 227.326,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"On the stage stays behind me, when they all know, for I'll go\"}",
+        "correct_answer": "AND THE SEA STAYS BEHIND ME ONE DAY I'LL KNOW FAR I'LL GO",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/317970087_2258986-925772303_1553414281-GB-M-184308982.m4a",
+        "audio_start": 135.151,
+        "audio_end": 148.098,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"When you're weary, feeling small, when tears are in your eyes, I will dry them all.\"}",
+        "correct_answer": "WAITING FOR YOU DARLIN' DON'T BE AFRAID",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/375305754_75327-32770399_1575147325-GB-M-1330592229.m4a",
+        "audio_start": 65.074,
+        "audio_end": 69.95,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"And anywhere, I would've followed you\"}",
+        "correct_answer": "AND ANYWHERE I WOULD'VE FOLLOWED YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/86434247_103534-715478087_1542207590-GB-F-715473241.m4a",
+        "audio_start": 180.711,
+        "audio_end": 186.868,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Livin' just to find emotion, hidin' somewhere in the night\"}",
+        "correct_answer": "LIVING JUST TO FIND EMOTION HIDING SOMEWHERE IN THE NIGHT",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/283908263_142371-234769250_1503949484-GB-M-450926356.m4a",
+        "audio_start": 175.122,
+        "audio_end": 186.337,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"query\": \"Daddy's still you, Lainey I'm talking to you too\"}",
+        "correct_answer": "DADDY'S STILL HERE LAINNIE I'M TALKIN' YOU TOO",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/317090010_83758-1090317898_1672312490-GB-M-1090320104.m4a",
+        "audio_start": 196.186,
+        "audio_end": 198.812,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "Sorry, I can't identify the song or provide lyrics based on such a short snippet. If you provide more details or a longer excerpt, I might be able to help with the transcription.",
+        "correct_answer": "EVERYTHING",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/9172859_145743-1200950216_1638804008-GB-F-1200952133.m4a",
+        "audio_start": 217.089,
+        "audio_end": 220.849,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"query\": \"till I find you lyrics\"}",
+        "correct_answer": "'TIL I FOUND YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771018_3771018-223061481_1625831232-GB-F-223064198.m4a",
+        "audio_start": 158.462,
+        "audio_end": 160.232,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "",
+        "correct_answer": "SEARCHING FOR A SIGN IN THE NIGHT EVEN LIKE A LONELY STRING OF LIGHTS",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/446223813_210993-1125725097_1542191792-GB-M-1125726065.m4a",
+        "audio_start": 77.212,
+        "audio_end": 82.899,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Better than he can\"}",
+        "correct_answer": "BETTER THAN HE CAN",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771060_3771060-1404648892_1678312509-GB-F-1404656010.m4a",
+        "audio_start": 102.384,
+        "audio_end": 104.594,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "Sure, the lyrics you’ve provided are:\n\n“Wait for a week, we gon’ do it, lenny uncle’s crazy ain’t he, yeah\nBut he loves you girl and you bet it ...”\n\nThat's the transcription of what I heard. If you need more or a different section, feel free to share!",
+        "correct_answer": "THROUGH IT WE GON' DO IT LAINIE UNCLE'S CRAZY AIN'T HE YEAH BUT HE LOVES YOU GIRL AND YOU BETTER KNOW IT",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/317090010_83758-442888056_1611516436-GB-F-442885483.m4a",
+        "audio_start": 42.15,
+        "audio_end": 46.736,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Nothing if I don't have you, if I don't have you\"}",
+        "correct_answer": "NOTHING IF I DON'T HAVE YOU IF I DON'T HAVE YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/192330373_70939-90944045_1680390529-GB-F-37725648.m4a",
+        "audio_start": 258.522,
+        "audio_end": 271.445,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"error\": \"No audio was provided for transcription.\"}",
+        "correct_answer": "YO WAIT HOLD UP HOLD UP WHY'D MUSIC STOP",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3764225_3764225-396275583_1522379682-GB-F-1302215840.m4a",
+        "audio_start": 129.02,
+        "audio_end": 132.706,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "\"I'm sorry that I couldn't get to you\"",
+        "correct_answer": "AND I'M SORRY THAT I COULDN'T GET TO YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/86434247_103534-715478087_1542207590-GB-F-715473241.m4a",
+        "audio_start": 170.498,
+        "audio_end": 175.833,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"Work, man, work, man, work, baby\"}",
+        "correct_answer": "WALK BETTER WALK THAT WALK BABY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/689806719_841385-648649377_1584442135-GB-F-1297648734.m4a",
+        "audio_start": 156.519,
+        "audio_end": 159.174,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"They say that time's supposed to heal ya, but I ain't done much healing. Hello, can you hear me? I'm in California dreaming...\"}",
+        "correct_answer": "THEY SAY THE TIME'S SUPPOSED TO HEAL YA BUT I AIN'T DONE MUCH HEALING HELLO CAN YOU HEAR ME I'M IN CALIFORNIA DREAMING",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/225741816_226995-475216816_227615877-GB-F-475215813.m4a",
+        "audio_start": 24.767,
+        "audio_end": 40.532,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"answer\": \"And the world has somehow shifted\"}",
+        "correct_answer": "AND THE WORLD HAS SOMEHOW SHIFTED",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/238523897_112126-777760721_1553636534-GB-M-450926356.m4a",
+        "audio_start": 180.106,
+        "audio_end": 186.465,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"original_lyrics\": \"I'm sorry that I couldn't get to you\"}",
+        "correct_answer": "I'M SORRY THAT I COULDN'T GET TO YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/86434247_103534-761836530_1661931180-GB-M-742835985.m4a",
+        "audio_start": 108.919,
+        "audio_end": 114.204,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"query\": \"song as old as rhyme lyrics\"}",
+        "correct_answer": "SONG AS OLD AS RHYME",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771343_3771343-179002703_1666547405-GB-F-1361764726.m4a",
+        "audio_start": 176.921,
+        "audio_end": 180.082,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"song_sample\": \"And if you ask me to, daddy's gonna buy you a mockingbird\"}",
+        "correct_answer": "AND IF YOU ASK ME TO DADDY'S GONNA BUY YOU A MOCKINGBIRD",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/317090010_83758-1090317898_1672312490-GB-M-1090320104.m4a",
+        "audio_start": 227.237,
+        "audio_end": 231.084,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"Baby I'll show them...\"}",
+        "correct_answer": "BABY I'M SORRY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/689806719_841385-565161871_1552438173-GB-M-549740046.m4a",
+        "audio_start": 130.296,
+        "audio_end": 132.037,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "Ooh, that sounds like you’re asking for a transcription of a song, but I’ll need more details. If you can provide a longer snippet of the lyrics or specify the song title or artist, I can try to help transcribe as much as I know. Could you give me a bit more context?",
+        "correct_answer": "AND ALL THE PANDEMONIUM AND ALL THE MADNESS",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3769620_3769620-442888056_1611105090-GB-F-442885483.m4a",
+        "audio_start": 41.371,
+        "audio_end": 43.968,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"And I tread a troubled track, My odds are stacked, And I'll go back to black\"}",
+        "correct_answer": "AND I TREAD A TROUBLED TRACK MY ODDS ARE STACKED I GO BACK TO BLACK",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/374010063_72925-992631943_1603292136-GB-F-992634506.m4a",
+        "audio_start": 71.87,
+        "audio_end": 87.32,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "",
+        "correct_answer": "I'LL BE YOUR LIFELINE TONIGHT I WON'T LET GO",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/107820351_945368-387592182_1538416951-GB-M-1347443435.m4a",
+        "audio_start": 156.574,
+        "audio_end": 163.763,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Look what you made me do, look what you just made me do, look what you just made me\"}",
+        "correct_answer": "DO LOOK WHAT YOU MADE ME DO LOOK WHAT YOU JUST MADE ME DO LOOK WHAT YOU JUST MADE ME OHH",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3993429_3993429-549737197_1608964255-GB-M-549740046.m4a",
+        "audio_start": 189.911,
+        "audio_end": 196.196,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"I was chasing highs till I found you\"}",
+        "correct_answer": "I WAS CHASING HIGHS 'TIL I FOUND YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771018_3771018-223061481_1625831232-GB-F-223064198.m4a",
+        "audio_start": 164.704,
+        "audio_end": 169.26,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"query\": \"No no no no no lyrics\"}",
+        "correct_answer": "NO NO NO NO NO",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/414803040_1915191-100608352_1696597193-GB-F-1222377726.m4a",
+        "audio_start": 171.288,
+        "audio_end": 174.204,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"I am titanium\"}",
+        "correct_answer": "I'M TITANIUM",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/408330101_112743-825492545_1617581314-GB-F-1363335124.m4a",
+        "audio_start": 82.314,
+        "audio_end": 87.593,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"Oh, high from the light\"}",
+        "correct_answer": "OR HIDE FROM THE LIGHT",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/403162303_101635-630678903_1633773911-GB-M-450926356.m4a",
+        "audio_start": 53.369,
+        "audio_end": 58.211,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"analysis\": \"The user might be referring to a well-known part of the song \\\"54-46 That's My Number\\\" by Toots and the Maytals, but it's not clear which specific song they want. The user only provided a partial phrase. It's important to clarify the context to ensure accurate transcription.\", \"final\": \"Could you specify which song or provide more lyrics so I can accurately transcribe the song you're referring to?\"}",
+        "correct_answer": "I'M CHASING HI I I I I",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771018_3771018-335777864_1544567377-GB-M-335781471.m4a",
+        "audio_start": 181.274,
+        "audio_end": 185.151,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"Soon I'll be 60 years old\"}",
+        "correct_answer": "SOON I'LL BE SIXTY YEARS OLD",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/418471310_594669-1332236382_1543670140-GB-F-1200952133.m4a",
+        "audio_start": 197.161,
+        "audio_end": 200.136,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Workin' hard to get my fill\"}",
+        "correct_answer": "WORKING HARD TO GET MY FILL",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/283908263_142371-234769250_1503949484-GB-M-450926356.m4a",
+        "audio_start": 122.551,
+        "audio_end": 126.334,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Hiding somewhere in the night\"}",
+        "correct_answer": "HIDING SOMEWHERE IN THE NIGHT",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/283908263_142371-234769250_1503949484-GB-M-450926356.m4a",
+        "audio_start": 106.257,
+        "audio_end": 114.279,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"hearing_request\": \"Please provide the audio or the portion of the song you would like transcribed and I'll be happy to help with transcription.\"}",
+        "correct_answer": "NOW PAYBACK IS A BAD BITCH",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/689806719_841385-648649377_1584442135-GB-F-1297648734.m4a",
+        "audio_start": 100.28,
+        "audio_end": 102.214,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"Because she loves me\"}",
+        "correct_answer": "BECAUSE SHE LOVES ME",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/389659553_430502-76606127_1669598281-GB-M-999008466.m4a",
+        "audio_start": 64.554,
+        "audio_end": 66.823,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"I can swear, I can joke\"}",
+        "correct_answer": "I CAN SWEAR I CAN JOKE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/1022289417_2551042-754022411_1585810487-GB-F-754025211.m4a",
+        "audio_start": 172.802,
+        "audio_end": 175.904,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Walking towards the airport, leaving us all on your past\"}",
+        "correct_answer": "WALKING TOWARDS THE AIRPORT LEAVING US ALL IN YOUR PAST",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/389659553_430502-273406001_1613715394-GB-F-273405255.m4a",
+        "audio_start": 11.061,
+        "audio_end": 17.91,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "Without more information about the specific song you're referring to, I can't provide a transcription. Could you provide me with more details about the song, or share a portion of the lyrics you'd like transcribed?",
+        "correct_answer": "CHASING CARS",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/9172859_145743-1200950216_1638804008-GB-F-1200952133.m4a",
+        "audio_start": 133.144,
+        "audio_end": 136.408,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Fire livin' smokin' herb and drinkin' burnin' liquor\"}",
+        "correct_answer": "BY ELEVEN SMOKING HERB AND DRINKING BURNING LIQUOR",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771337_3771337-1404648892_1678326938-GB-F-1404656010.m4a",
+        "audio_start": 41.309,
+        "audio_end": 45.311,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Let it go, let it go, I'm rising like the break of dawn. Let it go, let it go, that perfect girl is gone. Here I stand in the light of day, let the storm rage on.\"}",
+        "correct_answer": "LET ME GO LET ME GO I'LL RISE LIKE THE BREAK OF DAWN LET ME GO LET ME GO THAT PERFECT GIRL IS GONE HERE I STAND IN THE LIGHT OF DAY LET THIS STORM RAGE ON",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3772190_3772190-236196896_1611454578-GB-F-109574536.m4a",
+        "audio_start": 181.624,
+        "audio_end": 209.333,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"I am a fire and oh, it burns\"}",
+        "correct_answer": "I'M ON FIRE AND I KNOW THAT IT BURNS",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/689806719_841385-648649377_1584442135-GB-F-1297648734.m4a",
+        "audio_start": 189.679,
+        "audio_end": 193.076,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "Sure, I can help. Please provide the audio or specify the song you'd like transcribed.",
+        "correct_answer": "YOU'RE JUST KILL THE VIBE YEAH",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3764225_3764225-396275583_1522379682-GB-F-1302215840.m4a",
+        "audio_start": 93.386,
+        "audio_end": 95.05,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"song_snippet\": \"Sometimes I hate to stay\"}",
+        "correct_answer": "SOMETIMES IT HURTS INSTEAD",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/403162303_101635-311814555_1620474873-GB-F-311811737.m4a",
+        "audio_start": 262.418,
+        "audio_end": 266.371,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"truncated_lyrics\": \"Don't you cry, everything's gonna be alright\\nStiffen that upper lip, little lady, I told ya\\nDaddy's here to hold ya through the night\\nI know mommy's not here right now\"}",
+        "correct_answer": "DON'T YOU CRY EVERYTHING'S GONNA BE ALRIGHT STIFFEN THAT UPPER LIP UP LITTLE LADY I TOLD YA DADDY'S HERE TO HOLD YA THROUGH THE NIGHT I KNOW MOMMY'S NOT HERE RIGHT NOW",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/317090010_83758-1090317898_1672312490-GB-M-1090320104.m4a",
+        "audio_start": 93.609,
+        "audio_end": 104.644,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"I hate that I want you, You want her, you need her\"}",
+        "correct_answer": "I HATE THAT I WANT YOU YOU WANT HER YOU NEED HER",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771734_3771734-250035978_1648792020-GB-F-442885483.m4a",
+        "audio_start": 41.524,
+        "audio_end": 46.711,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"I got new rules, I count 'em\"}",
+        "correct_answer": "I GOT NEW RULES I COUNT 'EM",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3801324_3801324-938957658_1637748174-GB-F-938957935.m4a",
+        "audio_start": 122.306,
+        "audio_end": 124.706,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"I'm sorry that I couldn't get to you\"}",
+        "correct_answer": "I'M SORRY THAT I COULDN'T GET TO YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/86434247_103534-715478087_1542207590-GB-F-715473241.m4a",
+        "audio_start": 109.248,
+        "audio_end": 114.728,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Fly...\"}",
+        "correct_answer": "FLY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/446223813_210993-1125725097_1542191792-GB-M-1125726065.m4a",
+        "audio_start": 206.361,
+        "audio_end": 211.262,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"singer_voice\": \"female\"}",
+        "correct_answer": "BUY BUY WHAT YOU NEED",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3769966_3769966-347291009_1648470017-GB-M-345226898.m4a",
+        "audio_start": 34.281,
+        "audio_end": 36.138,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"query\": \"lyrics of the song\"}",
+        "correct_answer": "I SAY WHAT'S ON MY MIND",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/1022289417_2551042-1330592116_1533981558-GB-M-1330592229.m4a",
+        "audio_start": 134.857,
+        "audio_end": 137.67,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "",
+        "correct_answer": "I KNOW EVERYBODY ON THIS ISLAND SEEMS SO HAPPY ON THIS ISLAND EVERYTHING IS BY DESIGN",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/317970087_2258986-754022411_1585779920-GB-F-754025211.m4a",
+        "audio_start": 62.63,
+        "audio_end": 71.476,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"query\": \"Say you'll say after\", \"source\": \"lyrics\"}",
+        "correct_answer": "TABLES HAVE TURNED",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/689806719_841385-648649377_1584442135-GB-F-1297648734.m4a",
+        "audio_start": 188.095,
+        "audio_end": 189.755,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"The time has come for us to realize, the day both of us are running out of time. Hello from the other side, I must have called a thousand times.\"}",
+        "correct_answer": "THAT THE BOTH OF US ARE RUNNING OUT OF TIME HELLO FROM THE OTHER SIDE I MUST'VE CALLED A THOUSAND TIMES",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/225741816_226995-554452268_1598687029-GB-M-450926356.m4a",
+        "audio_start": 150.413,
+        "audio_end": 171.069,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Say something, I'm giving up on you, ooh ooh ooh\"}",
+        "correct_answer": "SAY SOMETHING I'M GIVING UP ON YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/86434247_103534-761836530_1661931180-GB-M-742835985.m4a",
+        "audio_start": 99.036,
+        "audio_end": 109.046,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"song_snippet\": \"Don't fade, why are you so shy?\"}",
+        "correct_answer": "OLD FRIEND WHY ARE YOU SO SHY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/403162303_101635-311814555_1620474873-GB-F-311811737.m4a",
+        "audio_start": 43.296,
+        "audio_end": 49.404,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "Okay, I can help with that. Could you provide a bit more of the lyrics or context so I can try to identify the song for transcription?",
+        "correct_answer": "HE TAKES CARE OF ME",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/389659553_430502-273406001_1613715394-GB-F-273405255.m4a",
+        "audio_start": 140.772,
+        "audio_end": 143.263,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"'Cause you knew I, knew I, knew I, knew I\"}",
+        "correct_answer": "CAUSE' YOU KEW I KNEW I KNEW  I'D BE AT ONE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/569227749_1565232-236196896_1552360040-GB-F-109574536.m4a",
+        "audio_start": 26.006,
+        "audio_end": 29.423,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"Did you have to go to jail\"}",
+        "correct_answer": "DID YOU HAVE TO GO TO JAIL",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/227666925_216090-1200950216_1545227975-GB-F-1200952133.m4a",
+        "audio_start": 62.007,
+        "audio_end": 64.596,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Baby I'm sorry\"}",
+        "correct_answer": "BABY I'M SORRY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/689806719_841385-565161871_1552438173-GB-M-549740046.m4a",
+        "audio_start": 50.083,
+        "audio_end": 52.35,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Papa was a rolling stone, wherever he laid his hat was his home.\"}",
+        "correct_answer": "PAPA WAS A ROLLIN' STONE AND MOMMA DEVELOPED A HABIT",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/317090010_83758-1090317898_1672312490-GB-M-1090320104.m4a",
+        "audio_start": 174.504,
+        "audio_end": 177.349,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Once I was seven years old my mama told me go\"}",
+        "correct_answer": "ONCE I WAS SEVEN YEARS OLD MY MAMA TOLD ME GO",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3770436_3770436-649056834_1623043327-GB-F-267317707.m4a",
+        "audio_start": 208.554,
+        "audio_end": 213.923,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"steps\": [\"Please provide the name of the song or an audio file.\", \"I will listen to the audio or retrieve the lyrics for the specified song.\", \"I will transcribe the lyrics accurately based on the provided input.\"]} Please provide the name of the song or an audio file you'd like me to transcribe. Once I have that, I can assist with transcribing the lyrics.",
+        "correct_answer": "YOU JUST RUINED YOUR LIFE YEAH",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3764225_3764225-396275583_1522379682-GB-F-1302215840.m4a",
+        "audio_start": 98.832,
+        "audio_end": 100.031,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"voice_data\": \"true\"}",
+        "correct_answer": "'TIL I FOUND YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771018_3771018-223061481_1625831232-GB-F-223064198.m4a",
+        "audio_start": 38.487,
+        "audio_end": 40.361,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Song as old as rhyme, Beauty and the Beast\"}",
+        "correct_answer": "SONG AS OLD AS RHYME BEAUTY AND THE BEAST",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771343_3771343-179002703_1666547405-GB-F-1361764726.m4a",
+        "audio_start": 188.722,
+        "audio_end": 202.308,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"hearing\": true}",
+        "correct_answer": "YOU DON'T KNOW WHAT YOU DONE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3448294_3448294-984905547_1572618536-GB-F-1302215840.m4a",
+        "audio_start": 108.083,
+        "audio_end": 109.093,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "",
+        "correct_answer": "YOU HAD BIGGER BETTER THINGS BET RIGHT NOW THIS STINGS",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/689806719_841385-565161871_1552438173-GB-M-549740046.m4a",
+        "audio_start": 81.962,
+        "audio_end": 86.821,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"response\": \"Sure, please provide the song or its audio, and I'll transcribe the lyrics for you.\"}",
+        "correct_answer": "TRYNA START A PIGGY BANK",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/317090010_83758-1090317898_1672312490-GB-M-1090320104.m4a",
+        "audio_start": 139.636,
+        "audio_end": 141.244,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "",
+        "correct_answer": "'CAUSE ONLY THOSE I REALLY LOVE WILL EVER REALLY KNOW ME",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771337_3771337-1404648892_1678326938-GB-F-1404656010.m4a",
+        "audio_start": 77.089,
+        "audio_end": 81.022,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Love was when I loved you, one true time I hold to. In my life we'll always go on.\"}",
+        "correct_answer": "LOVE WAS WHEN I LOVED YOU ONE TRUE TIME I HOLD TO IN MY LIFE WE'LL ALWAYS GO ON",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/366321445_101397-666736162_1620176592-GB-F-1200952133.m4a",
+        "audio_start": 127.544,
+        "audio_end": 146.193,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"query\": \"Sound of the Rain song lyrics\", \"results\": []}",
+        "correct_answer": "SOME DAYS I'M RICH",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/1022289417_2551042-1330592116_1533981558-GB-M-1330592229.m4a",
+        "audio_start": 54.724,
+        "audio_end": 56.64,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"input_text\": \"Let's waste time\"}",
+        "correct_answer": "LET'S WASTE TIME",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/9172859_145743-1200950216_1638804008-GB-F-1200952133.m4a",
+        "audio_start": 128.797,
+        "audio_end": 132.551,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"response\":\"3 a.m., you just touched my hand\"}",
+        "correct_answer": "THREE AM YOU JUST TOUCHED MY HAND",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771018_3771018-223061481_1625831232-GB-F-223064198.m4a",
+        "audio_start": 10.32,
+        "audio_end": 13.659,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"I'm way too good at goodbyes, No way that you'll see me cry\"}",
+        "correct_answer": "I'M WAY TOO GOOD AT GOODBYES NO WAY THAT YOU'LL SEE ME CRY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/414803040_1915191-100608352_1696597193-GB-F-1222377726.m4a",
+        "audio_start": 155.082,
+        "audio_end": 165.802,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Next to you...\"}",
+        "correct_answer": "NEXT TO YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/40228097_169333-380081730_1609808501-GB-F-66603570.m4a",
+        "audio_start": 230.864,
+        "audio_end": 235.113,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "ANSWER: The lyrics you sang are: \"And I go back to. We only said goodbye with words.\" These are from the song \"Back to Black\" by Amy Winehouse.",
+        "correct_answer": "AND I GO BACK TO WE ONLY SAID GOOD BYE WITH WORDS",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/374010063_72925-602014835_1547195776-GB-M-667444328.m4a",
+        "audio_start": 149.193,
+        "audio_end": 159.749,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Firing at the ones who run\"}",
+        "correct_answer": "FIRING AT THE ONES WHO RUN",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/408330101_112743-825492545_1617581314-GB-F-1363335124.m4a",
+        "audio_start": 163.439,
+        "audio_end": 167.254,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"and I'm buying all the rounds\"}",
+        "correct_answer": "AND I'M BUYING ALL THE ROUND",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3769302_3769302-1088349686_1258089391-GB-M-1231499799.m4a",
+        "audio_start": 35.75,
+        "audio_end": 38.148,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"hearing_request\": \"full_song_audio\"}",
+        "correct_answer": "BUT THIS IS FOR THE HATERS WHAT'S UP BOBBY RAY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3769620_3769620-442888056_1611105090-GB-F-442885483.m4a",
+        "audio_start": 120.271,
+        "audio_end": 123.029,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Don't stop believin', Hold on to that feelin', Streetlights, people\"}",
+        "correct_answer": "DON'T STOP",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/283908263_142371-234769250_1503949484-GB-M-450926356.m4a",
+        "audio_start": 251.848,
+        "audio_end": 253.938,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Anything\"}",
+        "correct_answer": "ANYTHING",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/9172859_145743-1200950216_1638804008-GB-F-1200952133.m4a",
+        "audio_start": 233.95,
+        "audio_end": 237.542,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "Sure! The lyrics you sang are from \"Titanium\" by David Guetta featuring Sia. Here's the transcription of what you sang:\n\nYou shoot me down, but I won't fall  \nI am titanium  \nYou shoot me down, but I won't fall  \nI am titanium  \nCut me down",
+        "correct_answer": "YOU SHOOT ME DOWN BUT I WON'T FALL I AM TITANIUM YOU SHOOT ME DOWN BUT I WON'T FALL I AM TITANIUM CUT ME DOWN",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/408330101_112743-1248981376_1664039709-GB-M-450926356.m4a",
+        "audio_start": 69.2,
+        "audio_end": 93.77,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"Born and raised in South Detroit,\"} Please let me know if you need more lyrics or help with another part of the song.",
+        "correct_answer": "BORN AND RAISED IN SOUTH DETROIT",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/283908263_142371-401016241_1553461392-GB-F-456713628.m4a",
+        "audio_start": 38.087,
+        "audio_end": 41.792,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"Nothing if I don't have you, you\"}",
+        "correct_answer": "NOTHING IF I DON'T HAVE YOU YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/192330373_70939-952045650_1617541716-GB-M-842590013.m4a",
+        "audio_start": 106.801,
+        "audio_end": 120.024,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"error\": \"I can only transcribe from a provided audio.\"}",
+        "correct_answer": "IF I LAY HERE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/9172859_145743-335777864_1595039366-GB-M-335781471.m4a",
+        "audio_start": 40.466,
+        "audio_end": 43.211,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "Sure, the lyrics you provided are:\n\n\"Go get yourself a wife or you'll be lonely\nOnce I was eleven years old.\"",
+        "correct_answer": "GO GET YOURSELF A WIFE OR YOU'LL BE LONELY ONCE I WAS ELEVEN YEARS OLD",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3770436_3770436-649056834_1623043327-GB-F-267317707.m4a",
+        "audio_start": 53.43,
+        "audio_end": 59.909,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"You should be drowning on your own\"}",
+        "correct_answer": "YOU SHOULDN'T BE DROWNING ON YOUR OWN",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/107820351_945368-387592182_1538416951-GB-M-1347443435.m4a",
+        "audio_start": 18.413,
+        "audio_end": 21.721,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"hearing_sample\": \"Oh, I won't hold it back again,\"}",
+        "correct_answer": "I WON'T HOLD IT BACK AGAIN",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/192330373_70939-90944045_1680390529-GB-F-37725648.m4a",
+        "audio_start": 67.682,
+        "audio_end": 70.219,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Stay in my arms if you dare\"}",
+        "correct_answer": "STAY IN MY ARMS IF YOU DARE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/192330373_70939-90944045_1680390529-GB-F-37725648.m4a",
+        "audio_start": 228.114,
+        "audio_end": 231.775,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"I'm not just a pretty girl\"}",
+        "correct_answer": "'CAUSE I'M NOT JUST A PRETTY GIRL",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/1022289417_2551042-754022411_1585810487-GB-F-754025211.m4a",
+        "audio_start": 192.462,
+        "audio_end": 195.295,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"spoken_text\": \"Get on without my girl\"}",
+        "correct_answer": "GET ON WITHOUT MY GIRL",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/374010063_72925-602014835_1547195776-GB-M-667444328.m4a",
+        "audio_start": 49.955,
+        "audio_end": 55.379,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"I keep up with the guys, and you see me holding up my middle finger to the world, fuck your ribbons and your pearls\"}",
+        "correct_answer": "I KEEP UP WITH THE GUYS AND YOU SEE ME HOLDING UP MY MIDDLE FINGER TO THE WORLD FUCK YOUR RIBBONS AND YOUR PEARLS",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/1022289417_2551042-754022411_1585810487-GB-F-754025211.m4a",
+        "audio_start": 180.708,
+        "audio_end": 191.178,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"One, don't pick up the phone, you know he's only calling 'cause he's drunk and alone. Two, don't let him in, you'll have to kick him out again. Three, don't be his friend, you know you're gonna wake up in his bed in the morning, and if",
+        "correct_answer": "ONE DON'T PICK UP THE PHONE YOU KNOW HE'S ONLY CALLING 'CAUSE HE'S DRUNK AND ALONE TWO DON'T LET HIM IN YOU'LL HAVE TO KICK HIM OUT AGAIN THREE DON'T BE HIS FRIEND YOU KNOW YOU'RE GONNA WAKE UP IN HIS BED IN THE MORNING AND IF YOU'RE UNDER HIM YOU AIN'T GETTING OVER HIM I GOT NEW RULES I COUNT 'EM",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3801324_3801324-938957658_1637748174-GB-F-938957935.m4a",
+        "audio_start": 153.223,
+        "audio_end": 172.414,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"I gotta tell them to myself\"}",
+        "correct_answer": "I GOTTA TELL THEM TO MYSELF",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3801324_3801324-638124638_1633826255-GB-M-431327027.m4a",
+        "audio_start": 74.402,
+        "audio_end": 78.203,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Could you get back up and learn to fly on the way down\"}",
+        "correct_answer": "'CAUSE YOU CAN LEARN TO FLY ON THE WAY DOWN",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/446223813_210993-1125725097_1542191792-GB-M-1125726065.m4a",
+        "audio_start": 55.239,
+        "audio_end": 65.969,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"When we were young and free\"}",
+        "correct_answer": "WHEN WE WERE YOUNGER AND FREE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/225741816_226995-475216816_227615877-GB-F-475215813.m4a",
+        "audio_start": 43.171,
+        "audio_end": 48.82,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"Streetlights, people\"}",
+        "correct_answer": "STREETLIGHTS PEOPLE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/283908263_142371-401016241_1553461392-GB-F-456713628.m4a",
+        "audio_start": 98.297,
+        "audio_end": 102.641,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "\"There's more to this than just the breath you're breathing\"",
+        "correct_answer": "THERE'S MORE TO THIS THAN JUST THE BREATH YOU'RE BREATHING",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/446223813_210993-1125725097_1542191792-GB-M-1125726065.m4a",
+        "audio_start": 95.507,
+        "audio_end": 100.955,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"I hate you, I love you\"}",
+        "correct_answer": "I HATE YOU I LOVE YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771734_3771734-250035978_1648792020-GB-F-442885483.m4a",
+        "audio_start": 38.927,
+        "audio_end": 41.494,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"Sure, please provide the audio or specify the song you'd like transcribed.\"}",
+        "correct_answer": "SHARE MY LIFE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/192330373_70939-90944045_1680390529-GB-F-37725648.m4a",
+        "audio_start": 20.261,
+        "audio_end": 22.916,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Streetlights, people\"}",
+        "correct_answer": "STREETLIGHTS PEOPLE",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/283908263_142371-234769250_1503949484-GB-M-450926356.m4a",
+        "audio_start": 97.96,
+        "audio_end": 102.071,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"All those days chasing down a daydream\"}",
+        "correct_answer": "ALL THOSE DAYS CHASING DOWN A DAYDREAM",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/238523897_112126-777760721_1553636534-GB-M-450926356.m4a",
+        "audio_start": 120.493,
+        "audio_end": 125.744,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"Raise your voice, sticks and stones may break my bones\"}",
+        "correct_answer": "RAISE YOUR VOICE STICKS AND STONES MAY BREAK MY BONES",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/408330101_112743-825492545_1617581314-GB-F-1363335124.m4a",
+        "audio_start": 107.955,
+        "audio_end": 115.917,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"text\": \"Sure, I'd be happy to help. Please provide the audio of the song you'd like transcribed.\"}",
+        "correct_answer": "OUR SONGS HAVE BEEN SOLD",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3770436_3770436-649056834_1623043327-GB-F-267317707.m4a",
+        "audio_start": 131.103,
+        "audio_end": 133.568,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Stuck on the hours, space between us getting smaller and smaller.\"}",
+        "correct_answer": "STOP COUNTING THE HOURS SPACE BETWEEN GETTING SMALLER AND SMALLER",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3771018_3771018-223061481_1625831232-GB-F-223064198.m4a",
+        "audio_start": 139.348,
+        "audio_end": 148.199,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"error\": \"I can't help with transcribing copyrighted song lyrics.\"}",
+        "correct_answer": "I GOT NEW RULES I COUNT 'EM",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3801324_3801324-938957658_1637748174-GB-F-938957935.m4a",
+        "audio_start": 130.678,
+        "audio_end": 133.038,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"song_snippet\": \"Don't like your tilted stage / The role you made me play\"}",
+        "correct_answer": "DON'T LIKE YOUR TILTED STAGE THE ROLE YOU MADE ME PLAY",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/3993429_3993429-549737197_1608964255-GB-M-549740046.m4a",
+        "audio_start": 19.993,
+        "audio_end": 27.442,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"transcription\": \"Hello, hello, hello, trouble, trouble, trouble\"}",
+        "correct_answer": "AND I TREAD A TROUBLED TRACK",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/374010063_72925-602014835_1547195776-GB-M-667444328.m4a",
+        "audio_start": 71.272,
+        "audio_end": 76.991,
+        "other": ""
+    },
+    {
+        "question": "Please transcribe the lyrics of the given song.",
+        "response": "{\"lyrics\": \"Next to you ooooh\"}",
+        "correct_answer": "NEXT TO YOU",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/DSing/sing_300x30x2/GB/GBVocals/40228097_169333-380081730_1609808501-GB-F-66603570.m4a",
+        "audio_start": 155.052,
+        "audio_end": 159.596,
+        "other": ""
+    }
+]

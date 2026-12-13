@@ -1,0 +1,1002 @@
+[
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"The audio captures the sound of an excited crowd cheering and screaming enthusiastically, indicating a lively and energetic atmosphere, likely at a concert or large event.\"}",
+        "correct_answer": "The low quality recording features a live performance of a song that is barely audible due to distorted sound, loud cheering crowd and female screams. There is definitely at least a boomy bass, punchy kick and snare hits and energetic cymbals, alongside some vocals singing over it. It sounds messy and muddy, but also emotional and energetic.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/sTcaIARuemA.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"transcription\": \"The audio consists of guitar music being played.\"}",
+        "correct_answer": "The song is an instrumental. The song is medium tempo with an amplified guitar solo lead, complete with knob flicking tones. The song is loud and energetic. The audio quality is poor and recorded live at home.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/R4b_-IT43P4.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"An electric guitar plays a melodic solo with a distinctive, expressive tone.\"}",
+        "correct_answer": "The song is an instrumental. The tempo is medium with a guitar playing lead and rhythm with differences ranging from echo tones to distorted high gains. The song is a guitar reverb pedal test or demonstration. The audio quality  is poor with high gains.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/KXRngbBe0bg.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"result\": \"The given audio is a piece of instrumental music with no spoken words.\"}",
+        "correct_answer": "This music is an instrumental, the tempo is medium slow with an insistent keyboard /amplified organ harmony, gentle electric guitar lead and ambient nature sounds in the background. The music is soft, mellow , soothing, pensive, meditative, reflective, nostalgic and poignant with the chirping of birds, sound of waves and gentle breeze.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/HrxfNVYirCo.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"audio_description\": \"There is a rhythmic, lively percussion sequence featuring drums and handclaps, creating an energetic atmosphere.\"}",
+        "correct_answer": "This is an Arabian folk music piece. It is meant to be an accompaniment to a folk dance. There is an oud playing the melody while a tambourine is playing as the rhythmic background. This is an amateur recording of a live performance. The atmosphere is playful. This could be playing in the background at a Middle Eastern cuisine restaurant or at a hookah place.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/LkzyG2F8mTM.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"audio_data\": \"Please provide the caption of the given audio.\"}",
+        "correct_answer": "The music is purely instrumental and so it features no human voice. More gamelans are played but by using different techniques. Other metallic percussion instruments can be heard.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/7XMqcbZKNNw.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"An airplane engine roaring as it prepares for takeoff.\"}",
+        "correct_answer": "The song is an instrumental. The song is slow tempo with a keyboard harmony, grunge tone, guitar playing lead , screaming vocals and no percussion. The song is psychedelic and very sci-fi like in nature. The song audio quality is average.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/Dk7ziLlNfeM.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"I ain't got nobody and the lonesome blues have got me. When I first met my baby everything seemed fine.\"}",
+        "correct_answer": "The low quality recording features a live performance of a blues song that consists of nasal male vocal singing over acoustic rhythm guitar chord progression and smooth double bass. There are also some crowd talking noises. It sounds groovy and kind of dull, since it is probably recorded with a phone.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/ZLDQ8-8AyI4.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"finalText\": \"A rhythmic drumbeat plays, creating a lively and energetic atmosphere.\", \"confidence\": 0.45}",
+        "correct_answer": "This song is a lively Jazz instrumental. The tempo is medium with a spirited piano harmony, syncopated drum rhythm and groovy bass lines. The music is ambient, lively, engaging and catchy with complex chords, irregular beats, improvisations , syncopation and creative freedom for improvisations.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/nzpnWuk3RjU.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"transcription\": \"Big tune and big artist coming through, sounding like big time. It's the mama sound, listen there I say. Gotcha! Let me show you, coming with the piece of sound, biggy.\"}",
+        "correct_answer": "The low quality recording features a reggae song sung by low flat male vocals, followed by repetitive synth lead melody, groovy bass, vocal chants, claps, punchy kick hits, shimmering hi hats and open hats. It sounds energetic, suspenseful and it is in mono. At one point the vocal cracks and it sounds out of tune for a split second.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/AcX1B_Pr-RQ.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"audio_data\": \"placeholder_for_audio_data\"}",
+        "correct_answer": "This is an instrumental sitar music piece. The sitar is being played at a medium-to-high range. There is a calming and relaxing atmosphere to this piece. This piece can be used in the background of a meditation video. It could also be played during a meditation session at a course.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/-f1DNyngKVY.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"analysis\": \"The audio consists of a guitar playing a short musical phrase with a warm, rich tone. There's no speech present, just melodic guitar strumming.\", \"caption\": \"A short melodic guitar riff with a warm and rich tone.\"}",
+        "correct_answer": "The song is an instrumental. The tempo is medium with a guitar accompaniment and leads into a strong drumming rhythm and bass line. The song is exciting and energetic. The song is a movie soundtrack for a travel show or a documentary.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/cp8t27oT_ww.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"transcription\": \"Ain't no mountain high, Ain't no valley low, Ain't no river wide enough.\"}",
+        "correct_answer": "The low quality recording features a flat male vocal singing over muffled acoustic rhythm guitar. The recording is very noisy, it sounds uptempo and like it is recorded via phone.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/EJMUwh1vY2s.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"text\": \"The audio features lively guitar music with rhythmic strumming and a cheerful melody.\"}",
+        "correct_answer": "The song is an instrumental. The song is medium tempo with a ukulele played with a fast strumming technique. The song is groovy and melancholic. The song audio quality is poor but is very relaxing to listen to.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/PaQGXIh94uc.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"error\": \"No audio provided\"}",
+        "correct_answer": "The low quality recording features a distorted, filtered synth bass, echoing female vocal, arpeggiated synth lead melody playing, while there are outdoor sound effects like wind blowing, traffic, skateboard driving in the background. It sounds like a compilation of cool skateboard tricks.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/MsjeOXuUYG4.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"Ya Arrad Al Ghuslan, Ya Arrad Al Ghuslan...\"}",
+        "correct_answer": "A male vocalist sings this lively melody in a foreign language. The tempo is fast with a loud and banjo harmony, tambourine beats and tapping beats. The song is a spirited, cheerful,celebratory, happy, enthusiastic and festive Regional/Folk Song.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/A4jSRfZ6yd0.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"I told you I was trouble, you know that I'm no good.\"}",
+        "correct_answer": "The Blues/Pop song features groovy hi hats, punchy snare and kick hits, tinny snare rolls in-between snare hits, addictive brass melody and smooth bass at the very end of the loop. It sounds a bit repetitive, but still addictive and energetic.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/HFVM5pVTwkM.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"audio_url\": \"Please provide the caption of the given audio.\"}",
+        "correct_answer": "The music features an ukulele playing a combination of melody and arpeggiated accompaniment. There are no other instruments, this is a solo interpretation.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/QHmGUrpOgAU.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A flamenco-style guitar performance is playing with intricate fingerpicking and rhythmic strumming.\"}",
+        "correct_answer": "The track is a mediterranean folk song and features a main melodic element which is a clean electric guitar playing a romantic melody. Eastern sounding drums play a slow tempo pattern that adds to the romantic aura of the song. The atmosphere is nostalgic and evokes romance. In the background there's a choir that sings an ambience melody.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/ZJHlHb-VyDc.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"error\": \"No audio file provided.\"}",
+        "correct_answer": "This instrumental song features a guitar playing a lick. This is a joyful melody played on the guitar with a delay effect. There is no percussion and no other instruments in this song. There are no voices in this song. At the end, the noise threshold of the guitar is crossed and the hum can be heard. This song is relaxing and can be played in a coffee shop.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/fAfk9yrGhWw.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A street performer plays lively music on an accordion, entertaining passersby with an upbeat tune.\"}",
+        "correct_answer": "This music is a lively country music instrumental. The tempo is fast and upbeat with a banjo, and an instrument that sounds like a fiddle. The instrument is like pedal steel being played like a fiddle.the music is vibrant, vigorous, vivacious, cheerful, happy, sunny, happy and upbeat. This music is classic Country Pop.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/crToMuDxmL8.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"transcription\": \"What we've got are places with a different name, but they're all the same feelings in our mind.\"}",
+        "correct_answer": "This song is an animated Children’s Song. The tempo is fast with many singing different parts. The song is simple and happy with spirited backup vocals, female, male and child vocals with an animated keyboard harmony, rhythmic drumming , acoustic guitar and choral harmony. The song is light, peppy, engaging and is designed for toddlers and children. The audio is a home recording and the song is muffled.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/w3QIsHxQfPE.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A person is playing a bluesy, melodic tune on an acoustic guitar.\"}",
+        "correct_answer": "A musician plays this classical instrumental. The tempo is medium with the musician playing a beautiful harmony using ragas with skill and dexterity with a tanpura accompaniment .The music is calming, complex, pleasant, classic and melodic.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/QKkhwAAGLIE.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"error\": \"No audio file was provided, so I am unable to provide a caption.\"}",
+        "correct_answer": "The low quality recording features a pop song that consists of an echoing electric guitar melody, followed by really bad samples of knocking and door opening sound effects. At the end of the loop the synth keys and smooth synth bass appear. It sounds like an intro section of a song.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/WNv-YNn1cZ8.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"result\": \"We're just taking over the world, yeah we're still winning, haha, stop, stop, come on\"}",
+        "correct_answer": "A male vocalist sings this energetic song. The tempo is medium fast with enthusiastic vocal backup, bright electric guitar lead and harmony, infectious drumming, keyboard accompaniment and groovy bass lines. The backup is a spirited recurring vocal riff. The song sounds like an anthem or cheer chant to show support for a team.it is  passionate, enthusiastic, energetic, spirited, youthful and fervent.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/QFhmzRkUx0I.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"input_audio\": \"Please provide the caption of the given audio.\"}",
+        "correct_answer": "This is an instrumental heavy metal piece. There is a bass guitar gently playing the melody with a clean sound. It is a melodic piece with a touch of melancholy. This piece can be used in the soundtrack of a drama movie or a TV series, especially during flashback scenes. It could also be used in video games during story exposition cutscenes.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/P-eIhvCaK-s.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"transcription\": \"But deep in the dark green shadows, a voice isn't hard to betray, so I call.\"}",
+        "correct_answer": "A piano is playing chords in the left hand in the midrange while repeating the same two notes in the higher register. A female voice is singing a melody over the chords. This song is an amateur recording. This song may be playing in a musical.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/xIdWJyhWueE.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"Under your feet, things are moving all around.\"}",
+        "correct_answer": "A female vocalist sings this sweet melody. It is medium tempo with rhythmic accompaniment of acoustic guitar, mandolin, resonator, dobro, banjo, cello, fiddle and auto harp. The song is soft, soothing, pleasant, dulcet, sentimental, emotional and simple. This song is Country Pop.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/WSaCGNkM6_k.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"audio_data\": \"Please provide the caption of the given audio.\"}",
+        "correct_answer": "This slow pop song features a male voice singing the main melody. This is accompanied by an acoustic guitar plucking chords. Another acoustic guitar plays in harmony with the first guitar. The mood of this song is romantic. The voice is calming and the song is relaxing. The bass notes are accented and toward the end, the bass notes slide to the next note. This song can be played in a romantic movie.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/2RU4CSDzS-g.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"You're still home.\"}",
+        "correct_answer": "This is an indie/alternative music piece. There is a male vocalist singing melodically. In the background, an eastern sounding tune is playing with a bass and electronic drum beat alongside it. The atmosphere is generic and easygoing. This piece could fit well as an advertisement jingle.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/WoWF7gGzGVY.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"transcription\": \"Strumming a guitar slowly, playing individual chords in a mellow, deliberate rhythm.\"}",
+        "correct_answer": "The low quality recording features an acoustic guitar tuning. It sounds repetitive, almost like a robot is playing it.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/bKS_m7JObxg.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"song_lyrics\": \"Maybe it's only yesterday, In the year 2525, If man is still alive\"}",
+        "correct_answer": "A male vocalist sings this spirited Rock song. The tempo is fast with hard hitting drumming, punchy bass lines, electric guitar lead and keyboard harmony. The song is a vibrant, energetic, enthusiastic, engaging, catchy and upbeat Classic Rock.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/yesyhQkYrQM.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"transcription\": \"Rob, Robby, Christine, Christine.\"}",
+        "correct_answer": "A female vocalist sings this sweet melody. The tempo is medium with a ukulele accompaniment. The song is dulcet, melodic,pleasant , euphonious, simple and sweet however the male vocal backup seems completely unrelated and dissonant. It changes the vibe of this song from sweet to creepy and eerie.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/7lG2zPKo9e4.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"text\": \"Cause I be drivin' through the city\"}",
+        "correct_answer": "The music contains an energetic female voice which is sharp and clear. It is between rapping and singing. In the background are electronic music effects, at medium to high pitch. The atmosphere is smooth and confident. A drum kit plays a mid tempo pattern and It is very digital sounding.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/cbq6Q2htPRM.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A person is honking a horn repeatedly.\"}",
+        "correct_answer": "This music is instrumental. The tempo is fast with an electric guitar playing a bright lead with infectious drumming and syncopated bass lines. The music is upbeat, energetic, youthful, animated, spirited, enthusiastic, groovy and funky.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/VM-U7MyZAck.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"result\": \"I just want y'all to know I feel ya.\"}",
+        "correct_answer": "A digital drum is playing a simple groove with a digital bass. An e-piano is playing 2 chords to add some color to the song. A male voice is rapping with light adults in the background. In the background a female voice sample is coming in singing a little melody. This song may be playing in a car slowly riding down the streets.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/uy3nQ9VYE-Q.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"text\": \"The crowd cheers, clapping and shouting enthusiastically.\"}",
+        "correct_answer": "The song is an instrumental track for a live performance act. The song is medium tempo with a male singer singing to a strong drumming rhythm, groovy bass line, keyboard accompaniment along with an amateur playing tambourine percussion. The song has poor audio quality.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/fer_4HvG3aY.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"answer\": \"A pulsing electronic instrumental beat with synthesized tones.\"}",
+        "correct_answer": "This disco song features female voices and male voices singing vocables in harmony in the background. A synth melody is played in the foreground. Toward the end of the melody, a synth swell is played in a ringing tone. At the peak, the percussion starts to play a dance beat. The synth changes melody to a faster rhythm. The mood of this song is happy and upbeat. This song can be played in a club.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/DOb8htND5_o.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"hearing_task\": \"transcribe\"}",
+        "correct_answer": "This children's song features a male voice singing the main melody. Other voices sing vocables in harmony in the beginning and after the lyrics are sung. This is accompanied by percussion playing a fast beat. The bass plays the root notes of the chords. A synth plays an ascending lick with the vocables in the beginning. When the words are sung, the synth plays the same melody as the main voice. This is a moderate tempo song. The mood of this song is happy. This song can be sung in a children's action movie.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/KCs_VPmsnKo.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"text\": \"Far as I can run to where freedom is free, there's a road like a long gray ribbon far as I can see\"}",
+        "correct_answer": "This is a country music piece. There is a female vocalist singing melodically as the lead at a medium-to-high range. A mandolin is playing the main theme while being backed by a bass guitar. The rhythmic background consists of a simple 4/4 acoustic drum beat.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/2OI4QeokeRQ.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"transcription\": \"Foreign environments, some people sickness can be cured.\"}",
+        "correct_answer": "This is an educational pop music piece. There is a female vocalist singing out-of-tune. The strings and the acoustic guitar are playing a simple tune while the rhythmic background is provided by a basic acoustic drum beat. The aura of the piece is generic and monotonous. The quality of the recording is subpar. It might be useful in the class setting.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/PQrYV7hJWDg.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"Every lion in the pride, except the small cubs, must work as one.\"}",
+        "correct_answer": "This is a documentary music piece. There is a strings section that is holding a single chord. The bass guitar is repeating an ominous bass line. There is a simple percussion beat in the rhythmic background. The atmosphere has a dramatic feel to it. It feels like a story is about to unfold. The piece suits perfectly as a documentary music piece. It could also fit well in the soundtrack of a mystery movie.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/D7Cvisf3jf8.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"The audio repeats the phrase 'Kivalam Baba Nam Kevalam' in a melodic and rhythmic manner.\"}",
+        "correct_answer": "Strings are playing a soft chord melody along to a a sitar supporting the male and female voice singing together. A digital soft and round kick drum sound is holding the rhythm together with another guitar-like sounding instrument. The instruments are spread across the two sides of the speakers. This song may be playing in a meditation group singing along.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/M7GSBDc6s_w.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"analyze_audio\": true}",
+        "correct_answer": "The low quality recording features a live performance of the percussive & arpeggiated acoustic guitar melody. There are some crowd chattering noises in the background, by which we can definitely conclude that it is, in fact, a live performance. Sounds a bit boomy and the high frequencies of the guitar are lacking volume.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/PNT3hW4qFpQ.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "We could chill, we cold blooded. If you want to ride, make sure you can manage. My daily menu is something not for it. What's left to do is to do some damage. Taking it...",
+        "correct_answer": "A male singer sings this melody with a backup singer singing rapping vocals. The song is medium tempo, with a steady drumming rhythm, groovy bass line and keyboard accompaniment. The song is groovy and exciting. The song is a retro reggae song but has a poor audio quality.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/p28jmA01BHo.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A jazz band is playing lively music with trumpets, saxophones, and a drum set.\"}",
+        "correct_answer": "This is an instrumental percussion piece. There is a wide variety of percussion instruments. There is a marimba playing a playful melody. The acoustic drums and steel percussion provide the remainder of the rhythmic background. The atmosphere is lively and energetic. This piece could be used in the soundtrack of a comedy movie or TV show.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/r-PBeJiE5sc.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"The audio has a rhythmic beat with the lyrics: 'This is how we go, on the road, slow, slow.'\"}",
+        "correct_answer": "This song contains a male voice speaking that is pitched down low with a ping pong delay changing to both sides of the speakers. A guitar is playing a neo-soul melody while a digital drum is playing a simple groove. This song may be playing while sitting in the car cruising.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/ZdqPnWEANuI.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"Take me down, take me down to the little white church, take me down, take me down, take me down.\"}",
+        "correct_answer": "This is the live performance of a country music piece. There is a female vocal and two male vocals taking turns and sometimes singing the words at the same time. The melody consists of an electric guitar, an acoustic guitar and a bass guitar while in the rhythmic background there is an acoustic sounding upbeat drum beat. The atmosphere is cozy. There is an easygoing aura to it. This piece could be used in the soundtrack of a movie or a TV show that takes place in rural USA.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/QSaX7QfeWog.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"analysis\": \"The audio consists of the repeated phrase 'Happy, happy, happy' set to a rhythmic beat. Given the pattern, the caption would reflect the repeated words as the main identifiable content.\", \"caption\": \"Happy, happy, happy.\"}",
+        "correct_answer": "This techno song features a falsetto voice in the beginning. This is accompanied by 2 counts of programmed percussion. A synth plays one chord using synth strings. The voice, percussion and synth pause and only a repetitive synth loop is played. After four bars, the kick drum starts playing on every count. The mood of this song is upbeat. This song can be played in a trance party or a DJ party.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/9Cfs00bZRCg.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"เวลาเล็กๆ ก็ค่อยๆ ผ่านไป และก็เปลี่ยนไป ไม่เหมือนเดิมเหมือนตอนที่เธอเคยมีฉัน\"}",
+        "correct_answer": "This is an acoustic indie rock piece. There is a male vocalist singing gently in the Thai language. An acoustic guitar plays the main tune while a bass guitar is in the background. There is a piano that starts out by supporting the melody, but then wanders towards off-key notes, creating an air of conflict. The atmosphere is melancholic. This piece can be used in the soundtrack of a drama movie/TV show that takes place in Thailand.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/ao-TFiShaWU.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"包括新鲜 包括得了气 包括怀疑一切 包括跃至海 包括碰了鞋\"}",
+        "correct_answer": "The low quality recording features a cover of a ballad song that consists of passionate, muddy male vocal singing over arpeggiated acoustic guitar melody. It sounds noisy, muddy and messy, as the frequencies are clashing, but it is also emotional and raw.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/-8cgbhIR_pw.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"Twinkle, twinkle, little star, how I wonder what you are, up above the world so high, like a diamond in the sky.\"}",
+        "correct_answer": "A female vocalist sings this soft melody. The tempo is slow with acoustic guitar rhythm, keyboard accompaniment, steady drumming , sound of chimes, xylophone, shakers and atmospheric synthesiser. The song is a sweet, dreamy, mellow, soothing ,lullaby for children.This song is a Nursery Rhyme.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/ak7R0_8aKwI.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A person is playing an acoustic guitar, strumming chords in a calm, melodic tune.\"}",
+        "correct_answer": "The song is an instrumental. The song is medium tempo with an amplified guitar playing lead with different tone settings. The song is melancholic and more of a demo play. The song has poor audio quality.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/BjqhHeJD28U.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"final_captions\": [\"[Distorted electronic sound]\"], \"spoken_captions\": [\"[Distorted electronic sound]\"]}",
+        "correct_answer": "The low quality recording features a loud didgeridoo modulating low tone. It is in mono and it sounds buzzy and kind of weird.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/WoXgPQQjcJU.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"transcription\": \"Coming straight from the dome, Dome this, boomin' on that G-Shit, G, G, G, G, G, G, G.\"}",
+        "correct_answer": "A male singer sings this cool melody with backup female singers in vocal harmony. The song is medium tempo with a groovy rhythm, steady drumming rhythm, disc scratching tones, and piano accompaniment. The song is groovy and has a dance rhythm. The song has poor audio quality.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/8pc8fjPIV-Q.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "UNKNOWN LOW HUMMING SOUND.",
+        "correct_answer": "This music section is instrumental. The tempo is slow with an amplified instrument playing a monotone Note with hollow sounds. The music is eerie, creepy, sinister, scary, spooky, mysterious, ominous, ambient and supernatural. This music is Goth Rock.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/VjXt63pqUgw.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"transcription\": \"A large number of women from rural areas depend on poultry for their livelihood.\"}",
+        "correct_answer": "This song contains a digital drums playing a four on the floor groove with a big kick sound on every beat. A e-guitar is strumming rhythmic funky chords. Towards the end you can hear a synth string playing in a high register. This song may be playing for a advertisement.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/i_NNY_mgxIs.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "",
+        "correct_answer": "The song is an upbeat pop song with a slight hip hop influence. It's a live performance and features a breathy, seductive female vocalist. The backup singers almost chant or laugh in a staccato way that creates a vocal riff. There are string instruments in the background. This is a live performance.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/NsYVaRI6rXg.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"Soft chime sounds ringing periodically, creating a calm and serene atmosphere.\"}",
+        "correct_answer": "The low quality recording features a boomy xylophone melody that gives off fun and happy vibes. Due to a huge amount of low frequencies, the recording sounds muddy as well.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/ntfyeC178Tg.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"audio_data\": \"data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAESsAACJWAAACABAAZGF0YQAAAAA=\"}",
+        "correct_answer": "This clip features a home recording of a musical piece using low quality gear. The clip is of a bass guitar and the sound is captured on the video capturing device and not through a mixer. The bass is playing hammer ons and harmonic notes. The notes are played on a particular scale. No percussion is played and no other instruments are featured in this song.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/6TSluKI0X54.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"error\": \"I need to hear the audio to provide a caption. Please play or provide the audio so I can transcribe it.\"}",
+        "correct_answer": "The Rock song features a flat male vocal singing over arpeggiated electric guitar melody located in the right channel of the stereo image, groovy bass guitar, punchy kick and snare hits and shimmering hi hats. The stereo image is unbalanced because of the electric guitar, which makes it lean towards the right channel. It sounds energetic, groovy, happy and fun.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/JNwt0afB1fQ.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"I stayed for nothing, so I fell for everything. You held me down, but I got up, already brushing off the dust.\"}",
+        "correct_answer": "The music features a female voice singing a repeating melody. The drums play a light repeating rhythm. A synth bass is playing long notes and sliding in-between them. An electronic sound imitating a sort of electronic organ is playing two chords per beat. The music invites the listener to dance.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/evG8CQRCdV8.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A person vocalizing various rhythmic sounds, including 'oh no, oh, oh, oh, oh, oh, oh,' accompanied by a percussive background.\"}",
+        "correct_answer": "The low quality recording features a mixed background vocals singing over acoustic rhythm guitar. There is also a child talking over the song. The recording is noisy and muffled, but it sounds fun and happy.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/jqiD3VeM_hY.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"Cool, so now we've got a C minor arpeggio. I'm just going to quickly listen to that.\"}",
+        "correct_answer": "This is an electronic piece played in an instructive video. A sine wave synth sound is used both in the chords and the lead section. It is in medium-to-high range. There is a bizarre feeling in this piece. Although the piece is interrupted in the original, parts of it can be lifted to be used as samples in the soundtrack of an outer space sci-fi movie/video game.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/2JuMYUPMGGM.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A person is singing a playful, scatting melody with nonsensical syllables in a lively, rhythmic manner.\"}",
+        "correct_answer": "A female and male duo yodeling over a fast bluegrass band. The bass and drums are steady and simple as is the chord progression. The guitarist and other instrumentalists are virtuosic.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/Y7mTjfgcybQ.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A person is operating a leaf blower or some sort of motorized equipment, which is producing a loud droning noise.\"}",
+        "correct_answer": "This is a jingle piece playing in the background of a loud toy helicopter video. The video is a bit dated and therefore the sound quality is quite poor. The instrumentation of the piece is barely audible. There is a keyboard playing the melody with a bass guitar and a drum backing. The piece is made up of common sounds and it has a generic aura to it. The sounds from this recording could be sampled for use in beat-making.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/odzi_VK8m3k.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"I'm driving alone, nowhere in sight, looking for freedom.\"}",
+        "correct_answer": "A male vocalist sings this pop song. The tempo is medium with keyboard accompaniment ,steady drumming, groovy bass, congas and bongos percussion and acoustic guitar accompaniment with vocal backup. The sound quality of the audio is inferior and there is the sound of chatter in the background .The song is fresh, simple, breezy, romantic, passionate, sentimental and youthful with a dance groove. This song is Regional Pop.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/JWNWCKdfpzM.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"There's a loud honking sound, followed by someone excitedly cheering 'Woo-hoo!' and another person responding 'That's right!' amidst a lively background.\"}",
+        "correct_answer": "This song contains a fast paced melody played by several instruments like an e-bass and some pitched percussive instruments along with a keyboard and whistles. loud in the background you can hear underwater-sounds and high pitched digital game voices panned to the right side of the speakers. This is an amateur recording. This song may be playing in an adventure video-game for kids.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/Nms2A0wi0vU.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"I'm waiting for you to follow me, I'll tell you what it means.\"}",
+        "correct_answer": "A male voice is singing in a higher register along with male background voices. An acoustic drum is playing a complex groove with a lot of fill-ins. A e-bass is holding the groove along with a e-guitar strumming single chords. This song may be playing live at a festival in the 70s.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/Ux1vBolJf5Q.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"message\": \"This audio appears to be instrumental music featuring a melody, likely with accordion or harmonica, in an upbeat rhythm.\"}",
+        "correct_answer": "An instrumental western swing group featuring a violin or fiddle solo. The upright bass lays down a steady walking bassline while two jazz guitars accompanied by strumming chords. Accordion is also present, but drums are not.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/S2u5IE0n1ws.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"Would you look at the damage? I mean, look at the damage!\"}",
+        "correct_answer": "The song is an instrumental. The tempo is variable, with a timpani crash, various beeping tones and  a crescendo grungy keyboard harmony tone. The song is a soundtrack for an advertisement. The audio quality is very poor.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/DEnayQZiPGc.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"The lyrics in the audio are\"} \"You just ain't got to see.\" Please note that this is my best interpretation of what I'm hearing. If you need more context or a different segment, let me know!",
+        "correct_answer": "The music features a few girl voices singing a melody in harmony. An acoustic guitar accompanies the singers with strummed chords. The overall atmosphere is calming and moving at the same time.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/9zW-E0XdWdw.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A flute plays a gentle, flowing melody, accompanied by rhythmic percussion in the background.\"}",
+        "correct_answer": "This clip features a melody played by violins and flutes. This is a low quality recording. There is no percussion in this song. Hand claps are played on every count. This is a folk song which has a happy mood. There is no voice in this song. This song can be used in a movie scene where somebody enters a castle to meet medieval royalty.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/a2Wuroc8DQU.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"transcription\": \"Little child, lula lula\"}",
+        "correct_answer": "The low quality recording features a lullaby song that consists of an intimate, soft male vocal singing over arpeggiated acoustic guitar melody and wide sustained strings melody. It is a bit noisy and there is a tinny metallic impact towards the end of the loop. It sounds soft, mellow and emotional.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/Sp3T_x3SGzQ.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"Thinking of the happy hours we spent so long ago, and their heart is yearning every...\"}",
+        "correct_answer": "The low quality recording features a soft rock song sung by a flat male vocal over mellow, acoustic rhythm guitar chords. It sounds vintage and therefore nostalgic, emotional, sentimental and warm. The recording is a bit noisy and in mono as well.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/tcOHcop3sCQ.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"result\": \"The audio features a person singing a melody with long, sustained notes.\"}",
+        "correct_answer": "An acoustic piano is playing a sad sounding composition while someone is playing a synthesizer lead-sound that sounds like someone crying. You can hear a lot of white noise in the recording. This seems to be an amateur recording. This song may be playing on a TV show.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/w5qf9O6c20o.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"Be alright, hoping you understand, I got a feeling, only I.\"}",
+        "correct_answer": "a female voice is singing to a digital drum set along with a bass and old disco synthesizer sounds. The singer gets backed by a male singer and the crowd is singing along. There is clapping from the crowd. This song may be playing live at a concert.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/5n8I-br2n1U.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"en\": \"Let go of all your worries now, have faith, let go.\", \"es\": \"Deja ir todas tus preocupaciones ahora, ten fe, suelta.\"}",
+        "correct_answer": "The low quality recording features a very interactive live performance of a gospel song that consists of crowd harmonized singing and clapping, alongside passionate male vocals and shimmering hi hats which gives it a subtle rhythm. It sounds passionate, energetic and soulful.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/Fg8yzA7zifw.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"error\": \"I'm unable to listen to the audio at the moment. Could you provide more details or text to work with?\"}",
+        "correct_answer": "This audio contains an acoustic guitar. The piece is played in fingerstyle. Meaning that the chords and the melody are played at the same time. The guitar has some reverb on it. This song may be playing live at an art gallery.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/07FxCXxknY4.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"transcription\": \"My mind is playing tricks on me.\"}",
+        "correct_answer": "Someone is playing a very fat drum with a slightly open hi hat along with other people playing percussion with a lot of snare hits and a bass sound playing on every beat along with the kick. A keyboard is playing string chords. A male voice is singing/shouting with delay and reverb. This song may be playing at a celebration event.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/ZkfKOLp5SxU.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"audio_data\": \"placeholder_for_audio_data\"}",
+        "correct_answer": "The low quality recording features a live performance of folk songs played by flute, strings and energetic drums. The recording is noisy and in mono, as the audio is crackling and it sounds energetic and kind of addictive thanks to that flute and strings melody.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/4mtfOkzOvBI.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A melody is played on a flute, accompanied by background music, creating a calm and soothing atmosphere.\"}",
+        "correct_answer": "The jazz music features a clarinet playing a melody that's ending a song. A big band that incorporates a jazz acoustic guitar accompanies the clarinet. The tempo is slow and the style is ballad. The medium quality audio recording leads me to believe this is an older recording.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/8GKbDSu9Xd0.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"Happy birthday!\"}",
+        "correct_answer": "This is a dubstep clip, with a high energy synth melody. The bass and percussion patterns are complex, with a kick drum that follows the cadence and timing of the fuzzy bass. The track is an electronic music track which can be heard in niche bars and clubs around the world.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/ZSHm7FdyxpQ.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"audio_data\": \"Please provide the caption of the given audio.\"}",
+        "correct_answer": "The low quality recording features a live performance of a big band that consists of shimmering hi hats, steel pan melody, punchy snare, soft kick hits, bright brass melody, groovy double bass melody and cowbell percussion. The recording is a bit noisy and it sounds happy and fun.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/_fKntnlIYTQ.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"function_call\": {\"name\": \"transcribe_audio\", \"arguments\": {}}}",
+        "correct_answer": "The song is an instrumental. The song is medium tempo with a cool groove being played on a keyboard. The ambient sounds are that of a gardening hardware tool being conked into starting with wind noise and gravel crunching tones. The song is being played as background music for the home video. The audio quality is harsh and not pleasant to hear.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/TIL8jEw8pSc.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"Snoop Dogg, la-da-da-da-dah, you know I'm mobbin' with the D.R.E., la-da-da-da-dah, yeah yeah yeah, you know who's back up in the house, what what what, so blaze the weed up then!\"}",
+        "correct_answer": "This song is in very poor audio-quality and seems to lag. A big pulsating synthesizer pad is creating tension along with some more single holding note, higher register synth pad. A riser effect tells us that this part of the song is about to break into another part that will bring relief from the created tension. A synthesizer pluck is playing a catchy repeating melody. The male voice sings/raps in the higher register a male backing voice is shouting in the background. This song may be played on a dj mix in a club.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/aryufzYGhbM.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"file_path\": \"example.mp3\"}",
+        "correct_answer": "This is an Indian classical instrumental. The tempo is fast with a vigorous tabla and Sitar introduction with temple bells, acoustic guitar,Manjira taal or small Indian hand cymbals and a traditional harmonium accompaniment. The simple instruments are layered perfectly and are in absolute sync to create this complex music. The music is fast and vigorous at the onset and settles down to a more mellow and easy rhythm. This music is a Hindustani Classical.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/OrsfEkAhie4.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"hearing_request\": \"transcription\", \"audio_description\": \"The user provided an audio clip and asked for a caption.\"}",
+        "correct_answer": "This is a rock and roll music piece. There is a male vocal singer singing as the lead while other back vocals sing rhythmic back vocals at a higher pitch than the lead. An electric guitar is playing a simple and repeated tune while there is a bass guitar in the background. The acoustic drums are playing a basic 4/4 rock beat with claps simultaneous with the snare hits. There is an easygoing atmosphere in this piece. It could be playing in the background of a rock bar. This piece could also work well in sports venues.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/GQbUpJFArKI.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A loud engine noise can be heard, possibly from a vehicle accelerating or idling.\"}",
+        "correct_answer": "This is an ambient music piece. A low-to-mid range ambient synth is constantly holding a single note. There are moderate volume environmental sounds of a water stream and the singing of the birds. This is a very calming piece. This piece can be used in the background of meditation videos. It could also be used in scenery shots in documentaries.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/darQBSIlol8.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"sun rises, you are here by my side. You are more than a dream come true.\"}",
+        "correct_answer": "A female singer sings this emotional melody. The song is medium tempo with a guitar accompaniment and a subtle bass line with no percussion instruments. The song is emotional and romantic. The song is a wedding song.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/e8wnUU5pIWE.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A power drill is being used to drill into a piece of wood.\"}",
+        "correct_answer": "This is a jingle piece played in the background of an advertisement video. There are sounds coming from a drill. The piece in the background is an instrumental rock music piece. There is a keyboard and an electric guitar playing the melody while an acoustic sounding drum beat provides the rhythm. The sounds are bland and generic. The piece could be of some use as an advertisement jingle or it could be playing in the background of an instructive/tutorial video.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/0dPx94RPy2M.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"text\": \"Soft guitar music playing\"}",
+        "correct_answer": "This music is a grim instrumental. The tempo is slow with a sombre electric guitar melody with atmospheric synthesiser  and mood digital drums. The music is serious, intense, melancholy, pensive, cheerless, sinister and dark.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/negr4U79PUE.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"You bought 7 euros worth of bottle caps.\"}",
+        "correct_answer": "A female vocalist sings this melodic song in Icelandic. The tempo is slow with vocal emphasis and a soft and romantic piano accompaniment. The song is a mellow, soothing, peaceful, soothing, ethereal, mesmerising and captivating Icelandic lullaby.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/Y5RVYmf3uWc.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"text\": \"Welcome to the world of audio captions!\"}",
+        "correct_answer": "This is a video game theme played in a music game. There is a keyboard playing the main tune. The bass guitar is playing a repetitive and simple bass line. Samples could be lifted from the piece to use in beat-making.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/WkkhcwXpYy4.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"transcription\": \"Never stop, I did, never no no no\"}",
+        "correct_answer": "The song is an upbeat, soulful song which has a motif repeated on a woodwind instrument. The song would be suitable for some mellow dancing. The singer has a raspy voice.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/hDsA_ky9Hfw.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A baby is crying loudly and continuously.\"}",
+        "correct_answer": "The soundtrack features various aquatic animals like whales and dolphins making sounds. The keyboard plays synth tones with organ sounds with the grunting, squeaking and growling tones. The sound quality is average.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/1dt9eL2rmSY.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"audio_data\": \"I'm sorry, but I cannot identify speakers from a voice sample.\"}",
+        "correct_answer": "The clip includes a male singer singing in a traditional hindustani style of singing called Aakar. There is a tabla for percussion, and some kind of woodwind instrument. There are elderly background male vocalists who chant phrases in unison.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/1TyOPtg0Yfk.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"audio_data\": \"The audio contains just the sound of drumbeats, with no spoken words or lyrics.\"}",
+        "correct_answer": "This music is a percussion instrumental. The tempo is medium fast with the drummer playing a groovy beat on the bass drum. The effect is low pitched loud, booming, resounding vibrato. There is no other instrument in this clip, so this could either be a tutorial or an introduction to a song.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/GglIHiqClGM.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A theremin is producing variable high-pitched electronic tones.\"}",
+        "correct_answer": "This music is instrumental. The tempo is slow with a theremin solo lead. There is no accompaniment. The music has sharp, high notes with the thereminist playing an electronic syncopated  harmony.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/GBLKj2d0iC4.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the caption of the given audio.",
+        "response": "{\"caption\": \"A phone is ringing with a typical landline ringtone.\"}",
+        "correct_answer": "This song features the main melody played on a steel pan. This is accompanied by programmed percussion with the hi-hat being played on the 'and' count of every bar. A bass plays the root notes of the chords in the background. Another percussion instrument plays a beat that sounds like a trotting horse. This song has a happy mood. This song can be played in a movie where a family is going on a holiday at a Caribbean island.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/MusicCaps/audio/zrrM6Qg2Dwg.wav",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    }
+]

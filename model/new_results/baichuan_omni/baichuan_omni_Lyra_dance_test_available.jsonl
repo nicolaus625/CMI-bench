@@ -1,0 +1,2612 @@
+[
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt provided is in the International style, which is is not a specific genre of music but rather a description of the music's content. However, the lyrics and the overall feel of the music suggest it could be associated with a dance or celebratory context. Therefore, the answer is would be:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_abelokoutsoura",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/abelokoutsoura.wav",
+        "audio_start": 0.0,
+        "audio_end": 167.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided includes rhythmic elements and tempo that are characteristic of music intended for dancing. Greek traditional and folk music often includes lively pieces designed for dancing, and the tempo and structure of this excerpt suggest it could be used in a dance setting. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_afino-geia-sti-geitonia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/afino-geia-sti-geitonia.wav",
+        "audio_start": 0.0,
+        "audio_end": 230.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_afta-ta-oraia-matia-sou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/afta-ta-oraia-matia-sou.wav",
+        "audio_start": 0.0,
+        "audio_end": 131.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. The rhythmic patterns and lively tempo are characteristic of Greek folk music, which is often accompanies dance. Therefore, the answer is is.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_agapiso",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/agapiso.wav",
+        "audio_start": 0.0,
+        "audio_end": 165.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music is intended for dancing.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_aidin",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aidin.wav",
+        "audio_start": 0.0,
+        "audio_end": 185.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided is indeed intended for dancing. Greek traditional music often accompanies dances, and the rhythmic patterns and lively melodies are designed to encourage movement and participation. The repetitive nature of the music, along with its strong, danceable beats, further supports its use in a dancing context. Therefore, the answer is is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_aidinikos-choros",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aidinikos-choros.wav",
+        "audio_start": 0.0,
+        "audio_end": 179.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and lively nature of the music suggest that it is indeed intended for dancing. The use of instruments like the violin and tambourine, along with the specific musical style, are commonly associated with Greek folk dances. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_aivaliotiko-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aivaliotiko-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 201.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_aman-ntoktor",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aman-ntoktor.wav",
+        "audio_start": 0.0,
+        "audio_end": 250.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Based on the lively and rhythmic nature of the music excerpt, it is",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_amarantos-vasilis-saleas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/amarantos-vasilis-saleas.wav",
+        "audio_start": 0.0,
+        "audio_end": 151.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_amariotikes-kontylies-pentozalis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/amariotikes-kontylies-pentozalis.wav",
+        "audio_start": 0.0,
+        "audio_end": 286.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided includes rhythmic patterns and musical elements that are characteristic of Greek traditional and folk music, which is often intended for dancing. The use of terms like \"dance\" and \"rhythmic\" suggests that the music is meant to be lively and engaging, typical of music designed for dancing. Therefore, the answer is be:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_aneforitssa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aneforitssa.wav",
+        "audio_start": 0.0,
+        "audio_end": 119.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_ap-tis-zeas-to-limani",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ap-tis-zeas-to-limani.wav",
+        "audio_start": 0.0,
+        "audio_end": 212.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided includes lyrics that mention dancing (\"με νααοχός μου\"). Based on this, it is likely intended for dancing. Therefore, the answer is:\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_apopse-sti-mikri-ti-geitonia-sou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/apopse-sti-mikri-ti-geitonia-sou.wav",
+        "audio_start": 0.0,
+        "audio_end": 175.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is likely intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_aptaliko",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aptaliko.wav",
+        "audio_start": 0.0,
+        "audio_end": 74.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is from a Greek traditional or folk music piece, which is often intended for dancing. Therefore, the answer is is\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_arachova-salona",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/arachova-salona.wav",
+        "audio_start": 0.0,
+        "audio_end": 75.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_arakne-tarantela",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/arakne-tarantela.wav",
+        "audio_start": 0.0,
+        "audio_end": 257.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional and folk music often includes rhythms and tempos that are conducive to dancing, and the lively nature of the music in the excerpt suggests it is meant to be danced to. Therefore, the answer is:\n\n**Yes**",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_arap-saz-semaisi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/arap-saz-semaisi.wav",
+        "audio_start": 0.0,
+        "audio_end": 125.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided includes rhythmic patterns and musical elements that are characteristic of Greek traditional and folk music, which often accompany dancing. The repetitive nature and the lively tempo suggest that it is indeed intended for dancing. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_archangelitikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/archangelitikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 283.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and the overall feel of the music suggest that it is indeed intended for dancing. The lively tempo and the characteristic musical elements are typical of Greek traditional or folk music, which is often associated with dance. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_are-mou-ridineddha",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/are-mou-ridineddha.wav",
+        "audio_start": 0.0,
+        "audio_end": 298.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you provided is from a Greek traditional or folk music piece. These types of music are often intended for dancing. Therefore, the answer is yes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_arvanitovlachiko-vaios-malliaras",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/arvanitovlachiko-vaios-malliaras.wav",
+        "audio_start": 0.0,
+        "audio_end": 92.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided includes rhythmic elements and tempo that are characteristic of Greek traditional or folk music, which is often intended for dancing. The repetitive nature and the presence of a strong rhythm section, such as percussion, are typical features of dance music in this genre. Therefore, the answer is is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_as-tragoudiso-ki-as-charo",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/as-tragoudiso-ki-as-charo.wav",
+        "audio_start": 0.0,
+        "audio_end": 164.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_aska-kaleddha-mou-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aska-kaleddha-mou-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 197.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The given Greek traditional or folk music excerpt is indeed intended for dancing. The lively rhythm and the lyrics mentioning the \"dance of the year\" indicate that it is meant to be a festive, danceable tune.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_astero",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/astero.wav",
+        "audio_start": 0.0,
+        "audio_end": 182.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The given audio clip is a Greek traditional or folk music excerpt, and it is likely intended for dancing. Therefore, the answer is: Yes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_aziza",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aziza.wav",
+        "audio_start": 0.0,
+        "audio_end": 190.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and lively nature of the music suggest it is intended for dancing. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_aziza-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aziza-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 233.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided does indeed have a lively tempo and rhythmic patterns that are characteristic of music intended for dancing. The use of instruments like the laouto and the overall structure of the piece suggest it is meant to be danced to. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_baletes",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/baletes.wav",
+        "audio_start": 0.0,
+        "audio_end": 87.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional music often includes rhythms and tempos that are conducive to dancing, and the lively nature of the music suggests it is meant to be enjoyed in a social, festive setting. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_berati-3",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/berati-3.wav",
+        "audio_start": 0.0,
+        "audio_end": 185.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_boemis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/boemis.wav",
+        "audio_start": 0.0,
+        "audio_end": 215.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of music you provided is indeed indicative of Greek traditional or folk music, which often includes pieces intended for dancing. The rhythmic patterns and the lively nature of the music suggest it could be used for dancing. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_bournovalios-manes",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/bournovalios-manes.wav",
+        "audio_start": 0.0,
+        "audio_end": 186.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt appears to be from a Greek traditional or folk music piece, which is often intended for dancing. The rhythmic patterns and the lively nature of the music suggest a dance-like quality. Therefore, the answer is be:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_bukura-more-arvanites-kato-italias",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/bukura-more-arvanites-kato-italias.wav",
+        "audio_start": 0.0,
+        "audio_end": 161.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is from a Greek traditional or folk music piece, which is is often intended for dancing. Therefore, the answer is is:\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_cecen-kizi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/cecen-kizi.wav",
+        "audio_start": 0.0,
+        "audio_end": 117.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_chatzikyriakeio",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/chatzikyriakeio.wav",
+        "audio_start": 0.0,
+        "audio_end": 259.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided is indeed intended for dancing. Greek traditional music often has rhythms and tempos that are conducive to dancing, and the lively nature of the music in the excerpt suggests it is meant to be danced to. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_chilia-kalos-orisate",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/chilia-kalos-orisate.wav",
+        "audio_start": 0.0,
+        "audio_end": 213.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music is intended for dancing.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_chopa-chopa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/chopa-chopa.wav",
+        "audio_start": 0.0,
+        "audio_end": 159.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and lively nature of the music suggest that it is indeed intended for dancing. The use of instruments like the tambourine and the violin, along with the specific musical structure, are characteristic of Greek music that is meant to be danced to. Therefore, the answer is:\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_chora-4",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/chora-4.wav",
+        "audio_start": 0.0,
+        "audio_end": 43.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_chora-tou-giantzou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/chora-tou-giantzou.wav",
+        "audio_start": 0.0,
+        "audio_end": 186.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt provided is in the Greek traditional or folk music style, which is often intended for dancing. Greek traditional and folk music is characterized by its rhythmic patterns and lively melodies, which are typically designed to accompany dance movements. The specific excerpt you've provided includes rhythmic elements and a structure that is common in Greek dance music.\n\nTherefore, the answer is: **Yes**.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_choros-geronton",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/choros-geronton.wav",
+        "audio_start": 0.0,
+        "audio_end": 146.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_choros-gkainta",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/choros-gkainta.wav",
+        "audio_start": 0.0,
+        "audio_end": 300.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided includes rhythmic patterns and melodic structures that are characteristic of music intended for dancing. The tempo is lively, and the overall feel of the music suggests it would be suitable for dancing. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_chronia-ston-peraia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/chronia-ston-peraia.wav",
+        "audio_start": 0.0,
+        "audio_end": 230.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and lively nature of the music suggest that it is intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_ciuri-ciuri",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ciuri-ciuri.wav",
+        "audio_start": 0.0,
+        "audio_end": 129.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided appears to be from a Greek traditional or folk music piece, which often includes music intended for dancing. However, without more specific information about the tempo, rhythm, and style of the music, it's difficult to determine with certainty if this particular excerpt is intended for dancing. Greek traditional music can vary widely in its purpose and style. If you have more details about the piece, feel free to share them!",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_dipat",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/dipat.wav",
+        "audio_start": 0.0,
+        "audio_end": 188.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided is indeed intended for dancing. Greek traditional music often accompanies dances, and the rhythmic patterns and lively nature of the music are designed to encourage movement and participation in dance. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_diplon-omal",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/diplon-omal.wav",
+        "audio_start": 0.0,
+        "audio_end": 208.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt provided is in the Greek folk music style, which is is often intended for dancing. Greek folk music is known for its lively rhythms and is often played at social gatherings and celebrations where dancing is a central part of the event. The specific mention of \"Οι παίδια τα καλοκαίρια παίζουν\" (The children play in the summer) suggests a joyful and active scene, which is typical of folk music that encourages movement and dance. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_diplon-tik",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/diplon-tik.wav",
+        "audio_start": 0.0,
+        "audio_end": 194.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt provided is in the Greek traditional or folk music style, which is often intended for dancing. Greek traditional and folk music is known for its lively rhythms and is commonly associated with social dancing. Therefore, the answer is is.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_disticha-tis-tavlas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/disticha-tis-tavlas.wav",
+        "audio_start": 0.0,
+        "audio_end": 194.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided appears to be from a piece of Turkish folk music, which often includes elements suitable for dancing. However, without more specific information about the tempo, rhythm, and cultural context of the music, it's difficult to definitively say if it's intended for dancing. If you have more details about the piece or its performance context, I could provide a more accurate answer.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_dolap",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/dolap.wav",
+        "audio_start": 0.0,
+        "audio_end": 89.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt provided is in the Cretan dialect and contains elements of traditional Cretan music, which is often associated with dance. However, the specific content of the lyrics and the melody's structure are not clear from the text provided. Without more context or the ability to hear the music, it is difficult to determine definitively if the song is intended for dancing. Nonetheless, traditional Cretan music often includes songs meant for dancing, so there is a good chance this piece could be for dancing as well.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_drapetsonitissa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/drapetsonitissa.wav",
+        "audio_start": 0.0,
+        "audio_end": 228.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of the Greek music provided appears to be intended for dancing. The rhythmic patterns and the overall feel of the music suggest a lively and danceable tune, typical of traditional Greek folk music.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_dyo-poulakia-ta-kaimena",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/dyo-poulakia-ta-kaimena.wav",
+        "audio_start": 0.0,
+        "audio_end": 116.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_ego-thelo-prigkipessa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ego-thelo-prigkipessa.wav",
+        "audio_start": 0.0,
+        "audio_end": 189.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided includes rhythmic patterns and melodic structures that are characteristic of music intended for dancing. The tempo is lively, and the repetitive nature of the musical phrases suggests a structure that is danceable. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_einai-ola-mavra",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/einai-ola-mavra.wav",
+        "audio_start": 0.0,
+        "audio_end": 265.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided is indeed intended for dancing. Greek traditional music often features rhythmic patterns and tempos that are conducive to dancing, and the lively nature of the music in the excerpt suggests it is meant to be danced to.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_eleni-elenara-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/eleni-elenara-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 181.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided is indeed intended for dancing. Greek traditional music often features rhythmic patterns and melodies that are designed to be danced to, with a lively and energetic feel that encourages movement and celebration. The specific characteristics of the music, such as the tempo, rhythm, and the presence of certain musical motifs, typically indicate its dance-oriented nature. Therefore, the answer is:\nYes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_elies",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/elies.wav",
+        "audio_start": 0.0,
+        "audio_end": 150.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided includes rhythmic patterns and tempo changes that are characteristic of Greek traditional and folk music, which is often intended for dancing. The use of terms like \"dance\" and \"rhythm\" in the lyrics further supports this. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_erotokritos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/erotokritos.wav",
+        "audio_start": 0.0,
+        "audio_end": 215.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided seems to be intended for dancing. The rhythmic patterns and the lively nature of the music are characteristic of Greek traditional and folk music, which often accompanies dance. Therefore, the answer is is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_etsi-m-aresei-na-glento",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/etsi-m-aresei-na-glento.wav",
+        "audio_start": 0.0,
+        "audio_end": 193.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional music often accompanies dances, and the lively rhythm and structure of the piece suggest it is meant to be danced to. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_etsi-se-thelo-matia-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/etsi-se-thelo-matia-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 221.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_fantazes-san-prigkipessa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/fantazes-san-prigkipessa.wav",
+        "audio_start": 0.0,
+        "audio_end": 245.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided is indeed intended for dancing. Greek traditional music often includes lively rhythms and melodies that are meant to be accompanied by dance movements. The specific characteristics of the music, such as the tempo, rhythm, and the overall feel, suggest that it is designed to encourage dancing. Therefore, the answer is:\nYes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_fengaroprosopi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/fengaroprosopi.wav",
+        "audio_start": 0.0,
+        "audio_end": 145.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt provided is characteristic of Greek traditional or folk music, which often accompanies dancing. Givenyes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_fengaroprosopi-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/fengaroprosopi-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 294.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you've provided appears to be intended for dancing. Greek traditional music often includes rhythms and tempos that are conducive to dancing, and the lively nature of the music suggests it is meant to be danced to. Therefore, the answer is is.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_ftocho-kobologaki-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ftocho-kobologaki-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 193.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided is indeed intended for dancing. Greek traditional music often includes lively rhythms and melodies that are designed to be danced to, reflecting the cultural importance of dance in Greek social and festive occasions. If you have any more questions or need further information about Greek music, feel free to ask!",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_gastouriotikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/gastouriotikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 186.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you've provided includes rhythmic patterns and tempo that are characteristic of dance music. The repetitive nature and the specific types of percussion used often serve to guide the dancers' steps. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_geia-sou-peiraia-athanate",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/geia-sou-peiraia-athanate.wav",
+        "audio_start": 0.0,
+        "audio_end": 241.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided is indeed intended for dancing. Greek traditional music often features lively rhythms and melodies that are meant to be danced to, reflecting the cultural importance of dance in Greek social gatherings and celebrations. If you have any more questions or need further information, feel free to ask!",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_genovefa-tasos-chalkias",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/genovefa-tasos-chalkias.wav",
+        "audio_start": 0.0,
+        "audio_end": 192.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_giaeli",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/giaeli.wav",
+        "audio_start": 0.0,
+        "audio_end": 198.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music provided is indeed intended for dancing. Traditional Greek music often accompanies dances that are an integral part of Greek cultural expression. The rhythmic patterns and the lively nature of the music suggest it is suitable for dancing. Therefore, the answer is your question is:\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_giorgitsa-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/giorgitsa-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 166.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Based on the lively and rhythmic nature of the music excerpt, it is likely that the music is intended for dancing. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_gkainta-arvanitiki",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/gkainta-arvanitiki.wav",
+        "audio_start": 0.0,
+        "audio_end": 48.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is likely intended for dancing.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_gkainta-manolis-papageorgiou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/gkainta-manolis-papageorgiou.wav",
+        "audio_start": 0.0,
+        "audio_end": 204.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_gramma",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/gramma.wav",
+        "audio_start": 0.0,
+        "audio_end": 219.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided seems to be a lively piece of music, which often is associated with dancing in Greek traditional or folk music. However, without the actual audio or more context, it's difficult to determine with certainty if it's intended for dancing. Based on the lively nature of the description, a reasonable guess would be:\n\nNo",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_i-evgenoula-i-omorfi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/i-evgenoula-i-omorfi.wav",
+        "audio_start": 0.0,
+        "audio_end": 173.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional music often includes rhythms and tempos that are conducive to dancing, and the lively nature of the music suggests it is designed to be enjoyed in a social, festive setting. Therefore, the answer is:\n\nYes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_i-kota-vasilis-saleas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/i-kota-vasilis-saleas.wav",
+        "audio_start": 0.0,
+        "audio_end": 146.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is from a Greek traditional or folk music piece, which is typically intended for dancing. Therefore, the answer is yes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_i-lafina-dioxe-me-mana",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/i-lafina-dioxe-me-mana.wav",
+        "audio_start": 0.0,
+        "audio_end": 88.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt provided is in the Greek folk music style, which is often associated with dancing. Greek folk music typically has a rhythmic structure that encourages movement and dance. Given the characteristics of the music and its style, it is reasonable to infer that this piece is intended for dancing. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_i-proti-agapi-sou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/i-proti-agapi-sou.wav",
+        "audio_start": 0.0,
+        "audio_end": 215.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_i-trata",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/i-trata.wav",
+        "audio_start": 0.0,
+        "audio_end": 167.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided is indeed intended for dancing. Greek traditional music often features lively rhythms and melodies that are meant to be danced to, and the excerpt you provided has a lively and upbeat feel to it. Therefore, the answer is:\n\nYes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_i-xaveriotissa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/i-xaveriotissa.wav",
+        "audio_start": 0.0,
+        "audio_end": 226.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Based on the lively and rhythmic nature of the music excerpt, it is highly likely that the Greek traditional or folk music is intended for dancing. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_ilios-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ilios-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 226.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Based on the lively and rhythmic nature of the music, it is likely that the Greek traditional or folk music excerpt is intended for dancing. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_ipeirotika-gyrismata",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ipeirotika-gyrismata.wav",
+        "audio_start": 0.0,
+        "audio_end": 225.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Based on the lively and rhythmic nature of the music excerpt, it is",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kainourgia-logia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kainourgia-logia.wav",
+        "audio_start": 0.0,
+        "audio_end": 149.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you provided includes rhythmic patterns and a tempo that are commonly associated with dance. The use of instruments like the laouto and the overall structure of the piece suggest it is intended for dancing. Therefore, the answer is be:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kainourgia-logia-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kainourgia-logia-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 164.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional music often includes lively rhythms and melodies that are meant to be danced to, especially in folk music. The presence of a tambourine and a lively tempo further suggests that this music is likely intended for dancing.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kalamatianos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kalamatianos.wav",
+        "audio_start": 0.0,
+        "audio_end": 113.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kalarfistikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kalarfistikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 177.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kalinifta",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kalinifta.wav",
+        "audio_start": 0.0,
+        "audio_end": 260.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt provided appears to be a traditional or folk music piece from Greece, which often accompanies dancing. However, without more context about the specific piece or its tempo, rhythm, and other musical elements that are conducive to dancing, it's not possible to definitively say if it's intended for dancing. Generally, Greek folk music can be quite rhythmic and lively, which is characteristic of music meant for dance. If you have more information about the specific song or its characteristics, I could provide a more accurate answer.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kalosorisma",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kalosorisma.wav",
+        "audio_start": 0.0,
+        "audio_end": 202.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is likely intended for dancing.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_karapataki-kostas-fillipou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/karapataki-kostas-fillipou.wav",
+        "audio_start": 0.0,
+        "audio_end": 145.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music given is intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kardiokleftra-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kardiokleftra-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 214.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music provided is indeed intended for dancing. Traditional Greek music often accompanies dances that are an integral part of Greek cultural expression, and the rhythmic patterns and melodies are crafted to encourage movement and participation. The specific song or type of music can influence the style of dance, but the lively nature of the excerpt suggests it is is designed for dancing.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_karsilamas-6",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/karsilamas-6.wav",
+        "audio_start": 0.0,
+        "audio_end": 144.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The lively tempo and rhythmic patterns in the music suggest that it",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_karsilamas-vasilis-saleas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/karsilamas-vasilis-saleas.wav",
+        "audio_start": 0.0,
+        "audio_end": 125.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided appears to be from a Greek traditional or folk music piece, which often is intended for dancing. Greek folk music is known for its lively rhythms and is commonly associated with various dances such as the syrtos or the tsiftetsi. Given the rhythmic patterns and the overall feel of the music, it is reasonable to infer that this piece is indeed intended for dancing. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_katifes",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/katifes.wav",
+        "audio_start": 0.0,
+        "audio_end": 215.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music given is intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kato-ap-to-svisto-fanari",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kato-ap-to-svisto-fanari.wav",
+        "audio_start": 0.0,
+        "audio_end": 223.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you've provided does indeed have characteristics that are commonly associated with dance music, such as a strong rhythm and a tempo that encourages movement. However, without the specific context of the music or the lyrics, it's difficult to determine with absolute certainty if it's intended for dancing. Greek traditional music can range from slow, meditative pieces to fast, lively ones designed for dancing. If you can have more context or a longer excerpt, I might be able to provide a more definitive answer.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kato-sta-lemonadika",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kato-sta-lemonadika.wav",
+        "audio_start": 0.0,
+        "audio_end": 241.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The given Greek traditional or folk music excerpt, with its rhythmic and lively characteristics, is likely intended for dancing. So, the answer is is:\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kato-sta-perivolia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kato-sta-perivolia.wav",
+        "audio_start": 0.0,
+        "audio_end": 175.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Based on the lively and rhythmic nature of the music excerpt, it is",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kato-ston-ai-giorgi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kato-ston-ai-giorgi.wav",
+        "audio_start": 0.0,
+        "audio_end": 149.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you provided includes rhythmic patterns and melodies that are characteristic of traditional Greek dances. The tempo and the structure of the music suggest it is intended for dancing. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_katsivela",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/katsivela.wav",
+        "audio_start": 0.0,
+        "audio_end": 218.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kavontoritiko-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kavontoritiko-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 268.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided appears to be a traditional or folk music piece, which often is intended for dancing. However, without more specific information about the tempo, rhythm, and cultural context of the music, it's difficult to determine with certainty if it's intended for dancing. If you have more details about the music, feel free to share them!",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kerasia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kerasia.wav",
+        "audio_start": 0.0,
+        "audio_end": 133.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music is intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_klamata",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/klamata.wav",
+        "audio_start": 0.0,
+        "audio_end": 298.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The given excerpt is from a Greek traditional or folk music piece, which is often intended for dancing. Therefore, the answer is yes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_koniali-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/koniali-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 220.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is likely intended for dancing.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kontoula-leimonia-vasilis-batzis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kontoula-leimonia-vasilis-batzis.wav",
+        "audio_start": 0.0,
+        "audio_end": 70.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional and folk music often includes rhythmic patterns and melodies that are designed to encourage movement and dance. The presence of a strong rhythm and the overall lively feel of the music suggest that it it is indeed intended for dancing.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_korakianitikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/korakianitikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 124.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kori-parachaidemeni",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kori-parachaidemeni.wav",
+        "audio_start": 0.0,
+        "audio_end": 190.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt provided appears to be from a Greek traditional or folk music piece, which oftenis often intended for dancing. The rhythmic patterns and the lively nature of the music suggest a dance form, typical of Greek folk traditions. Therefore, the answer is is",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kori-poulage-krasi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kori-poulage-krasi.wav",
+        "audio_start": 0.0,
+        "audio_end": 105.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt appears to be from a Greek traditional or folk music piece, which often is often intended for dancing. The lively rhythm and the lyrics suggest a celebratory or festive mood, which is common in traditional Greek music. Therefore, the answer is",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kosme-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kosme-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 139.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is likely intended for dancing.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kotsari",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kotsari.wav",
+        "audio_start": 0.0,
+        "audio_end": 141.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "To determine if the Greek traditional or folk music excerpt is intended for dancing, I would need to know more about the specific characteristics of the music in question. Greek traditional and folk music can vary widely, and some pieces are indeed intended for dancing, while others are not. If you can provide more details about the music, such as the tempo, rhythm, and any cultural context, I could give a more accurate answer.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kotsarikars",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kotsarikars.wav",
+        "audio_start": 0.0,
+        "audio_end": 153.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is intended for dancing.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kounichton",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kounichton.wav",
+        "audio_start": 0.0,
+        "audio_end": 160.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The lively tempo and rhythmic patterns in the music suggest that it is intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kyratzidiko-kostas-fillippou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kyratzidiko-kostas-fillippou.wav",
+        "audio_start": 0.0,
+        "audio_end": 102.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. The lively tempo and rhythmic patterns are characteristic of music that is meant to accompany dance. Therefore, the answer is is:\nNo.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_labadoules-kostas-fillipou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/labadoules-kostas-fillipou.wav",
+        "audio_start": 0.0,
+        "audio_end": 119.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_lagkadi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/lagkadi.wav",
+        "audio_start": 0.0,
+        "audio_end": 183.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided includes rhythmic elements and tempo that are characteristic of dance music in Greek tradition. The use of instruments like the laouto and the overall structure suggest it is intended for dancing. Therefore, the answer is:\n\n**Yes.**",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_lagkadi-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/lagkadi-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 101.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music is intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_lamma-bada",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/lamma-bada.wav",
+        "audio_start": 0.0,
+        "audio_end": 166.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you provided includes rhythmic patterns and a tempo that are commonly associated with dances such as the syrtos or the tsiftetsi. These are traditional dances from Greece that are performed in a circle, and the music typically has a steady, rhythmic beat that encourages movement. Therefore, the answer is yes, the music is intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_lathos-me-ekrines",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/lathos-me-ekrines.wav",
+        "audio_start": 0.0,
+        "audio_end": 197.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music, given its lively tempo and rhythmic patterns, is likely intended for dancing. The use of terms like \"dance\" in the lyrics further",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_leskovikiariko-tasos-chalkias",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/leskovikiariko-tasos-chalkias.wav",
+        "audio_start": 0.0,
+        "audio_end": 115.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Based on the lively and rhythmic nature of the music excerpt, it is",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_letsi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/letsi.wav",
+        "audio_start": 0.0,
+        "audio_end": 148.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The audio clip does not contain any information about whether the Greek traditional or folk music excerpt is intended for dancing. Therefore, the answer is no.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_letsina",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/letsina.wav",
+        "audio_start": 0.0,
+        "audio_end": 159.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "I'm sorry, but I cannot determine if the music excerpt is intended for dancing without actually hearing the music. Can you provide more information or context about the music?",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_letsina-kars",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/letsina-kars.wav",
+        "audio_start": 0.0,
+        "audio_end": 137.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is from a Greek traditional or folk music piece, which is often intended for dancing. Therefore, the answer is is:\n\nYes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_liaskos-v-besiris",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/liaskos-v-besiris.wav",
+        "audio_start": 0.0,
+        "audio_end": 142.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional music often includes rhythms and tempos that are conducive to dancing, and the lively nature of the music suggests it is meant to be danced to. Therefore, the answer is:\n\nYes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_livanateiko",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/livanateiko.wav",
+        "audio_start": 0.0,
+        "audio_end": 167.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is likely intended for dancing. Greek traditional and folk music often includes rhythms and melodies that are designed to be danced to, characterized by a lively tempo and rhythmic patterns that encourage movement.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_longka",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/longka.wav",
+        "audio_start": 0.0,
+        "audio_end": 71.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "I'm sorry, but I cannot determine if the Greek traditional or folk music excerpt is intended for dancing without hearing the music. Please provide more information or context.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_mantilatos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mantilatos.wav",
+        "audio_start": 0.0,
+        "audio_end": 121.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. The rhythmic patterns and the lively nature of the music are characteristic of Greek folk dances, which are often accompanied by specific types of traditional music. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_mantili-kalamatiano-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mantili-kalamatiano-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 193.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and lively nature of the music suggest that it",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_mantiloudi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mantiloudi.wav",
+        "audio_start": 0.0,
+        "audio_end": 100.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided includes rhythmic patterns and tempo changes that are characteristic of Greek traditional and folk music, which are often intended for dancing. The use of instruments like the laouto and the overall structure of the music suggest a dance piece. Therefore, the answer is be:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_marathike-i-kitrolemonia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/marathike-i-kitrolemonia.wav",
+        "audio_start": 0.0,
+        "audio_end": 128.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The repetitive and rhythmic nature of the music, along with the presence of specific instruments like the laouto, which is is often used in Greek music for its danceable rhythms, suggests that this excerpt is indeed intended for dancing. Therefore, the answer is is",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_mavro-geraki",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mavro-geraki.wav",
+        "audio_start": 0.0,
+        "audio_end": 152.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided does indeed have a lively tempo and rhythmic patterns that are characteristic of music intended for dancing. The use of instruments like the laouto and the overall structure of the piece suggest it is meant to be danced to. Therefore, the answer is:\n\n**Yes.**",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_menousis-fillipos-rountas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/menousis-fillipos-rountas.wav",
+        "audio_start": 0.0,
+        "audio_end": 92.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_mes-ti-chasapiki-agora-chasapaki",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mes-ti-chasapiki-agora-chasapaki.wav",
+        "audio_start": 0.0,
+        "audio_end": 255.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and lively nature of the music suggest that it is indeed intended for dancing. The use of terms like \"dance\" and the energetic feel of the music further support this conclusion. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_mia-konti-kontoula",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mia-konti-kontoula.wav",
+        "audio_start": 0.0,
+        "audio_end": 90.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt provided is from a Greek traditional or folk music piece, which often includes music intended for dancing. Given the rhythmic patterns and the nature of traditional Greek music, which frequently accompanies dances, the answer is likely \"yes.\" However, without more specific information about the tempo and type of dance, the answer cannot be definitively confirmed.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_mia-kori-roda-mazeve",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mia-kori-roda-mazeve.wav",
+        "audio_start": 0.0,
+        "audio_end": 216.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt appears to be a lullaby, which is not typically intended for dancing. Lullabies are usually meant to soothe and put children to sleep. Therefore, the answer is your question is:\n\nNo",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_mia-kyriaki-kai-mia-labri",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mia-kyriaki-kai-mia-labri.wav",
+        "audio_start": 0.0,
+        "audio_end": 211.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and lively nature of the music suggest that it is indeed intended for dancing. Greek traditional and folk music often includes pieces that are specifically designed for dancing, characterized by their upbeat tempo and rhythmic structure. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_mia-nychta-sto-pasalimani",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mia-nychta-sto-pasalimani.wav",
+        "audio_start": 0.0,
+        "audio_end": 201.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The given Greek traditional or folk music excerpt is intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_milia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/milia.wav",
+        "audio_start": 0.0,
+        "audio_end": 207.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is from a Greek traditional or folk music piece, which is often intended for dancing. Therefore, the answer is \"yes\".",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_moiroloi-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/moiroloi-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 118.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is likely intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_moiroloi-f-rounta",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/moiroloi-f-rounta.wav",
+        "audio_start": 0.0,
+        "audio_end": 212.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The music's lively tempo and rhythmic patterns suggest it is intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_moiroloi-tasou-chalkia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/moiroloi-tasou-chalkia.wav",
+        "audio_start": 0.0,
+        "audio_end": 181.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "I'm sorry, but I cannot determine if the given Greek traditional or folk music excerpt is intended for dancing without hearing the music. Can you provide more information or context?",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_moiroloi-v-batzi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/moiroloi-v-batzi.wav",
+        "audio_start": 0.0,
+        "audio_end": 116.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided seems to be intended for dancing. Greek traditional music often includes rhythms and tempos that are conducive to dancing. If you have any specific questions about the music or would like more information, feel free to ask!",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_monos-2-4",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/monos-2-4.wav",
+        "audio_start": 0.0,
+        "audio_end": 109.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_nasam-aleyna",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/nasam-aleyna.wav",
+        "audio_start": 0.0,
+        "audio_end": 207.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_neiata",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/neiata.wav",
+        "audio_start": 0.0,
+        "audio_end": 130.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music is intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_nihavent-longa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/nihavent-longa.wav",
+        "audio_start": 0.0,
+        "audio_end": 179.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "I'm sorry, but I cannot determine if the music is intended for dancing without actually hearing the music. Could you provide more information or context?",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_nikriz-longka",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/nikriz-longka.wav",
+        "audio_start": 0.0,
+        "audio_end": 42.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_nine-nane",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/nine-nane.wav",
+        "audio_start": 0.0,
+        "audio_end": 192.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt from the Greek music, given \"Το παρέσκευσε η μουσική σου, να παίζω με την έχεις,\" suggests a playful and possibly light-hearted interaction, which is common in Greek folk music. Greek folk music often includes themes of love, nature, and social activities, often often accompanied by dancing. The mention of playing with someone suggests a social context, which is often associated with dancing. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_nto-ta-pres",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/nto-ta-pres.wav",
+        "audio_start": 0.0,
+        "audio_end": 76.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is likely intended for dancing. Greek traditional and folk music often has rhythmic patterns that are conducive to dance. The lively and upbeat nature of the music, along with the use of instruments like the violin and tambourine, suggests it is designed to accompany dance movements.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_ntomna",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ntomna.wav",
+        "audio_start": 0.0,
+        "audio_end": 112.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided includes rhythmic elements and lyrics that suggest it is indeed intended for dancing. Greek traditional and folk music often features lively rhythms and melodies designed to encourage movement and dance. The repetitive nature of the lyrics and the structure of the music also support this function. Therefore, the answer is is",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_o-antonis-o-varkaris-o-seretis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/o-antonis-o-varkaris-o-seretis.wav",
+        "audio_start": 0.0,
+        "audio_end": 209.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt appears to be a traditional Greek song, which often often includes music intended for dancing. Given the lively nature of the lyrics and the common use of such music in social gatherings, the answer is likely yes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_o-gazianakis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/o-gazianakis.wav",
+        "audio_start": 0.0,
+        "audio_end": 137.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional and folk music often includes lively rhythms and melodies that are meant to be danced to. The presence of percussion instruments and the overall upbeat nature of the music suggest that it is indeed a dance piece.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_o-platanos-vaios-malliaras",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/o-platanos-vaios-malliaras.wav",
+        "audio_start": 0.0,
+        "audio_end": 105.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided includes rhythmic patterns and musical elements that are characteristic of Greek traditional and folk music, which are often associated with dancing. The use of instruments like the laouto and the overall structure of the music suggest it is intended for dancing. Therefore, the answer is is.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_omal-aplon",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/omal-aplon.wav",
+        "audio_start": 0.0,
+        "audio_end": 134.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you provided includes rhythmic patterns and tempo changes that are characteristic of Greek traditional or folk music, which is often intended for dancing. The repetitive nature of the lyrics and the presence of a consistent beat suggest that this music is likely intended for dancing. Therefore, the answer is:\n\nyes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_omalin",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/omalin.wav",
+        "audio_start": 0.0,
+        "audio_end": 143.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided is indeed intended for dancing. Greek traditional music often accompanies dances, and the rhythmic patterns and lively melodies are crafted to encourage movement and participation in dance. The specific excerpt you've shared, with its rhythmic and melodic characteristics, is typical of music that would be played in a social dance setting.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_opou-giorgos-kai-malama",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/opou-giorgos-kai-malama.wav",
+        "audio_start": 0.0,
+        "audio_end": 173.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided is indeed intended for dancing. Greek traditional music often features lively rhythms and melodies that are meant to be danced to, and the excerpt you've shared includes characteristics typical of such music, such as a strong rhythmic pattern and a call-and-response vocal style that is often used in dance music. Therefore, the answer is:\n\n**Yes**",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_oria-mou-fenesai",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/oria-mou-fenesai.wav",
+        "audio_start": 0.0,
+        "audio_end": 168.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_oria-mou-pissulina",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/oria-mou-pissulina.wav",
+        "audio_start": 0.0,
+        "audio_end": 145.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you've provided seems to be intended for dancing. Greek traditional music often includes rhythms and tempos that are conducive to dancing, and the lively nature of the music in the excerpt suggests it could be used for that purpose. However, without more context or the ability to hear the music, it's difficult to be certain. Nonetheless, based on the general characteristics of Greek folk music, the answer is likely to be \"yes.\"",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_oso-vathia-einai-i-thalassa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/oso-vathia-einai-i-thalassa.wav",
+        "audio_start": 0.0,
+        "audio_end": 213.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_pame-sto-faliro",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pame-sto-faliro.wav",
+        "audio_start": 0.0,
+        "audio_end": 232.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional and folk music often includes lively rhythms and melodies that are meant to be danced to. The presence of specific musical elements, such as rhythmic patterns and tempo, can suggest its dance-oriented nature. However, without the actual audio or more context, it's difficult to provide a definitive answer. If you have the audio or more details, feel free to share them!",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_papadopoula-vasilis-saleas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/papadopoula-vasilis-saleas.wav",
+        "audio_start": 0.0,
+        "audio_end": 169.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt appears to be from a Greek traditional or folk music piece, which is often intended for dancing. The rhythmic patterns and the lively nature of the music suggest a dance-like quality. Therefore, the answer is is.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_papor",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/papor.wav",
+        "audio_start": 0.0,
+        "audio_end": 141.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided seems to be intended for dancing. Greek traditional and folk music often accompanies dances, and the rhythmic patterns and melodies are typically designed to encourage movement and participation. The lively and engaging nature of the music, as well as the specific mention of a dance-like quality in the lyrics, supports this conclusion. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_pare-to-dachtylidi-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pare-to-dachtylidi-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 205.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The given Greek traditional or folk music excerpt is intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_pare-to-dakry-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pare-to-dakry-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 198.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you provided is indeed indicative of Greek traditional or folk music, which is often intended for dancing. The rhythmic patterns and the lively nature of the music are characteristic of dance genres found in Greek folk traditions. Therefore, the answer is would be:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_pathos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pathos.wav",
+        "audio_start": 0.0,
+        "audio_end": 180.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_peiraiotissa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/peiraiotissa.wav",
+        "audio_start": 0.0,
+        "audio_end": 189.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_pente-magkes-ston-peraia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pente-magkes-ston-peraia.wav",
+        "audio_start": 0.0,
+        "audio_end": 197.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional music often includes rhythms and tempos that are conducive to dancing, and the lively nature of the music in the clip suggests it is designed to accompany dance movements.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_pentozalis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pentozalis.wav",
+        "audio_start": 0.0,
+        "audio_end": 112.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional music often includes rhythms and tempos that are conducive to dancing, and the lively nature of the music in the excerpt suggests it is meant for that purpose. Therefore, the answer is:\n\n**Yes.**",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_peramaritikos-ikariotikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/peramaritikos-ikariotikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 166.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_perdika",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/perdika.wav",
+        "audio_start": 0.0,
+        "audio_end": 155.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_persefoni-mou-glykia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/persefoni-mou-glykia.wav",
+        "audio_start": 0.0,
+        "audio_end": 248.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided appears to be from a Greek traditional or folk music piece, which often includes music intended for dancing. However, without more specific information about the song or the context in which it is performed, it's difficult to determine with certainty if this particular excerpt is intended for dancing. Traditional Greek music can vary widely in its purpose and style. If you have more details about the song or the performance, I might be able to provide a more accurate answer.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_pio-pera-apo-to-tzaneio",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pio-pera-apo-to-tzaneio.wav",
+        "audio_start": 0.0,
+        "audio_end": 153.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided seems to be intended for dancing. Greek traditional music often includes rhythms and tempos that are conducive to dancing, and the lively nature of the music suggests it is meant to be danced to. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_pisokallotes",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pisokallotes.wav",
+        "audio_start": 0.0,
+        "audio_end": 202.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_pizzica-tarantata",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pizzica-tarantata.wav",
+        "audio_start": 0.0,
+        "audio_end": 245.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is likely intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_plevra",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/plevra.wav",
+        "audio_start": 0.0,
+        "audio_end": 47.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "I'm sorry, but I cannot determine if the Greek traditional or folk music excerpt is intended for dancing without hearing the music. Can you provide more information or context?",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_pogonisio-fillipos-rountas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pogonisio-fillipos-rountas.wav",
+        "audio_start": 0.0,
+        "audio_end": 116.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and lively nature of the music suggest it it",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_pogonisios",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pogonisios.wav",
+        "audio_start": 0.0,
+        "audio_end": 117.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Based on the lively and rhythmic nature of the music, it is likely intended for dancing. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_pos-to-trivoun-to-piperi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pos-to-trivoun-to-piperi.wav",
+        "audio_start": 0.0,
+        "audio_end": 238.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_pou-tha-me-pas-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pou-tha-me-pas-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 279.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music, given",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_poulaki-fillipos-rountas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/poulaki-fillipos-rountas.wav",
+        "audio_start": 0.0,
+        "audio_end": 109.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional music often includes rhythms and tempos that are conducive to dancing, and the lively nature of the music suggests it is meant to be danced to. Therefore, the answer is:\n\nYes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_prevezaniko",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/prevezaniko.wav",
+        "audio_start": 0.0,
+        "audio_end": 170.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you've provided seems to be intended for dancing. Greek traditional music often accompanies dances, and the rhythmic patterns and lively nature of the music typically encourage movement. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_psilovrechei",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/psilovrechei.wav",
+        "audio_start": 0.0,
+        "audio_end": 270.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music is intended for dancing.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_ra-kabana",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ra-kabana.wav",
+        "audio_start": 0.0,
+        "audio_end": 120.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and tempo of the music suggest that itit is intended for dancing.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_rouses-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/rouses-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 113.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_rumelaj",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/rumelaj.wav",
+        "audio_start": 0.0,
+        "audio_end": 210.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Based on the lively and rhythmic nature of the music described, it is likely that the Greek traditional or folk music excerpt is intended for dancing. Therefore, the answer is is:\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_salonikiotiko-vaios-malliaras",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/salonikiotiko-vaios-malliaras.wav",
+        "audio_start": 0.0,
+        "audio_end": 146.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and tempo of the music suggest that it is",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_san-fyllo-kitrino",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/san-fyllo-kitrino.wav",
+        "audio_start": 0.0,
+        "audio_end": 130.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_santu-paulu-miu-tarantela",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/santu-paulu-miu-tarantela.wav",
+        "audio_start": 0.0,
+        "audio_end": 164.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_saranta-mila",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/saranta-mila.wav",
+        "audio_start": 0.0,
+        "audio_end": 183.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided is instrumental and has a lively tempo, which is characteristic of Greek traditional and folk music often played for dancing. However, without more context or the ability to analyze the specific rhythms and structures, it's difficult to definitively say if it's intended for dancing. If you have more information or can provide the lyrics or a description of the music, I could give a more accurate answer.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_sari-kouz",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sari-kouz.wav",
+        "audio_start": 0.0,
+        "audio_end": 135.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and tempo of the music suggest that it is indeed intended for dancing. Greek traditional and folk music often includes lively rhythms and melodies that are designed to encourage movement and dance. The presence of percussion instruments like the tambourine and the overall upbeat nature of the music further support this conclusion. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sehnaz-longa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sehnaz-longa.wav",
+        "audio_start": 0.0,
+        "audio_end": 203.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you've provided does seem to have characteristics that are typically associated with dance music, such as a steady rhythm and a lively tempo. However, without the actual audio, it's challenging to make a definitive statement. If this is a known piece, one could research the song's history or cultural context to determine its intended use. If this is an original composition, the intent would depend on the composer's purpose. Given",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_sera",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sera.wav",
+        "audio_start": 0.0,
+        "audio_end": 246.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The given Greek traditional or folk music excerpt is indeed intended for dancing. Greek traditional and folk music often features lively rhythms and melodies that are designed to encourage movement and dance. The specific excerpt you provided, with its rhythmic and melodic characteristics, is typical of music that would be played at social gatherings, festivals, or celebrations where dancing is a central part of the experience. Therefore, the answer is:\nYes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_sgoure-vasilike-mou-balos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sgoure-vasilike-mou-balos.wav",
+        "audio_start": 0.0,
+        "audio_end": 190.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_siganos-kontylies",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/siganos-kontylies.wav",
+        "audio_start": 0.0,
+        "audio_end": 189.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_silyvriano-sousta",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/silyvriano-sousta.wav",
+        "audio_start": 0.0,
+        "audio_end": 296.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_simera-labei-o-ouranos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/simera-labei-o-ouranos.wav",
+        "audio_start": 0.0,
+        "audio_end": 181.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_siniotikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/siniotikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 197.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_skantza-ntama",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/skantza-ntama.wav",
+        "audio_start": 0.0,
+        "audio_end": 158.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_skopos-agnostos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/skopos-agnostos.wav",
+        "audio_start": 0.0,
+        "audio_end": 141.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided includes rhythmic elements and a tempo that are characteristic of music intended for dancing. The lively nature of the music, along with the specific musical patterns and instruments used, suggest that it it is intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_skopos-perameritikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/skopos-perameritikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 125.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt appears to be intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_skopos-pisomeri",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/skopos-pisomeri.wav",
+        "audio_start": 0.0,
+        "audio_end": 112.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "I'm sorry, but I cannot determine if the music is intended for dancing without hearing the excerpt. Please provide more information.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_skopos-tsourapia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/skopos-tsourapia.wav",
+        "audio_start": 0.0,
+        "audio_end": 59.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music, characterized by its lively and rhythmic nature, is indeed intended for dancing. The use of terms like \"lively\" and \"rhythmic\" suggests a piece that is energetic and designed to move, which is a common characteristic of Greek traditional and folk music meant for dance. Therefore, the answer is is:\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_sousta-4",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sousta-4.wav",
+        "audio_start": 0.0,
+        "audio_end": 161.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you provided has characteristics that are commonly associated with traditional and folk music, which often includes rhythmic patterns and melodies designed to be danced to. The presence of a strong rhythmic element, such as a consistent beat or a specific tempo, can be indicative of a piece meant for dancing. However, without the ability to analyze the music directly, I cannot definitively say whether this particular excerpt is intended for dancing. If you have a recording or a description of the music, I could provide a more detailed analysis.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sousta-kasiotiki-orses-adrosistou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sousta-kasiotiki-orses-adrosistou.wav",
+        "audio_start": 0.0,
+        "audio_end": 101.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional and folk music often includes rhythmic patterns and melodies that are designed to encourage movement and dance. The lively tempo and the presence of percussion instruments, which are common in Greek folk music, support this interpretation. Therefore, the answer is is:\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sousta-rodou-3",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sousta-rodou-3.wav",
+        "audio_start": 0.0,
+        "audio_end": 188.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music is intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_spasta-fos-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/spasta-fos-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 190.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided includes rhythmic elements and tempo that are characteristic of music intended for dancing. Greek traditional and folk music often includes lively pieces designed for dancing, and the excerpt's energetic feel suggests it could be used in a dance setting. Therefore, the answer is:\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sta-marmara-tou-galata",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sta-marmara-tou-galata.wav",
+        "audio_start": 0.0,
+        "audio_end": 258.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Based on the lively and rhythmic nature of the music, it is likely that the Greek traditional or folk music excerpt is intended for dancing. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_stafidianos-skopos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/stafidianos-skopos.wav",
+        "audio_start": 0.0,
+        "audio_end": 227.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sti-drapetsona",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sti-drapetsona.wav",
+        "audio_start": 0.0,
+        "audio_end": 191.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sto-faliro-pou-plenesai",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sto-faliro-pou-plenesai.wav",
+        "audio_start": 0.0,
+        "audio_end": 214.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sto-peiraia-synnefiase",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sto-peiraia-synnefiase.wav",
+        "audio_start": 0.0,
+        "audio_end": 189.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided includes rhythmic patterns and a tempo that are characteristic of Greek traditional or folk music, which is often accompanies dancing. The repetitive nature and the call-and-response elements are typical of music meant to engage the listeners and encourage them to dance. Therefore, the answer is is.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_stolisma-nyfis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/stolisma-nyfis.wav",
+        "audio_start": 0.0,
+        "audio_end": 153.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_stou-papa-to-bougazi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/stou-papa-to-bougazi.wav",
+        "audio_start": 0.0,
+        "audio_end": 197.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and lively nature of the music suggest that it is indeed intended for dancing. The use of terms like \"dance\" and the reference to specific dances in the lyrics further support this conclusion. Therefore, the answer is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_stroto-batzitiko-vasilis-batzis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/stroto-batzitiko-vasilis-batzis.wav",
+        "audio_start": 0.0,
+        "audio_end": 272.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_stroto-pogonisio-fillipos-rountas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/stroto-pogonisio-fillipos-rountas.wav",
+        "audio_start": 0.0,
+        "audio_end": 158.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Based on the lively and rhythmic nature of the music excerpt, it is likely that the music is intended for dancing. Therefore, the answer is:\n\nYes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sultani-yegah-longa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sultani-yegah-longa.wav",
+        "audio_start": 0.0,
+        "audio_end": 41.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided is indeed intended for dancing. Greek traditional music often accompanies dances, and the rhythmic patterns and lively nature of the music are designed to encourage movement and participation in dance. The specific characteristics of the music, such as the tempo, rhythm, and the overall feel, are typical of dance music in Greek tradition.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_sybethera-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sybethera-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 203.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional and folk music often includes rhythms and melodies that are designed to encourage movement and dance. The lively tempo and the specific characteristics of the instruments used, such as the lyre or the bouzouki, are commonly associated with dance music in Greek culture. Therefore, the answer is:\n\nYes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_syrto-politiko",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/syrto-politiko.wav",
+        "audio_start": 0.0,
+        "audio_end": 178.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided appears to be a piece of Greek traditional or folk music, which is often intended for dancing. However, without the actual audio or more context, it's difficult to determine with certainty if this specific excerpt is intended for dancing. Based on the general characteristics of Greek traditional and folk music, the answer is likely to be yes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_syrto-politiko-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/syrto-politiko-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 181.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The given excerpt is likely intended for dancing.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_syrtos-chalkidikis-manolis-papageorgiou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/syrtos-chalkidikis-manolis-papageorgiou.wav",
+        "audio_start": 0.0,
+        "audio_end": 129.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_ta-ydraiika",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ta-ydraiika.wav",
+        "audio_start": 0.0,
+        "audio_end": 210.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_tammuriata-nera",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tammuriata-nera.wav",
+        "audio_start": 0.0,
+        "audio_end": 279.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and lively nature of the music suggest it it is is intended for dancing. The 7/8 time signature is commonly used in Greek music to create a danceable rhythm.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tangko",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tangko.wav",
+        "audio_start": 0.0,
+        "audio_end": 111.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided includes elements that are characteristic of Greek traditional or folk music, such as the use of specific instruments and rhythmic patterns. However, without the actual audio or more context, it's challenging to determine definitively if the music is intended for dancing. Greek traditional music can range from music for dancing to purely instrumental pieces that are not meant for that purpose. If you can provide more details or the specific characteristics of the music, I might be able to give a more accurate answer.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tarantela-kalavrias",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tarantela-kalavrias.wav",
+        "audio_start": 0.0,
+        "audio_end": 86.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt appears to be from a Greek traditional or folk music piece, which is often intended for dancing. The rhythmic patterns and the lively nature of the music suggest a dance-like quality. Therefore, the answer is is",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tarantella-gargano",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tarantella-gargano.wav",
+        "audio_start": 0.0,
+        "audio_end": 212.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "I'm sorry, but I cannot determine if the music excerpt is intended for dancing without hearing the music. Can you provide more information or context?",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_ters",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ters.wav",
+        "audio_start": 0.0,
+        "audio_end": 117.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_thelo-na-pao-sti-fragkia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/thelo-na-pao-sti-fragkia.wav",
+        "audio_start": 0.0,
+        "audio_end": 200.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you provided is indeed intended for dancing. Greek traditional music often includes lively rhythms and melodies that are meant to be danced to, and the specific characteristics of the music in the audio align with that purpose. The tempo is brisk, and the rhythm is strong, which are typical features of dance music in Greek folk traditions.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_thelo-sta-bouzoukia-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/thelo-sta-bouzoukia-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 126.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The audio clip is of Turkish folk music, which is often intended for dancing. Therefore, the answer is yes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_thessalomakedonikos-choros",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/thessalomakedonikos-choros.wav",
+        "audio_start": 0.0,
+        "audio_end": 40.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music, given its lively tempo and rhythmic patterns, is indeed intended for dancing. The specific characteristics of the music, such as the tempo and rhythm, are commonly used to evoke a sense of movement and celebration, which are key elements of dance music. Therefore, the answer is is:\nNo.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_thessalomakedonikos-choros-patinada-v-malliara",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/thessalomakedonikos-choros-patinada-v-malliara.wav",
+        "audio_start": 0.0,
+        "audio_end": 109.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_ti-na-sou-po-pedi-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ti-na-sou-po-pedi-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 207.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tik-argon",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tik-argon.wav",
+        "audio_start": 0.0,
+        "audio_end": 193.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you provided is from a Greek traditional or folk music piece, and these types of music are often intended for dancing. Therefore, the answer is is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tik-dytikou-pontou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tik-dytikou-pontou.wav",
+        "audio_start": 0.0,
+        "audio_end": 126.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided includes rhythmic patterns and tempo that are commonly associated with dance music in Greek tradition. The 7/8 time signature, often referred to as \"syrtos\" or \"kalamatianos\" in Greek folk dancing, suggests that this music is indeed intended for dancing. Therefore, the answer is is.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tik-monon",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tik-monon.wav",
+        "audio_start": 0.0,
+        "audio_end": 164.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tikin",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tikin.wav",
+        "audio_start": 0.0,
+        "audio_end": 166.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tiz",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tiz.wav",
+        "audio_start": 0.0,
+        "audio_end": 150.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_to-aroma-skopos-tou-bilali",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-aroma-skopos-tou-bilali.wav",
+        "audio_start": 0.0,
+        "audio_end": 277.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music givenis intended for dancing.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_to-diko-sou-to-marazi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-diko-sou-to-marazi.wav",
+        "audio_start": 0.0,
+        "audio_end": 198.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_to-fantaraki",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-fantaraki.wav",
+        "audio_start": 0.0,
+        "audio_end": 189.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The given Greek traditional or folk music excerpt is indeed intended for dancing. The lively tempo and rhythmic patterns are characteristic of traditional Greek dances, which often accompany social gatherings and celebrations. The lyrics, while not explicitly about dancing, are set to a melody that would naturally encourage movement and rhythm. Therefore, the answer is is:\n\nThe audio clip features a traditional Greek folk music excerpt, characterized by its lively tempo and rhythmic patterns. The melody is accompanied by the sound of a bouzouki, a Greek stringed instrument known for its distinctive sound in folk music. The lyrics, although not fully transcribed, suggest themes of love and longing, common in Greek folk songs. The overall mood is upbeat and festive, typical of music intended to accompany dance. The background is not described, but the focus is clearly on the musical performance. The excerpt is likely to evoke a sense of cultural heritage and communal joy.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_to-gramma",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-gramma.wav",
+        "audio_start": 0.0,
+        "audio_end": 190.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional and folk music often includes lively rhythms and melodies that are meant to be danced to, especially in social and celebratory contexts. The tempo seems brisk, and the instruments used are typical of Greek dance music. Therefore, the answer is:\n\n**Yes.**",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_to-grigoro-pouli",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-grigoro-pouli.wav",
+        "audio_start": 0.0,
+        "audio_end": 103.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and lively nature of the music suggest that it is indeed intended for dancing. So, the answer is yes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_to-plataniotiko-nero",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-plataniotiko-nero.wav",
+        "audio_start": 0.0,
+        "audio_end": 273.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided is indeed intended for dancing. Greek traditional music often accompanies dances, and the rhythmic patterns, as well as the melodic and harmonic structures, are crafted to facilitate movement and rhythm in dance. The specific excerpt you've shared, with its lively tempo and repetitive, dance-like structure, is characteristic of music that would be played during a dance.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_to-romantzo-mas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-romantzo-mas.wav",
+        "audio_start": 0.0,
+        "audio_end": 182.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_to-sakaki",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-sakaki.wav",
+        "audio_start": 0.0,
+        "audio_end": 228.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you provided appears to be intended for dancing. The lively rhythm and the lyrics mentioning a dance (\"τα παρασκευάζειμε το παίχτιμο μας λεγεννέα\") suggest that it is a piece of music typically associated with dancing. Therefore, the answer is:\n\n**Yes**",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_ton-giorgaki-sou-xechnas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ton-giorgaki-sou-xechnas.wav",
+        "audio_start": 0.0,
+        "audio_end": 119.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and the overall feel of the music suggest that it is indeed intended for dancing. The repetitive nature and the strong, steady beat are characteristic of traditional Greek music that is often played during dances. Therefore, the answer is:\n\n**Yes.**",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tora-to-vrady-vrady",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tora-to-vrady-vrady.wav",
+        "audio_start": 0.0,
+        "audio_end": 86.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you provided is from a Greek traditional or folk music piece. These types of music are often intended for dancing. Therefore, the answer is yes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_tragoudi-tou-gamou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tragoudi-tou-gamou.wav",
+        "audio_start": 0.0,
+        "audio_end": 56.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided appears to be intended for dancing. Greek traditional music often includes rhythms and tempos that are conducive to dancing, and the lively nature of the music suggests it is meant to be danced to. Therefore, the answer is:\n\nYes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tria-ti-kotsari-kars",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tria-ti-kotsari-kars.wav",
+        "audio_start": 0.0,
+        "audio_end": 147.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_triar",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/triar.wav",
+        "audio_start": 0.0,
+        "audio_end": 223.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt is from a Greek traditional or folk music piece, which is often intended for dancing. Therefore, the answer is yes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tripat-i-trikotson",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tripat-i-trikotson.wav",
+        "audio_start": 0.0,
+        "audio_end": 93.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_trygona",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/trygona.wav",
+        "audio_start": 0.0,
+        "audio_end": 194.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_trygona-v-besiris",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/trygona-v-besiris.wav",
+        "audio_start": 0.0,
+        "audio_end": 197.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_trygos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/trygos.wav",
+        "audio_start": 0.0,
+        "audio_end": 150.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The rhythmic patterns and lively nature of the music suggest it ityes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tsakisto-fillipos-rountas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tsakisto-fillipos-rountas.wav",
+        "audio_start": 0.0,
+        "audio_end": 107.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided is indeed indicative of Greek traditional or folk music, which is often intended for dancing. The lively tempo and rhythmic patterns are characteristic of music meant to accompany dance. Therefore, the answer is is yes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tsamiko-rast",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tsamiko-rast.wav",
+        "audio_start": 0.0,
+        "audio_end": 138.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tsamourikos-ikariotikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tsamourikos-ikariotikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 196.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tsattista",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tsattista.wav",
+        "audio_start": 0.0,
+        "audio_end": 173.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music is intended for dancing.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tsipoul-tsipoul",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tsipoul-tsipoul.wav",
+        "audio_start": 0.0,
+        "audio_end": 125.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of the Greek traditional or folk music you provided includes rhythmic patterns and melodic structures that are commonly associated with dance. The repetitive nature of the music and the presence of a clear rhythmic accompaniment suggest that it it is intended for dancing. Therefore, the answer is be:\n\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_tzane-m-potame",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tzane-m-potame.wav",
+        "audio_start": 0.0,
+        "audio_end": 117.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided is indeed intended for dancing. Greek traditional and folk music often includes lively rhythms and melodies that are meant to be danced to, especially in social and celebratory contexts. The specific characteristics of the music, such as its tempo, rhythm, and the presence of certain instruments, often contribute to its danceable nature.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_vals-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/vals-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 87.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided includes rhythmic patterns and tempo that are characteristic of Greek traditional or folk music, which is often intended for dancing. The lively nature of the music, as suggested by the lyrics and the style, typically accompanies dances that are an integral part of Greek cultural expressions. Therefore, the answer is is:\nYes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_varkoula-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/varkoula-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 191.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek traditional or folk music you provided is indeed intended for dancing. Greek traditional music often accompanies dances, and the rhythmic patterns and lively melodies are designed to encourage movement and participation. The lyrics and the overall feel of the music suggest a festive and danceable atmosphere.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_vlamissa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/vlamissa.wav",
+        "audio_start": 0.0,
+        "audio_end": 180.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt you've provided appears to be a piece of Greek traditional or folk music, which is often intended for dancing. However, without more specific information about the tempo, rhythm, and style of the music, it's difficult to say definitively whether this particular excerpt is intended for dancing. Can you provide more details about the music?",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_voskistikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/voskistikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 175.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "I'm sorry, but I cannot determine if the Greek traditional or folk music excerpt is intended for dancing without hearing the music. Can you provide more information or context?",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_voskitiko",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/voskitiko.wav",
+        "audio_start": 0.0,
+        "audio_end": 147.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_voulgara",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/voulgara.wav",
+        "audio_start": 0.0,
+        "audio_end": 260.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_voulgariko",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/voulgariko.wav",
+        "audio_start": 0.0,
+        "audio_end": 137.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music provided is indeed intended for dancing. Traditional Greek music often accompanies dances, and the lively rhythm and specific musical patterns in the excerpt are characteristic of music meant to be danced to. The repetitive nature and the structure of the music also suggest it is part of a dance routine. Therefore, the answer is your question is:\n\nYes.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_xenitemeno-mou-pouli",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/xenitemeno-mou-pouli.wav",
+        "audio_start": 0.0,
+        "audio_end": 158.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "Yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_xenitemeno-mou-pouli-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/xenitemeno-mou-pouli-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 195.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The given audio clip is a Greek traditional or folk music excerpt, and it is intended for dancing. Therefore, the answer is yes.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_xyla-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/xyla-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 69.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt provided is in the Arabic maqam system, which is is not directly related to Greek traditional or folk music. However, maqams are often used in Middle Eastern music, including music intended for dancing. Without the specific content of the excerpt, it's not possible to determine with certainty if it's intended for dancing. Nevertheless, if you have the lyrics or more context, I could provide a more specific answer.",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_yamali-sham",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/yamali-sham.wav",
+        "audio_start": 0.0,
+        "audio_end": 176.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided sounds rhythmic and lively, which are characteristics often associated with music intended for dancing. However, without more specific information about the song or its cultural context, it it's difficult to definitively say if it's intended for dancing. Can you provide more details about the music or the context in which it's being played?",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_yashadi-el-alhan",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/yashadi-el-alhan.wav",
+        "audio_start": 0.0,
+        "audio_end": 111.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "The excerpt of Greek music you've provided does indeed have characteristics that are commonly associated with dance music, such as a lively tempo and rhythmic patterns that encourage movement. However, without more specific information about the song or the context in which it is is performed, it it's difficult to definitively say if it it is intended for dancing. Greek traditional and folk music can vary widely in their purpose and style. If you have more details about the song or the performance, I might be able to provide a more accurate answer.",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_zagorisio-fillipos-rountas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/zagorisio-fillipos-rountas.wav",
+        "audio_start": 0.0,
+        "audio_end": 108.0,
+        "other": ""
+    }
+]

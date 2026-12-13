@@ -1,0 +1,1252 @@
+[
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On exiting a scale, 9 and 7/ descends it, 1) Savor automobiles",
+        "correct_answer": "-1.3341623405092207",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0003.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "subjective, invested in the emotional quality of the music.",
+        "correct_answer": "0.6584754216563024",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0012.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it's difficult to give a decision about the emotional quality of the sound.",
+        "correct_answer": "-0.13857968320990688",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0022.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the woman's emotional state is in a state of happiness, joyful, or annoyed, depending on her personal preferences and circumstances.",
+        "correct_answer": "0.33965337970981907",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0039.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to convey this emotional quality through the sound's spectral characteristics, such as the frequency content, amplitude, and duration.",
+        "correct_answer": "-0.13857968320990688",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0040.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to convey this emotional quality through the sound's spectral characteristics, such as the frequency content, amplitude, and duration.",
+        "correct_answer": "0.10053684824995575",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0042.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the person is experiencing a strong emotional response, but it is not a fullblown expression of emotion.",
+        "correct_answer": "-0.05887417272328553",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0044.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On optimistic.",
+        "correct_answer": "0.25994786922319774",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0049.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On optimistic.",
+        "correct_answer": "-0.05887417272328553",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0064.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, such as the melody, harmony, or rhythm, to better understand its emotional connotation.",
+        "correct_answer": "1.4555305265225116",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0067.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to convey this emotional quality through the sound's spectral characteristics, such as the frequency content, amplitude, and duration.",
+        "correct_answer": "0.41935889019643974",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0088.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it's possible that the emotional quality of the music is one of happiness, joy, or sadness, depending on the tone and pitch.",
+        "correct_answer": "-0.2979907041831489",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0095.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On anxious, happy, or affectionate.",
+        "correct_answer": "0.33965337970981907",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0102.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the person is experiencing a strong emotional reaction, but it is not possible to be the reason for the negative emotional quality of the sound.",
+        "correct_answer": "-1.3341623405092207",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0103.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On exiting a scale, 1) 9? Savorion, heartwarming, emotional?",
+        "correct_answer": "-0.8559292775894951",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0116.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On order? Onfortunately, the level of self-soothing or emotional resonance is not audible.",
+        "correct_answer": "-0.8559292775894951",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0121.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On optimistic. ? A whole case, the emotional quality of the expression is one of happiness and joy.",
+        "correct_answer": "-0.2979907041831489",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0122.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On anxious, happy, or affectionate.",
+        "correct_answer": "-1.7326898929423253",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0124.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the audio clip captures a genuine emotional moment, with the sound's emotional quality being a reflection of the listener's experience.",
+        "correct_answer": "0.25994786922319774",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0127.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the piece was perceived as negative, with the emotional quality being very different.",
+        "correct_answer": "0.8178864426295444",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0129.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, either it's a happy or negative one, or it's a combination of both.",
+        "correct_answer": "0.8178864426295444",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0134.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it's possible that the audio clip has achieved this emotional quality, as the sound is now perceived as positive and uplifting.",
+        "correct_answer": "0.6584754216563024",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0137.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the audio clip captures a genuine emotional moment, such as a melancholic or joyful expression.",
+        "correct_answer": "-0.13857968320990688",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0142.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the audio clip captures a genuine emotional moment, such as a happy and uplifting experience.",
+        "correct_answer": "-0.05887417272328553",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0143.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the person is experiencing a strong emotional response, with feelings of happiness, anger, or sadness.",
+        "correct_answer": "0.33965337970981907",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0150.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the woman's emotional state is one of happiness and optimism, given the up forcefully playing.",
+        "correct_answer": "0.33965337970981907",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0155.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On whom the emotional quality is so strong, we can hear the power of a live audience expressing their own emotions and feelings.",
+        "correct_answer": "-1.1747513195359789",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0161.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can hear a piece of music that is both uplifting and negative, with a range of emotions and feelings.",
+        "correct_answer": "0.02083133776333511",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0172.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On optimistic, thank you, the emotional quality of the emotion is one of happiness and joy.",
+        "correct_answer": "-1.0153402985627369",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0178.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the person is experiencing a range of emotions, including sadness, joy, or happiness, but the audio clip does not provide enough information to convey these emotions.",
+        "correct_answer": "0.5787699111696817",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0199.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the person is experiencing a strong emotional reaction, but it is not possible to do so with a negative emotional quality.",
+        "correct_answer": "-2.210922955862051",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0204.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can hear a piece of music that is both uplifting and emotionally resonant.",
+        "correct_answer": "0.25994786922319774",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0216.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the woman's emotional state is one of happiness, joy, or sadness, depending on her personal preferences and internal state.",
+        "correct_answer": "0.5787699111696817",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0224.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the audio clip was perceived as negative, with the emotional quality of the music being described as negative.",
+        "correct_answer": "-0.7762237671028741",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0228.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the audio clip captures a genuine emotional moment, such as a melancholic or joyful expression.",
+        "correct_answer": "-0.8559292775894951",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0234.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On optimistic, On order? ? Savorion, sad, happy, or amused.",
+        "correct_answer": "-0.21828519369652752",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0242.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On order, peoples emotional level is so strongly they convey.",
+        "correct_answer": "-1.971806424402188",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0253.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to convey this emotional state through the sound of the music, such as by putting on a bright and uplifting tone.",
+        "correct_answer": "1.535236037009133",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0257.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to convey this emotional quality through the sound's spectral characteristics, such as the frequency content, amplitude, and duration.",
+        "correct_answer": "0.41935889019643974",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0264.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can hear a piece of music that is perceived as unpleasant, disturbing, or even painful. therefore, because it is not a pleasant or emotional experience.",
+        "correct_answer": "1.9337635894422376",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0292.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is difficult to give a power to an emotional expression.",
+        "correct_answer": "-0.6168127461296321",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0293.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can hear a piece of music that is both uplifting and negative, with a range of emotional qualities.",
+        "correct_answer": "1.375825016035891",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0306.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On optimistic. 9? despair, happiness, joy, or sadness.",
+        "correct_answer": "0.6584754216563024",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0309.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On optimistic.",
+        "correct_answer": "0.6584754216563024",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0312.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On exiting a scale, 9/ despair allergy to 1) features a negative emotional quality.",
+        "correct_answer": "2.0134690999288583",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0315.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "subjective, expressing a strong emotional response to the music. ?then, the emotional quality is one of happiness and joy, with a sense of exuberance and optimism.",
+        "correct_answer": "1.2961195055492696",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0319.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On exiting the range, 1) to 9? icky, emotional, happy or affectionate.",
+        "correct_answer": "2.093174610415479",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0322.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, with a range of emotions and feelings.",
+        "correct_answer": "1.2961195055492696",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0336.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it's possible that the audio clip is perceived as negative, with the emotional quality of the voice.",
+        "correct_answer": "1.216413995062649",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0355.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it's difficult to give a decision about the emotional quality of the sound.",
+        "correct_answer": "0.897591953116165",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0366.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On optimistic.",
+        "correct_answer": "-1.812395403428946",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0367.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, either by expressing happiness or sadness, or by feeling a sense of resignation or despair.",
+        "correct_answer": "0.7381809321429237",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0378.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On order? 9? despair, happiness, or joy.",
+        "correct_answer": "-0.13857968320990688",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0380.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "subjective and emotional, 1) is perceived as a negative emotional state.",
+        "correct_answer": "-0.6965182566162536",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0384.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the audio clip exhibits a range of emotional qualities, including happiness, sadness, joy, and playfulness.",
+        "correct_answer": "0.9772974636027864",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0390.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, including the melody, harmony, and rhythm.",
+        "correct_answer": "1.1367084845760285",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0393.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, either it's a happy or negative one, or it's a combination of both.",
+        "correct_answer": "0.10053684824995575",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0410.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, either it's a happy or negative one, or it's a combination of both.",
+        "correct_answer": "-0.7762237671028741",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0419.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can consider the emotional quality of the music, either the emotional level or the emotional tone.",
+        "correct_answer": "1.4555305265225116",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0425.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, either it's a happy or negative experience, or it's a way to convey a sense of despair or sadness.",
+        "correct_answer": "0.6584754216563024",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0427.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can consider the emotional quality of the music, either it's positive nor negative, depending on the tone, pitch, and volume.",
+        "correct_answer": "0.25994786922319774",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0432.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, including the melody, harmony, and rhythm.",
+        "correct_answer": "0.1802423587365771",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0436.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, such as the melody, harmony, and rhythm.",
+        "correct_answer": "0.5787699111696817",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0455.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, either it's a happy or negative experience, or it's a way to convey a sense of playfulness or humor.",
+        "correct_answer": "0.02083133776333511",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0458.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "subjective, invested in the emotional quality of the music.",
+        "correct_answer": "-0.2979907041831489",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0462.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, either it's a happy or negative one, or it's a combination of both. 9? 1) is a powerful emotional trigger that can evoke a strong emotional response.",
+        "correct_answer": "0.02083133776333511",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0475.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On anxious, positive or affectionate",
+        "correct_answer": "-1.0950458090493578",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0499.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the woman's emotional level is in a state of happiness, evident by her laughter and soothing melody. 9? optimistic and affectionate. 9) negative and pleasant.",
+        "correct_answer": "-0.2979907041831489",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0521.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, such as the melody, harmony, and rhythm.",
+        "correct_answer": "0.6584754216563024",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0529.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, either it's a happy or negative experience, or it's a way to convey the emotional state of the listener.",
+        "correct_answer": "-0.37769621466976955",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0544.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the woman is experiencing a strong emotional response to the music, leading to her emotional state.",
+        "correct_answer": "0.897591953116165",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0556.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the person's emotional state, either the opera or the music itself.",
+        "correct_answer": "1.6149415474957536",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0561.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On exiting a scale, 1) 9? Savorion, heartwarming, or am console.",
+        "correct_answer": "-0.05887417272328553",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0582.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the woman is experiencing a range of emotions, including sadness, joy, and happiness.",
+        "correct_answer": "-2.051511934888809",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0584.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On anxious, positive or affectionate",
+        "correct_answer": "-1.4935733614824624",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0594.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, including the melody, harmony, and rhythm.",
+        "correct_answer": "0.02083133776333511",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0622.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the audio exhibits a range of emotional qualities, including happiness, sadness, boredom, or joy.",
+        "correct_answer": "0.5787699111696817",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0645.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, either it's a happy or negative experience, or it's a reflection of the music's genre or style.",
+        "correct_answer": "0.6584754216563024",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0647.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "subjective interpretation is taken to convey the emotional quality of the music.",
+        "correct_answer": "0.9772974636027864",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0665.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On anxious, positive or affectionate.",
+        "correct_answer": "-0.05887417272328553",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0667.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to convey this emotional quality through the music, using your voice, tone, and volume to accurately balance the different emotional levels.",
+        "correct_answer": "0.25994786922319774",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0668.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it's possible that the audio clip is perceived as negative, with the emotional quality of the voice.",
+        "correct_answer": "-0.05887417272328553",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0684.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the person is experiencing a range of emotions, including sadness, joy, and happiness.",
+        "correct_answer": "1.9337635894422376",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0687.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On exiting a scale, 1) 9? despairing, emotional?",
+        "correct_answer": "-1.0153402985627369",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0691.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On order? peoples emotional level is so strongly they can be affected by the powerful emotional range of human emotions.",
+        "correct_answer": "-1.0153402985627369",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0698.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the person is experiencing a range of emotions, including sadness, joy, and happiness.",
+        "correct_answer": "-0.6168127461296321",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0704.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the person is experiencing a strong emotional reaction, but it is not possible to be the case.",
+        "correct_answer": "0.10053684824995575",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0710.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On exiting a negative emotional level, 1) 9?  shelf A negative one: 1) 1) 1) A negative one: 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1) 1)",
+        "correct_answer": "1.216413995062649",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0718.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the person is experiencing a strong emotional reaction, but it is not a fullblown expression of emotion.",
+        "correct_answer": "0.41935889019643974",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0721.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to convey this emotional quality through the sound's tone, pitch, and volume.",
+        "correct_answer": "1.7743525684689956",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0723.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it's possible that the audio clip captures a genuine emotional expression, with the sound's emotional quality being described as positive and uplifting.",
+        "correct_answer": "0.897591953116165",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0724.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the audio clip captures a genuine emotional moment, with the music and sound effects conveying a sense of authenticity and realism.",
+        "correct_answer": "-0.37769621466976955",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0727.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the person is experiencing a strong emotional response, but it is not possible to be the case.",
+        "correct_answer": "-1.1747513195359789",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0729.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On anxious, happy, or affectionate.",
+        "correct_answer": "0.02083133776333511",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0743.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On anxious, happy, or affectionate.",
+        "correct_answer": "-0.2979907041831489",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0746.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can hear a piece of music that is perceived as unpleasant, sad, or negative, especially if it is a happy or optimistic one.",
+        "correct_answer": "-0.45740172515639016",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0748.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "subjective and emotional, 1) → true? ? ? ? 9? ? ? 1) → 1) → 9? ? ? ? ? ? ? ? 1) 1) 1) ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ?",
+        "correct_answer": "-0.05887417272328553",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0749.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to convey this emotional quality through the sound's spectral characteristics, such as the frequency content, amplitude, and duration.",
+        "correct_answer": "1.4555305265225116",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0756.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On anxious, positive?",
+        "correct_answer": "0.7381809321429237",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0758.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On optimistic. 9? despair, happiness, joy, or sadness.",
+        "correct_answer": "0.41935889019643974",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0763.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On optimistic.",
+        "correct_answer": "0.5787699111696817",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0784.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On anxious, positive or affectionate?",
+        "correct_answer": "0.1802423587365771",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0789.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it's possible that the listener's emotional state is perceived as positive, as the music is perceived as uplifting and pleasant.",
+        "correct_answer": "0.33965337970981907",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0797.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can hear a piece of music that is perceived as positive, as the emotional quality is one of happiness and joy.",
+        "correct_answer": "1.2961195055492696",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0810.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to convey this emotional state through the sound's characteristics, such as the tone, pitch, and rhythm.",
+        "correct_answer": "1.4555305265225116",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0818.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On anxious, positive or negative.",
+        "correct_answer": "1.6149415474957536",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0824.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On optimistic.",
+        "correct_answer": "-0.21828519369652752",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0826.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On optimistic, thank you, the emotional quality of the emotion is one of happiness and optimism.",
+        "correct_answer": "-0.37769621466976955",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0829.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the person is experiencing a range of emotions, including sadness, joy, or happiness, but based on the audio clip, it is perceived as a negative emotional state.",
+        "correct_answer": "-1.2544568300225998",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0844.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is difficult to generate an emotional response to the speaker's emotional state, as the audio clip is not perceived as meaningful.",
+        "correct_answer": "-0.37769621466976955",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0855.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it's possible that the music is perceived as unpleasant, grinding, or annoying, with a negative emotional quality.",
+        "correct_answer": "0.33965337970981907",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0886.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On order? 9? despair, happiness, or joy.",
+        "correct_answer": "-0.21828519369652752",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0890.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it's possible that the person is experiencing a strong emotional reaction, but it's not a fullblown expression.",
+        "correct_answer": "-1.3341623405092207",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0893.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, either it's a happy or negative experience, or it's a reflection of the speaker's emotional state.",
+        "correct_answer": "1.057002974089407",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0899.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, such as the melody, harmony, and rhythm.",
+        "correct_answer": "0.9772974636027864",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0924.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is difficult to consider the emotional quality of the sound without more context.",
+        "correct_answer": "1.1367084845760285",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0934.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the woman's emotional state is perceived as negative, with the angry tone potentially conveying a sense of despair or sadness.",
+        "correct_answer": "-0.6168127461296321",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0938.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On optimistic. 9? despair, happiness, joy, or sadness. ? ? ? ? ? ? 9? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ?",
+        "correct_answer": "-0.6965182566162536",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0942.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, either it's a happy or negative one, or it's a combination of both. 9. 1) it's a melancholic one, while 1) it's a joyful and uplifting one.",
+        "correct_answer": "-1.7326898929423253",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0945.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it is possible that the audio clip captures a genuine emotional moment, such as a person's emotional response to a traumatic experience.",
+        "correct_answer": "0.4990644006830604",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0955.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can hear a piece of music that is perceived as sad, angry, or joyful, depending on the emotional level and quality.",
+        "correct_answer": "-1.2544568300225998",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0962.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "it's difficult to give a decision about the emotional quality of the sound.",
+        "correct_answer": "1.2961195055492696",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0970.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to identify the emotional quality of the music, either it's a happy or negative experience, or it's a reflection of the music's emotional state.",
+        "correct_answer": "0.897591953116165",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0985.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "On optimistic, thank you. ?then, the emotional quality of the emotion is one of happiness, joy, and playfulness.",
+        "correct_answer": "0.7381809321429237",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0988.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "you can try to convey this emotional state through the sound's characteristics, such as the frequency content, amplitude, and spectral characteristics.",
+        "correct_answer": "0.7293336204789082",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/1000.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    }
+]

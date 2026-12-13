@@ -1,0 +1,2612 @@
+[
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_abelokoutsoura",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/abelokoutsoura.wav",
+        "audio_start": 0.0,
+        "audio_end": 167.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_afino-geia-sti-geitonia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/afino-geia-sti-geitonia.wav",
+        "audio_start": 0.0,
+        "audio_end": 230.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_afta-ta-oraia-matia-sou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/afta-ta-oraia-matia-sou.wav",
+        "audio_start": 0.0,
+        "audio_end": 131.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_agapiso",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/agapiso.wav",
+        "audio_start": 0.0,
+        "audio_end": 165.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_aidin",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aidin.wav",
+        "audio_start": 0.0,
+        "audio_end": 185.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_aidinikos-choros",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aidinikos-choros.wav",
+        "audio_start": 0.0,
+        "audio_end": 179.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_aivaliotiko-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aivaliotiko-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 201.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_aman-ntoktor",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aman-ntoktor.wav",
+        "audio_start": 0.0,
+        "audio_end": 250.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_amarantos-vasilis-saleas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/amarantos-vasilis-saleas.wav",
+        "audio_start": 0.0,
+        "audio_end": 151.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_amariotikes-kontylies-pentozalis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/amariotikes-kontylies-pentozalis.wav",
+        "audio_start": 0.0,
+        "audio_end": 286.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_aneforitssa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aneforitssa.wav",
+        "audio_start": 0.0,
+        "audio_end": 119.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_ap-tis-zeas-to-limani",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ap-tis-zeas-to-limani.wav",
+        "audio_start": 0.0,
+        "audio_end": 212.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_apopse-sti-mikri-ti-geitonia-sou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/apopse-sti-mikri-ti-geitonia-sou.wav",
+        "audio_start": 0.0,
+        "audio_end": 175.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_aptaliko",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aptaliko.wav",
+        "audio_start": 0.0,
+        "audio_end": 74.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_arachova-salona",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/arachova-salona.wav",
+        "audio_start": 0.0,
+        "audio_end": 75.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_arakne-tarantela",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/arakne-tarantela.wav",
+        "audio_start": 0.0,
+        "audio_end": 257.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_arap-saz-semaisi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/arap-saz-semaisi.wav",
+        "audio_start": 0.0,
+        "audio_end": 125.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_archangelitikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/archangelitikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 283.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_are-mou-ridineddha",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/are-mou-ridineddha.wav",
+        "audio_start": 0.0,
+        "audio_end": 298.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_arvanitovlachiko-vaios-malliaras",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/arvanitovlachiko-vaios-malliaras.wav",
+        "audio_start": 0.0,
+        "audio_end": 92.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_as-tragoudiso-ki-as-charo",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/as-tragoudiso-ki-as-charo.wav",
+        "audio_start": 0.0,
+        "audio_end": 164.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_aska-kaleddha-mou-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aska-kaleddha-mou-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 197.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_astero",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/astero.wav",
+        "audio_start": 0.0,
+        "audio_end": 182.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_aziza",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aziza.wav",
+        "audio_start": 0.0,
+        "audio_end": 190.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_aziza-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/aziza-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 233.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_baletes",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/baletes.wav",
+        "audio_start": 0.0,
+        "audio_end": 87.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_berati-3",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/berati-3.wav",
+        "audio_start": 0.0,
+        "audio_end": 185.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_boemis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/boemis.wav",
+        "audio_start": 0.0,
+        "audio_end": 215.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_bournovalios-manes",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/bournovalios-manes.wav",
+        "audio_start": 0.0,
+        "audio_end": 186.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_bukura-more-arvanites-kato-italias",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/bukura-more-arvanites-kato-italias.wav",
+        "audio_start": 0.0,
+        "audio_end": 161.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_cecen-kizi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/cecen-kizi.wav",
+        "audio_start": 0.0,
+        "audio_end": 117.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_chatzikyriakeio",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/chatzikyriakeio.wav",
+        "audio_start": 0.0,
+        "audio_end": 259.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_chilia-kalos-orisate",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/chilia-kalos-orisate.wav",
+        "audio_start": 0.0,
+        "audio_end": 213.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_chopa-chopa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/chopa-chopa.wav",
+        "audio_start": 0.0,
+        "audio_end": 159.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_chora-4",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/chora-4.wav",
+        "audio_start": 0.0,
+        "audio_end": 43.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_chora-tou-giantzou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/chora-tou-giantzou.wav",
+        "audio_start": 0.0,
+        "audio_end": 186.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_choros-geronton",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/choros-geronton.wav",
+        "audio_start": 0.0,
+        "audio_end": 146.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_choros-gkainta",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/choros-gkainta.wav",
+        "audio_start": 0.0,
+        "audio_end": 300.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_chronia-ston-peraia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/chronia-ston-peraia.wav",
+        "audio_start": 0.0,
+        "audio_end": 230.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_ciuri-ciuri",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ciuri-ciuri.wav",
+        "audio_start": 0.0,
+        "audio_end": 129.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_dipat",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/dipat.wav",
+        "audio_start": 0.0,
+        "audio_end": 188.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_diplon-omal",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/diplon-omal.wav",
+        "audio_start": 0.0,
+        "audio_end": 208.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_diplon-tik",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/diplon-tik.wav",
+        "audio_start": 0.0,
+        "audio_end": 194.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_disticha-tis-tavlas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/disticha-tis-tavlas.wav",
+        "audio_start": 0.0,
+        "audio_end": 194.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_dolap",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/dolap.wav",
+        "audio_start": 0.0,
+        "audio_end": 89.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_drapetsonitissa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/drapetsonitissa.wav",
+        "audio_start": 0.0,
+        "audio_end": 228.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_dyo-poulakia-ta-kaimena",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/dyo-poulakia-ta-kaimena.wav",
+        "audio_start": 0.0,
+        "audio_end": 116.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_ego-thelo-prigkipessa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ego-thelo-prigkipessa.wav",
+        "audio_start": 0.0,
+        "audio_end": 189.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_einai-ola-mavra",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/einai-ola-mavra.wav",
+        "audio_start": 0.0,
+        "audio_end": 265.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_eleni-elenara-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/eleni-elenara-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 181.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_elies",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/elies.wav",
+        "audio_start": 0.0,
+        "audio_end": 150.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_erotokritos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/erotokritos.wav",
+        "audio_start": 0.0,
+        "audio_end": 215.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_etsi-m-aresei-na-glento",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/etsi-m-aresei-na-glento.wav",
+        "audio_start": 0.0,
+        "audio_end": 193.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_etsi-se-thelo-matia-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/etsi-se-thelo-matia-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 221.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_fantazes-san-prigkipessa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/fantazes-san-prigkipessa.wav",
+        "audio_start": 0.0,
+        "audio_end": 245.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_fengaroprosopi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/fengaroprosopi.wav",
+        "audio_start": 0.0,
+        "audio_end": 145.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_fengaroprosopi-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/fengaroprosopi-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 294.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_ftocho-kobologaki-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ftocho-kobologaki-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 193.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_gastouriotikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/gastouriotikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 186.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_geia-sou-peiraia-athanate",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/geia-sou-peiraia-athanate.wav",
+        "audio_start": 0.0,
+        "audio_end": 241.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_genovefa-tasos-chalkias",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/genovefa-tasos-chalkias.wav",
+        "audio_start": 0.0,
+        "audio_end": 192.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_giaeli",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/giaeli.wav",
+        "audio_start": 0.0,
+        "audio_end": 198.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_giorgitsa-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/giorgitsa-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 166.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_gkainta-arvanitiki",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/gkainta-arvanitiki.wav",
+        "audio_start": 0.0,
+        "audio_end": 48.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_gkainta-manolis-papageorgiou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/gkainta-manolis-papageorgiou.wav",
+        "audio_start": 0.0,
+        "audio_end": 204.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_gramma",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/gramma.wav",
+        "audio_start": 0.0,
+        "audio_end": 219.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_i-evgenoula-i-omorfi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/i-evgenoula-i-omorfi.wav",
+        "audio_start": 0.0,
+        "audio_end": 173.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_i-kota-vasilis-saleas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/i-kota-vasilis-saleas.wav",
+        "audio_start": 0.0,
+        "audio_end": 146.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_i-lafina-dioxe-me-mana",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/i-lafina-dioxe-me-mana.wav",
+        "audio_start": 0.0,
+        "audio_end": 88.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_i-proti-agapi-sou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/i-proti-agapi-sou.wav",
+        "audio_start": 0.0,
+        "audio_end": 215.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_i-trata",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/i-trata.wav",
+        "audio_start": 0.0,
+        "audio_end": 167.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_i-xaveriotissa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/i-xaveriotissa.wav",
+        "audio_start": 0.0,
+        "audio_end": 226.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_ilios-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ilios-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 226.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_ipeirotika-gyrismata",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ipeirotika-gyrismata.wav",
+        "audio_start": 0.0,
+        "audio_end": 225.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kainourgia-logia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kainourgia-logia.wav",
+        "audio_start": 0.0,
+        "audio_end": 149.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kainourgia-logia-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kainourgia-logia-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 164.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kalamatianos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kalamatianos.wav",
+        "audio_start": 0.0,
+        "audio_end": 113.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kalarfistikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kalarfistikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 177.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kalinifta",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kalinifta.wav",
+        "audio_start": 0.0,
+        "audio_end": 260.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kalosorisma",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kalosorisma.wav",
+        "audio_start": 0.0,
+        "audio_end": 202.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_karapataki-kostas-fillipou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/karapataki-kostas-fillipou.wav",
+        "audio_start": 0.0,
+        "audio_end": 145.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kardiokleftra-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kardiokleftra-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 214.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_karsilamas-6",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/karsilamas-6.wav",
+        "audio_start": 0.0,
+        "audio_end": 144.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_karsilamas-vasilis-saleas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/karsilamas-vasilis-saleas.wav",
+        "audio_start": 0.0,
+        "audio_end": 125.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_katifes",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/katifes.wav",
+        "audio_start": 0.0,
+        "audio_end": 215.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kato-ap-to-svisto-fanari",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kato-ap-to-svisto-fanari.wav",
+        "audio_start": 0.0,
+        "audio_end": 223.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kato-sta-lemonadika",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kato-sta-lemonadika.wav",
+        "audio_start": 0.0,
+        "audio_end": 241.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kato-sta-perivolia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kato-sta-perivolia.wav",
+        "audio_start": 0.0,
+        "audio_end": 175.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kato-ston-ai-giorgi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kato-ston-ai-giorgi.wav",
+        "audio_start": 0.0,
+        "audio_end": 149.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_katsivela",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/katsivela.wav",
+        "audio_start": 0.0,
+        "audio_end": 218.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kavontoritiko-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kavontoritiko-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 268.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kerasia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kerasia.wav",
+        "audio_start": 0.0,
+        "audio_end": 133.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_klamata",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/klamata.wav",
+        "audio_start": 0.0,
+        "audio_end": 298.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_koniali-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/koniali-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 220.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kontoula-leimonia-vasilis-batzis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kontoula-leimonia-vasilis-batzis.wav",
+        "audio_start": 0.0,
+        "audio_end": 70.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_korakianitikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/korakianitikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 124.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kori-parachaidemeni",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kori-parachaidemeni.wav",
+        "audio_start": 0.0,
+        "audio_end": 190.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kori-poulage-krasi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kori-poulage-krasi.wav",
+        "audio_start": 0.0,
+        "audio_end": 105.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kosme-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kosme-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 139.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kotsari",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kotsari.wav",
+        "audio_start": 0.0,
+        "audio_end": 141.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kotsarikars",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kotsarikars.wav",
+        "audio_start": 0.0,
+        "audio_end": 153.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_kounichton",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kounichton.wav",
+        "audio_start": 0.0,
+        "audio_end": 160.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_kyratzidiko-kostas-fillippou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/kyratzidiko-kostas-fillippou.wav",
+        "audio_start": 0.0,
+        "audio_end": 102.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_labadoules-kostas-fillipou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/labadoules-kostas-fillipou.wav",
+        "audio_start": 0.0,
+        "audio_end": 119.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_lagkadi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/lagkadi.wav",
+        "audio_start": 0.0,
+        "audio_end": 183.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_lagkadi-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/lagkadi-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 101.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_lamma-bada",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/lamma-bada.wav",
+        "audio_start": 0.0,
+        "audio_end": 166.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_lathos-me-ekrines",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/lathos-me-ekrines.wav",
+        "audio_start": 0.0,
+        "audio_end": 197.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_leskovikiariko-tasos-chalkias",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/leskovikiariko-tasos-chalkias.wav",
+        "audio_start": 0.0,
+        "audio_end": 115.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_letsi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/letsi.wav",
+        "audio_start": 0.0,
+        "audio_end": 148.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_letsina",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/letsina.wav",
+        "audio_start": 0.0,
+        "audio_end": 159.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_letsina-kars",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/letsina-kars.wav",
+        "audio_start": 0.0,
+        "audio_end": 137.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_liaskos-v-besiris",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/liaskos-v-besiris.wav",
+        "audio_start": 0.0,
+        "audio_end": 142.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_livanateiko",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/livanateiko.wav",
+        "audio_start": 0.0,
+        "audio_end": 167.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_longka",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/longka.wav",
+        "audio_start": 0.0,
+        "audio_end": 71.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_mantilatos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mantilatos.wav",
+        "audio_start": 0.0,
+        "audio_end": 121.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_mantili-kalamatiano-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mantili-kalamatiano-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 193.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_mantiloudi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mantiloudi.wav",
+        "audio_start": 0.0,
+        "audio_end": 100.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_marathike-i-kitrolemonia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/marathike-i-kitrolemonia.wav",
+        "audio_start": 0.0,
+        "audio_end": 128.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_mavro-geraki",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mavro-geraki.wav",
+        "audio_start": 0.0,
+        "audio_end": 152.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_menousis-fillipos-rountas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/menousis-fillipos-rountas.wav",
+        "audio_start": 0.0,
+        "audio_end": 92.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_mes-ti-chasapiki-agora-chasapaki",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mes-ti-chasapiki-agora-chasapaki.wav",
+        "audio_start": 0.0,
+        "audio_end": 255.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_mia-konti-kontoula",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mia-konti-kontoula.wav",
+        "audio_start": 0.0,
+        "audio_end": 90.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_mia-kori-roda-mazeve",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mia-kori-roda-mazeve.wav",
+        "audio_start": 0.0,
+        "audio_end": 216.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_mia-kyriaki-kai-mia-labri",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mia-kyriaki-kai-mia-labri.wav",
+        "audio_start": 0.0,
+        "audio_end": 211.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_mia-nychta-sto-pasalimani",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/mia-nychta-sto-pasalimani.wav",
+        "audio_start": 0.0,
+        "audio_end": 201.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_milia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/milia.wav",
+        "audio_start": 0.0,
+        "audio_end": 207.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_moiroloi-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/moiroloi-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 118.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_moiroloi-f-rounta",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/moiroloi-f-rounta.wav",
+        "audio_start": 0.0,
+        "audio_end": 212.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_moiroloi-tasou-chalkia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/moiroloi-tasou-chalkia.wav",
+        "audio_start": 0.0,
+        "audio_end": 181.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_moiroloi-v-batzi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/moiroloi-v-batzi.wav",
+        "audio_start": 0.0,
+        "audio_end": 116.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_monos-2-4",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/monos-2-4.wav",
+        "audio_start": 0.0,
+        "audio_end": 109.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_nasam-aleyna",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/nasam-aleyna.wav",
+        "audio_start": 0.0,
+        "audio_end": 207.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_neiata",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/neiata.wav",
+        "audio_start": 0.0,
+        "audio_end": 130.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_nihavent-longa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/nihavent-longa.wav",
+        "audio_start": 0.0,
+        "audio_end": 179.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_nikriz-longka",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/nikriz-longka.wav",
+        "audio_start": 0.0,
+        "audio_end": 42.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_nine-nane",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/nine-nane.wav",
+        "audio_start": 0.0,
+        "audio_end": 192.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_nto-ta-pres",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/nto-ta-pres.wav",
+        "audio_start": 0.0,
+        "audio_end": 76.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_ntomna",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ntomna.wav",
+        "audio_start": 0.0,
+        "audio_end": 112.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_o-antonis-o-varkaris-o-seretis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/o-antonis-o-varkaris-o-seretis.wav",
+        "audio_start": 0.0,
+        "audio_end": 209.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_o-gazianakis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/o-gazianakis.wav",
+        "audio_start": 0.0,
+        "audio_end": 137.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_o-platanos-vaios-malliaras",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/o-platanos-vaios-malliaras.wav",
+        "audio_start": 0.0,
+        "audio_end": 105.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_omal-aplon",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/omal-aplon.wav",
+        "audio_start": 0.0,
+        "audio_end": 134.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_omalin",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/omalin.wav",
+        "audio_start": 0.0,
+        "audio_end": 143.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_opou-giorgos-kai-malama",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/opou-giorgos-kai-malama.wav",
+        "audio_start": 0.0,
+        "audio_end": 173.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_oria-mou-fenesai",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/oria-mou-fenesai.wav",
+        "audio_start": 0.0,
+        "audio_end": 168.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_oria-mou-pissulina",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/oria-mou-pissulina.wav",
+        "audio_start": 0.0,
+        "audio_end": 145.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_oso-vathia-einai-i-thalassa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/oso-vathia-einai-i-thalassa.wav",
+        "audio_start": 0.0,
+        "audio_end": 213.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_pame-sto-faliro",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pame-sto-faliro.wav",
+        "audio_start": 0.0,
+        "audio_end": 232.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_papadopoula-vasilis-saleas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/papadopoula-vasilis-saleas.wav",
+        "audio_start": 0.0,
+        "audio_end": 169.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_papor",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/papor.wav",
+        "audio_start": 0.0,
+        "audio_end": 141.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_pare-to-dachtylidi-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pare-to-dachtylidi-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 205.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_pare-to-dakry-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pare-to-dakry-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 198.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_pathos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pathos.wav",
+        "audio_start": 0.0,
+        "audio_end": 180.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_peiraiotissa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/peiraiotissa.wav",
+        "audio_start": 0.0,
+        "audio_end": 189.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_pente-magkes-ston-peraia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pente-magkes-ston-peraia.wav",
+        "audio_start": 0.0,
+        "audio_end": 197.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_pentozalis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pentozalis.wav",
+        "audio_start": 0.0,
+        "audio_end": 112.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_peramaritikos-ikariotikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/peramaritikos-ikariotikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 166.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_perdika",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/perdika.wav",
+        "audio_start": 0.0,
+        "audio_end": 155.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_persefoni-mou-glykia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/persefoni-mou-glykia.wav",
+        "audio_start": 0.0,
+        "audio_end": 248.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_pio-pera-apo-to-tzaneio",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pio-pera-apo-to-tzaneio.wav",
+        "audio_start": 0.0,
+        "audio_end": 153.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_pisokallotes",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pisokallotes.wav",
+        "audio_start": 0.0,
+        "audio_end": 202.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_pizzica-tarantata",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pizzica-tarantata.wav",
+        "audio_start": 0.0,
+        "audio_end": 245.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_plevra",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/plevra.wav",
+        "audio_start": 0.0,
+        "audio_end": 47.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_pogonisio-fillipos-rountas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pogonisio-fillipos-rountas.wav",
+        "audio_start": 0.0,
+        "audio_end": 116.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_pogonisios",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pogonisios.wav",
+        "audio_start": 0.0,
+        "audio_end": 117.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_pos-to-trivoun-to-piperi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pos-to-trivoun-to-piperi.wav",
+        "audio_start": 0.0,
+        "audio_end": 238.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_pou-tha-me-pas-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/pou-tha-me-pas-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 279.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_poulaki-fillipos-rountas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/poulaki-fillipos-rountas.wav",
+        "audio_start": 0.0,
+        "audio_end": 109.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_prevezaniko",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/prevezaniko.wav",
+        "audio_start": 0.0,
+        "audio_end": 170.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_psilovrechei",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/psilovrechei.wav",
+        "audio_start": 0.0,
+        "audio_end": 270.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_ra-kabana",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ra-kabana.wav",
+        "audio_start": 0.0,
+        "audio_end": 120.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_rouses-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/rouses-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 113.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_rumelaj",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/rumelaj.wav",
+        "audio_start": 0.0,
+        "audio_end": 210.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_salonikiotiko-vaios-malliaras",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/salonikiotiko-vaios-malliaras.wav",
+        "audio_start": 0.0,
+        "audio_end": 146.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_san-fyllo-kitrino",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/san-fyllo-kitrino.wav",
+        "audio_start": 0.0,
+        "audio_end": 130.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_santu-paulu-miu-tarantela",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/santu-paulu-miu-tarantela.wav",
+        "audio_start": 0.0,
+        "audio_end": 164.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_saranta-mila",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/saranta-mila.wav",
+        "audio_start": 0.0,
+        "audio_end": 183.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_sari-kouz",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sari-kouz.wav",
+        "audio_start": 0.0,
+        "audio_end": 135.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sehnaz-longa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sehnaz-longa.wav",
+        "audio_start": 0.0,
+        "audio_end": 203.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_sera",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sera.wav",
+        "audio_start": 0.0,
+        "audio_end": 246.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_sgoure-vasilike-mou-balos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sgoure-vasilike-mou-balos.wav",
+        "audio_start": 0.0,
+        "audio_end": 190.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_siganos-kontylies",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/siganos-kontylies.wav",
+        "audio_start": 0.0,
+        "audio_end": 189.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_silyvriano-sousta",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/silyvriano-sousta.wav",
+        "audio_start": 0.0,
+        "audio_end": 296.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_simera-labei-o-ouranos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/simera-labei-o-ouranos.wav",
+        "audio_start": 0.0,
+        "audio_end": 181.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_siniotikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/siniotikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 197.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_skantza-ntama",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/skantza-ntama.wav",
+        "audio_start": 0.0,
+        "audio_end": 158.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_skopos-agnostos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/skopos-agnostos.wav",
+        "audio_start": 0.0,
+        "audio_end": 141.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_skopos-perameritikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/skopos-perameritikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 125.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_skopos-pisomeri",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/skopos-pisomeri.wav",
+        "audio_start": 0.0,
+        "audio_end": 112.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_skopos-tsourapia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/skopos-tsourapia.wav",
+        "audio_start": 0.0,
+        "audio_end": 59.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_sousta-4",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sousta-4.wav",
+        "audio_start": 0.0,
+        "audio_end": 161.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sousta-kasiotiki-orses-adrosistou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sousta-kasiotiki-orses-adrosistou.wav",
+        "audio_start": 0.0,
+        "audio_end": 101.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sousta-rodou-3",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sousta-rodou-3.wav",
+        "audio_start": 0.0,
+        "audio_end": 188.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_spasta-fos-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/spasta-fos-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 190.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sta-marmara-tou-galata",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sta-marmara-tou-galata.wav",
+        "audio_start": 0.0,
+        "audio_end": 258.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_stafidianos-skopos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/stafidianos-skopos.wav",
+        "audio_start": 0.0,
+        "audio_end": 227.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sti-drapetsona",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sti-drapetsona.wav",
+        "audio_start": 0.0,
+        "audio_end": 191.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sto-faliro-pou-plenesai",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sto-faliro-pou-plenesai.wav",
+        "audio_start": 0.0,
+        "audio_end": 214.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sto-peiraia-synnefiase",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sto-peiraia-synnefiase.wav",
+        "audio_start": 0.0,
+        "audio_end": 189.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_stolisma-nyfis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/stolisma-nyfis.wav",
+        "audio_start": 0.0,
+        "audio_end": 153.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_stou-papa-to-bougazi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/stou-papa-to-bougazi.wav",
+        "audio_start": 0.0,
+        "audio_end": 197.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_stroto-batzitiko-vasilis-batzis",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/stroto-batzitiko-vasilis-batzis.wav",
+        "audio_start": 0.0,
+        "audio_end": 272.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_stroto-pogonisio-fillipos-rountas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/stroto-pogonisio-fillipos-rountas.wav",
+        "audio_start": 0.0,
+        "audio_end": 158.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_sultani-yegah-longa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sultani-yegah-longa.wav",
+        "audio_start": 0.0,
+        "audio_end": 41.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_sybethera-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/sybethera-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 203.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_syrto-politiko",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/syrto-politiko.wav",
+        "audio_start": 0.0,
+        "audio_end": 178.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_syrto-politiko-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/syrto-politiko-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 181.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_syrtos-chalkidikis-manolis-papageorgiou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/syrtos-chalkidikis-manolis-papageorgiou.wav",
+        "audio_start": 0.0,
+        "audio_end": 129.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_ta-ydraiika",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ta-ydraiika.wav",
+        "audio_start": 0.0,
+        "audio_end": 210.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_tammuriata-nera",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tammuriata-nera.wav",
+        "audio_start": 0.0,
+        "audio_end": 279.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tangko",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tangko.wav",
+        "audio_start": 0.0,
+        "audio_end": 111.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tarantela-kalavrias",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tarantela-kalavrias.wav",
+        "audio_start": 0.0,
+        "audio_end": 86.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tarantella-gargano",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tarantella-gargano.wav",
+        "audio_start": 0.0,
+        "audio_end": 212.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_ters",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ters.wav",
+        "audio_start": 0.0,
+        "audio_end": 117.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_thelo-na-pao-sti-fragkia",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/thelo-na-pao-sti-fragkia.wav",
+        "audio_start": 0.0,
+        "audio_end": 200.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_thelo-sta-bouzoukia-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/thelo-sta-bouzoukia-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 126.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_thessalomakedonikos-choros",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/thessalomakedonikos-choros.wav",
+        "audio_start": 0.0,
+        "audio_end": 40.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_thessalomakedonikos-choros-patinada-v-malliara",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/thessalomakedonikos-choros-patinada-v-malliara.wav",
+        "audio_start": 0.0,
+        "audio_end": 109.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_ti-na-sou-po-pedi-mou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ti-na-sou-po-pedi-mou.wav",
+        "audio_start": 0.0,
+        "audio_end": 207.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tik-argon",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tik-argon.wav",
+        "audio_start": 0.0,
+        "audio_end": 193.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tik-dytikou-pontou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tik-dytikou-pontou.wav",
+        "audio_start": 0.0,
+        "audio_end": 126.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tik-monon",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tik-monon.wav",
+        "audio_start": 0.0,
+        "audio_end": 164.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tikin",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tikin.wav",
+        "audio_start": 0.0,
+        "audio_end": 166.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tiz",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tiz.wav",
+        "audio_start": 0.0,
+        "audio_end": 150.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_to-aroma-skopos-tou-bilali",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-aroma-skopos-tou-bilali.wav",
+        "audio_start": 0.0,
+        "audio_end": 277.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_to-diko-sou-to-marazi",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-diko-sou-to-marazi.wav",
+        "audio_start": 0.0,
+        "audio_end": 198.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_to-fantaraki",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-fantaraki.wav",
+        "audio_start": 0.0,
+        "audio_end": 189.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_to-gramma",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-gramma.wav",
+        "audio_start": 0.0,
+        "audio_end": 190.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_to-grigoro-pouli",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-grigoro-pouli.wav",
+        "audio_start": 0.0,
+        "audio_end": 103.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_to-plataniotiko-nero",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-plataniotiko-nero.wav",
+        "audio_start": 0.0,
+        "audio_end": 273.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_to-romantzo-mas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-romantzo-mas.wav",
+        "audio_start": 0.0,
+        "audio_end": 182.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_to-sakaki",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/to-sakaki.wav",
+        "audio_start": 0.0,
+        "audio_end": 228.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_ton-giorgaki-sou-xechnas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/ton-giorgaki-sou-xechnas.wav",
+        "audio_start": 0.0,
+        "audio_end": 119.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tora-to-vrady-vrady",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tora-to-vrady-vrady.wav",
+        "audio_start": 0.0,
+        "audio_end": 86.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_tragoudi-tou-gamou",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tragoudi-tou-gamou.wav",
+        "audio_start": 0.0,
+        "audio_end": 56.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tria-ti-kotsari-kars",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tria-ti-kotsari-kars.wav",
+        "audio_start": 0.0,
+        "audio_end": 147.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_triar",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/triar.wav",
+        "audio_start": 0.0,
+        "audio_end": 223.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tripat-i-trikotson",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tripat-i-trikotson.wav",
+        "audio_start": 0.0,
+        "audio_end": 93.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_trygona",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/trygona.wav",
+        "audio_start": 0.0,
+        "audio_end": 194.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_trygona-v-besiris",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/trygona-v-besiris.wav",
+        "audio_start": 0.0,
+        "audio_end": 197.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_trygos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/trygos.wav",
+        "audio_start": 0.0,
+        "audio_end": 150.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tsakisto-fillipos-rountas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tsakisto-fillipos-rountas.wav",
+        "audio_start": 0.0,
+        "audio_end": 107.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tsamiko-rast",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tsamiko-rast.wav",
+        "audio_start": 0.0,
+        "audio_end": 138.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tsamourikos-ikariotikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tsamourikos-ikariotikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 196.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tsattista",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tsattista.wav",
+        "audio_start": 0.0,
+        "audio_end": 173.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_tsipoul-tsipoul",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tsipoul-tsipoul.wav",
+        "audio_start": 0.0,
+        "audio_end": 125.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_tzane-m-potame",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/tzane-m-potame.wav",
+        "audio_start": 0.0,
+        "audio_end": 117.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_vals-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/vals-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 87.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_varkoula-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/varkoula-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 191.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_vlamissa",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/vlamissa.wav",
+        "audio_start": 0.0,
+        "audio_end": 180.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_voskistikos",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/voskistikos.wav",
+        "audio_start": 0.0,
+        "audio_end": 175.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_voskitiko",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/voskitiko.wav",
+        "audio_start": 0.0,
+        "audio_end": 147.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_voulgara",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/voulgara.wav",
+        "audio_start": 0.0,
+        "audio_end": 260.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_voulgariko",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/voulgariko.wav",
+        "audio_start": 0.0,
+        "audio_end": 137.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_xenitemeno-mou-pouli",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/xenitemeno-mou-pouli.wav",
+        "audio_start": 0.0,
+        "audio_end": 158.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_xenitemeno-mou-pouli-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/xenitemeno-mou-pouli-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 195.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_xyla-2",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/xyla-2.wav",
+        "audio_start": 0.0,
+        "audio_end": 69.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_yamali-sham",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/yamali-sham.wav",
+        "audio_start": 0.0,
+        "audio_end": 176.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "no",
+        "correct_answer": "no",
+        "uuid": "lyra_lyra_dance_yashadi-el-alhan",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/yashadi-el-alhan.wav",
+        "audio_start": 0.0,
+        "audio_end": 111.0,
+        "other": ""
+    },
+    {
+        "question": "Determine whether the given Greek traditional or folk music excerpt is intended for dancing. Return only yes or no.",
+        "response": "yes",
+        "correct_answer": "yes",
+        "uuid": "lyra_lyra_dance_zagorisio-fillipos-rountas",
+        "audioid": "/data/home/qp252387/CMI-bench/data/lyra/audio/zagorisio-fillipos-rountas.wav",
+        "audio_start": 0.0,
+        "audio_end": 108.0,
+        "other": ""
+    }
+]

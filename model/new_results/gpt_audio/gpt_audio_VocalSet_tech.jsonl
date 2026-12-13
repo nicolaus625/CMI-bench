@@ -1,0 +1,2002 @@
+[
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"inhaled\"}",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/m5_scales_lip_trill_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"audio_data\": \"placeholder_for_audio_clip\"}",
+        "correct_answer": "breathy",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/breathy/m3_arpeggios_breathy_u_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analyze_audio\": true}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m3_row_straight_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"technique\": \"lip_trill\"}",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/m3_arpeggios_lip_trill_a_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The sound in the clip indicates that the singer is producing tone on the inhale rather than the exhale, which is characteristic of an inhaled technique.\", \"prediction\": \"inhaled\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f2_scales_vocal_fry_u_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis_request\":\"Please provide the audio clip for analysis.\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m3_scales_vibrato_u_04.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m5_scales_vibrato_u_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"tool_uses\": [{\"recipient_name\": \"functions.analyze_audio\", \"parameters\": {\"audio_clip\": \"\"}}]}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/f2_scales_vibrato_u_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip likely shows the vocalist using their inhalation for production of sound, which is characteristic of the 'inhaled' technique.\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_arpeggios_straight_i_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"lip_trill\": true}",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/f2_lip_trill_arps_04.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vocal_fry",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f2_scales_vocal_fry_21.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"name\": \"vibrato\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m3_arpeggios_belt_i_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/f8_caro_vibrato_10.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"on\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m3_dona_vibrato_04.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip features a steady pitch with a pulsating variation in loudness and pitch, indicative of vibrato.\"} vibrato",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/f2_arpeggios_belt_o_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m3_scales_vibrato_o_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"error\": \"I am unable to process audio content directly. Could you provide more details or describe the sound?\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m3_scales_straight_o_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"audio_analysis\": \"start\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_scales_straight_e_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip shows the distinct flutter-like sound characteristic of a lip trill technique.\"}",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/f8_arpeggios_lip_trill_a_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"lip_trill\"}",
+        "correct_answer": "trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trill/m3_long_trill_i_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis_request\": \"Please process the audio clip and identify the singing technique.\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m3_arpeggios_belt_u_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m10_arpeggios_belt_u_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m3_arpeggios_belt_a_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"audio_analysis\": \"ready\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m5_scales_vocal_fry_e_06.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The clip features a sound that seems to be produced while inhaling, rather than the typical exhalation-based singing.\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/f8_arpeggios_belt_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis_request\": \"Please upload the audio clip and I'll analyze it to determine the singing technique.\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/f8_arpeggios_vibrato_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The vocal performance sounds like it has a gravelly, creaky texture typically associated with vocal fry.\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_caro_straight_09.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"voice_data\": \"AUDIO_DATA_SAMPLE\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m3_arpeggios_vibrato_o_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The sustained and steady note without fluctuations or additional effects suggests a straight singing technique.\", \"prediction\": \"straight\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m3_arpeggios_belt_o_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"ooh\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m3_scales_vocal_fry_o_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"technique\": \"inhaled\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_long_straight_i_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"trillo\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m3_scales_vibrato_a_04.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis_requested\": true}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f8_arpeggios_vocal_fry_a_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vocal_fry",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m5_scales_vocal_fry_o_10.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip has a rough and creaky tone, often associated with vocal fry.\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_scales_straight_u_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "trillo",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trillo/f8_long_trillo_i_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_scales_straight_i_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"inhaled\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_dona_straight_04.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m5_caro_vibrato_09.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m5_scales_straight_a_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis of the audio clip suggests an inhaled phonation\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m10_arpeggios_belt_o_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip involves a drawn-out sound that appears to be produced while inhaling rather than the typical exhaled vocalization. This is indicative of the 'inhaled' singing technique.\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m10_scales_vibrato_u_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vocal_fry",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m5_scales_vocal_fry_u_06.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"lip_trill\": \"lip_trill\"}",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/f2_scales_lip_trill_i_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"name\": \"vibrato\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f8_caro_straight_10.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trill/f2_long_trill_e_03.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"audio_analysis\": \"processing\"}",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/m3_arpeggios_lip_trill_o_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"enabled\"}",
+        "correct_answer": "trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trill/m5_long_trill_o_05.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"enabled\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f8_scales_vocal_fry_a_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analyzed_technique\": \"inhaled\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f8_scales_vocal_fry_u_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f8_long_straight_a_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "breathy",
+        "correct_answer": "trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trill/f8_long_trill_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"voice_sample\": \"audio_clip_here\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m5_long_straight_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"inhaled\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f8_arpeggios_vocal_fry_o_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f8_scales_vocal_fry_o_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"technique\": \"vibrato\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/f8_dona_vibrato_05.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip exhibits a stable, consistent pitch with minimal vibrato, a straightforward tone without elaborate ornamentations or breathiness.\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m3_scales_belt_o_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f2_scales_vocal_fry_05.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearingAnalysis\": \"The singer appears to be sustaining a note with periodic pitch modulation characteristic of vibrato.\"} vibrato",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m3_caro_straight_08.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"inhaled\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m10_arpeggios_vibrato_a_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m10_scales_vibrato_o_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"inhaled\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f2_scales_straight_u(1)_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\": 1}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/f2_caro_vibrato_11.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"voiceAnalysis\": {\"technique\": \"inhaled\"}}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m5_scales_vocal_fry_o_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/f2_scales_vibrato_e_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vocal_fry\"}",
+        "correct_answer": "inhaled",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/inhaled/m5_long_inhaled_o_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"error\": \"Unable to determine from the provided information\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m3_scales_vibrato_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"error\":\"I cannot determine the singing technique without having the audio clip. Please provide the audio.\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m10_arpeggios_vocal_fry_o_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"lip_trill\"}",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/f8_scales_lip_trill_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"breathy\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f2_row_straight_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vocal_fry",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m3_scales_vocal_fry_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"name\": \"straight\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/f2_row_vibrato_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vocal_fry\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f2_scales_vocal_fry_24.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m3_arpeggios_belt_o_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"name\": \"inhaled\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m5_scales_vibrato_i_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip sounds like the singer is inhaling while producing sound, characteristic of an inhaled singing technique.\", \"result\": \"inhaled\"}",
+        "correct_answer": "breathy",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/breathy/f2_scales_breathy_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trill/f8_long_trill_u_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"lip_trill\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/f8_dona_vibrato_06.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip seems to feature a rapid alternation between notes or a wavering pitch, typical of the trillo technique. This technique is distinct from vibrato, which is a more continuous and smooth wavering, while trillo involves a more defined, fast repetition of a note.\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f2_scales_straight_i_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"technique\": \"inhaled\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f2_scales_straight_e_03.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"inhaled\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f8_scales_vocal_fry_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_scales_straight_a_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"lip_trill\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/f8_arpeggios_belt_u_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f8_row_straight_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip has a steady pitch, with slight variations in pitch at regular intervals, creating a shimmering sound. This suggests the presence of vibrato.\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m5_scales_vocal_fry_e_03.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vocal_fry",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m5_scales_vocal_fry_o_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis_request\": \"Let me listen to the audio to identify the singing technique.\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_scales_straight_o_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"sample_data\": \"Aaaaaah\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m10_arpeggios_vibrato_a_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip contains a drawn-out, low-pitched sound produced on inhalation.\", \"predicted_technique\": \"inhaled\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m3_arpeggios_vocal_fry_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\":\"The clip sounds like the singer is gasping or phonating while breathing inward rather than outward, which corresponds to the inhaled technique.\"}",
+        "correct_answer": "trillo",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trillo/f8_long_trillo_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"inhaled\"}",
+        "correct_answer": "trillo",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trillo/m3_long_trillo_a_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"error\": \"I cannot identify the speaker or voice source from a voice sample.\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m5_caro_vibrato_08.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip features a singer sustaining a tone with a noticeable oscillation in pitch, which indicates the use of vibrato.\"} vibrato",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m3_scales_straight_u_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"trillo\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/f2_scales_belt_i_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/f8_arpeggios_vibrato_o_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vocal_fry",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m3_arpeggios_vocal_fry_a_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"name\": \"lip_trill\"}",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/m3_scales_lip_trill_i_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"inhaled\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m3_scales_vocal_fry_a_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis_request\": \"I will listen to the audio and identify the singing technique.\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f8_scales_straight_o_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vocal_fry\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m3_caro_vibrato_03.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"voice_analysis_request\": \"predict_singing_technique\"}",
+        "correct_answer": "breathy",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/breathy/m10_arpeggios_breathy_a_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip shows a performance with a clear, smooth tone and no noticeable pitch modulation or heavy breathiness. The voice does not have the raspy quality of vocal fry, nor the pulsating variations of vibrato. It sounds like a pure, steady note, which aligns with the 'straight' singing technique.\", \"prediction\": \"straight\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f2_scales_vocal_fry_07.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/f2_caro_vibrato_06.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip exhibits a smooth, resonant tone with a slight wavering around the pitch, indicative of vibrato.\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m5_scales_vocal_fry_u_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"technique\": \"vibrato\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f8_row_straight_03.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f8_scales_vocal_fry_i_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analyze_audio\": true}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m10_scales_vibrato_i_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f2_scales_vocal_fry_15.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vocal_fry\"}",
+        "correct_answer": "trillo",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trillo/m3_long_trillo_u_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\": \"vibrato\"}",
+        "correct_answer": "trillo",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trillo/f8_long_trillo_o_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"singing_technique\": \"straight\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/f2_arpeggios_belt_i_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"file\": \"audio_clip.wav\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m5_scales_vocal_fry_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"processing the given audio clip\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m5_scales_vocal_fry_e_04.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"lip_trill\"}",
+        "correct_answer": "trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trill/m5_long_trill_o_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"belt\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m5_caro_vibrato_06.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"audio_analysis_request\": \"Please analyze the provided audio clip and predict the singing technique out of the following: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m3_arpeggios_belt_i_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"name\": \"inhaled\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_scales_straight_i_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\":\"vibrato\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f8_arpeggios_straight_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"vibrato\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m5_scales_vocal_fry_o_05.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"name\": \"inhaled\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f8_caro_straight_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"lip_trill\"}",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/f2_arpeggios_lip_trill_u_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m5_scales_vocal_fry_o_06.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"audio_analysis\": \"processing\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m3_scales_belt_e_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "breathy",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/breathy/m5_arpeggios_breathy_u_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"technique\": \"inhaled\"}",
+        "correct_answer": "inhaled",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/inhaled/m5_long_inhaled_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"error\": \"I need to listen to the clip first. Please provide the audio.\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/f8_scales_belt_i_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m5_arpeggios_vibrato_i_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "Straight",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/f8_scales_belt_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing_analysis\": \"vibrato\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m5_dona_straight_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"input_audio\": \"Hey\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m3_long_straight_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"mode\":\"inhaled\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m3_scales_straight_u_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis_request\": \"I'm going to listen to the audio and identify the vocal technique used from the provided list.\"}",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/f8_scales_lip_trill_i_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\": \"vibrato\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f8_caro_straight_08.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"lip_trill\": true} lip_trill",
+        "correct_answer": "trillo",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trillo/f8_long_trillo_e_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing_sample\": \"analyzing\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m5_scales_straight_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "straight",
+        "correct_answer": "breathy",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/breathy/m5_arpeggios_breathy_o_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The clip contains a sustained vocal sound that resembles the vocal fry technique, characterized by a low, creaky vibration.\", \"prediction\": \"vocal_fry\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f2_scales_straight_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f2_long_straight_e_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"name\": \"lip_trill\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f2_scales_straight_e_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"technique\": \"inhaled\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m5_arpeggios_straight_i_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip reveals a steady, clear tone without excessive breathiness or decoration. The sound is produced in a straightforward manner, without vibrato or other ornamentation.\", \"prediction\": \"straight\"}",
+        "correct_answer": "trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trill/f2_long_trill_a_03.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"audio_analysis_request\": \"technique_classification\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m5_arpeggios_vibrato_u_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"audio_analysis\": \"processing\"}",
+        "correct_answer": "trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trill/m5_long_trill_a_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "Inhaled",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f8_arpeggios_vocal_fry_a_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analyze_audio\": true}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f2_arpeggios_vocal_fry_a_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"lip_trill\"}",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/m10_arpeggios_lip_trill_i_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis_request\": \"Please analyze this audio clip and identify the singing technique used from the list: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m10_scales_belt_i_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trill/m10_long_trill_i_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The singer sounds like they have a somewhat thin, airy quality to their voice, indicating a breathy technique.\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/f8_caro_vibrato_03.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "trillo",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trillo/f8_long_trillo_a_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis_request\":\"Could you please provide the audio clip so I can listen and identify the technique used?\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m3_arpeggios_vibrato_i_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The clip features a clear and steady tone without noticeable vibrato, trills, or breathiness. It doesn't sound inhaled, spoken, or fry-like. It's a straightforward, pure tone. This corresponds to 'straight' singing technique.\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f8_dona_straight_03.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m3_scales_straight_a_03.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "lip_trill",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/f8_scales_lip_trill_e_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"error\": \"No audio provided. Please provide an audio clip for analysis.\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m3_long_straight_o_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"inhaled\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m10_scales_vocal_fry_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"inhaled\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_arpeggios_straight_i_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip sounds like the singer is producing sound during inhalation, which corresponds to the 'inhaled' technique.\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m3_dona_vibrato_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m10_arpeggios_belt_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_row_straight_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The singer is producing a high energy, strong note with a steady and clear tone that doesn’t waver or incorporate vibrato, fry, or other fluctuations. It doesn't sound breathy or trilled. The powerful projection and clear dynamic suggest a belt technique.\", \"prediction\": \"belt\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/f8_scales_belt_o_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"name\":\"analyze_vocal_technique\",\"arguments\":{\"audio_sample_id\":\"sample_001\"}}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/f8_scales_vibrato_a_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"inhaled\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f2_arpeggios_straight_i_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"enabled\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m3_scales_belt_u_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"belt\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f2_long_straight_i_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vocal_fry",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/f8_scales_vocal_fry_o_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"inhaled\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m3_caro_vibrato_04.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"audio_analysis\": \"running\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m5_scales_vocal_fry_i_04.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_long_straight_a_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio clip features a drawn-out pitch without significant pitch variation, sounding stable and resonant, which suggests the straight singing technique over others.\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m3_arpeggios_vocal_fry_o_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m5_arpeggios_vibrato_a_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"query_type\":\"classify_singing_technique\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_long_straight_o_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"inhaled\"}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m3_scales_vocal_fry_i_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"breathy\": \"breathy\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/f8_row_vibrato_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"The audio features a guttural, low crackling sound characteristic of vocal fry. This is distinguished by the lack of clear melodic singing and a creaky quality often produced at a low pitch.\"}",
+        "correct_answer": "trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trill/m3_long_trill_u_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "breathy",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/breathy/m10_scales_breathy_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trill/f2_long_trill_i_03.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"lip_trill\"}",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/m3_scales_lip_trill_07.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "straight",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_caro_straight_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\":true}",
+        "correct_answer": "breathy",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/breathy/f8_arpeggios_breathy_a_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"audio_analysis\": \"processing\"}",
+        "correct_answer": "trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trill/f8_long_trill_o_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "inhaled",
+        "correct_answer": "inhaled",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/inhaled/f2_long_inhaled_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\": \"Based on the audio, the sound is produced while inhaling rather than exhaling, which indicates the inhaled singing technique.\", \"final_answer\": \"inhaled\"}",
+        "correct_answer": "trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trill/m10_long_trill_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trill/f2_long_trill_i_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vocal_fry",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f2_long_straight_e_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"breathy\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m3_long_straight_i_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"inhaled\"}",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/m5_arpeggios_lip_trill_a_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"analysis\":\"The audio features a sustained pitch with periodic oscillations in pitch, which is characteristic of vibrato in singing.\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/f8_arpeggios_belt_a_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing\": \"off\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m5_arpeggios_belt_u_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vocal_fry",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/m10_dona_straight_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"error\": \"I can't identify speakers from a voice sample.\"}",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/m5_caro_vibrato_11.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"inhaled\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f2_scales_straight_o_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"hearing_audio\": true}",
+        "correct_answer": "vocal_fry",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vocal_fry/m10_arpeggios_vocal_fry_u_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"final_answer\": \"trillo\"}",
+        "correct_answer": "belt",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/belt/m5_arpeggios_belt_o_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "vibrato",
+        "correct_answer": "vibrato",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/vibrato/f2_scales_vibrato_o_02.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"breathy\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f8_row_straight_04.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"inhaled\"}",
+        "correct_answer": "trillo",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/trillo/f8_long_trillo_u_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"lip_trill\"}",
+        "correct_answer": "lip_trill",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/lip_trill/f2_scales_lip_trill_e_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"vibrato\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f8_scales_straight_u_00.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a vocal performance.\nIdentify the singing technique used by selecting exactly one option from the list below:\nSinging Techniques: belt, breathy, inhaled, lip_trill, spoken, straight, trill, trillo, vibrato, vocal_fry.\nReturn only the name of the predicted technique. No explanation.",
+        "response": "{\"technique\": \"straight\"}",
+        "correct_answer": "straight",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/VocalSet/audio/straight/f8_long_straight_i_01.wav",
+        "audio_start": 0.0,
+        "audio_end": -1,
+        "other": ""
+    }
+]

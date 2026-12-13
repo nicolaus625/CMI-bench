@@ -1,0 +1,1002 @@
+[
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "country",
+        "correct_answer": "country",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/country/country.00036.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"result\": \"classical\"}",
+        "correct_answer": "classical",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/classical/classical.00012.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "",
+        "correct_answer": "hiphop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/hiphop/hiphop.00052.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"classical\"}",
+        "correct_answer": "classical",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/classical/classical.00078.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Reggae",
+        "correct_answer": "reggae",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/reggae/reggae.00084.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "pop",
+        "correct_answer": "pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/pop/pop.00095.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"reggae\"}",
+        "correct_answer": "reggae",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/reggae/reggae.00048.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "metal",
+        "correct_answer": "metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/metal/metal.00073.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Disco",
+        "correct_answer": "disco",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/disco/disco.00082.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"classical\"}",
+        "correct_answer": "classical",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/classical/classical.00028.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Reggae",
+        "correct_answer": "reggae",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/reggae/reggae.00071.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "blues",
+        "correct_answer": "blues",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/blues/blues.00026.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Disco",
+        "correct_answer": "metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/metal/metal.00085.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "pop",
+        "correct_answer": "pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/pop/pop.00079.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "blues",
+        "correct_answer": "blues",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/blues/blues.00013.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"pop\"}",
+        "correct_answer": "pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/pop/pop.00093.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "hip-hop",
+        "correct_answer": "hiphop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/hiphop/hiphop.00065.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"audio_data\": \"\"}",
+        "correct_answer": "disco",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/disco/disco.00094.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "classical",
+        "correct_answer": "classical",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/classical/classical.00036.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"jazz\"}",
+        "correct_answer": "jazz",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/jazz/jazz.00087.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"blues\"}",
+        "correct_answer": "blues",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/blues/blues.00027.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "country",
+        "correct_answer": "blues",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/blues/blues.00023.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "blues",
+        "correct_answer": "blues",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/blues/blues.00025.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "blues",
+        "correct_answer": "blues",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/blues/blues.00016.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "rock",
+        "correct_answer": "metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/metal/metal.00074.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Disco",
+        "correct_answer": "disco",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/disco/disco.00085.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"pop\"}",
+        "correct_answer": "pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/pop/pop.00074.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"rock\"}",
+        "correct_answer": "rock",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/rock/rock.00042.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"disco\"}",
+        "correct_answer": "disco",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/disco/disco.00088.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "pop",
+        "correct_answer": "pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/pop/pop.00089.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "rock",
+        "correct_answer": "rock",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/rock/rock.00086.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "",
+        "correct_answer": "disco",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/disco/disco.00097.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "metal",
+        "correct_answer": "metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/metal/metal.00013.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "disco",
+        "correct_answer": "disco",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/disco/disco.00096.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"pop\"}",
+        "correct_answer": "disco",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/disco/disco.00087.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "rock",
+        "correct_answer": "rock",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/rock/rock.00046.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "rock",
+        "correct_answer": "rock",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/rock/rock.00035.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"jazz\"}",
+        "correct_answer": "reggae",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/reggae/reggae.00053.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "country",
+        "correct_answer": "country",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/country/country.00044.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"hip-hop\"}",
+        "correct_answer": "reggae",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/reggae/reggae.00039.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "blues",
+        "correct_answer": "blues",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/blues/blues.00017.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Disco",
+        "correct_answer": "disco",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/disco/disco.00081.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Disco",
+        "correct_answer": "pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/pop/pop.00072.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"hearing\": \"The music has a steady four-on-the-floor beat, characteristic hi-hats, and a rhythmic, danceable groove.\"}",
+        "correct_answer": "reggae",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/reggae/reggae.00036.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"hip-hop\"}",
+        "correct_answer": "hiphop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/hiphop/hiphop.00071.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"reggae\"}",
+        "correct_answer": "reggae",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/reggae/reggae.00038.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"jazz\"}",
+        "correct_answer": "jazz",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/jazz/jazz.00089.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"blues\"}",
+        "correct_answer": "blues",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/blues/blues.00069.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"classical\"}",
+        "correct_answer": "classical",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/classical/classical.00027.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"jazz\"}",
+        "correct_answer": "jazz",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/jazz/jazz.00086.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"analysis\": \"The song's upbeat tempo, rhythmic groove, and danceable style suggest it belongs to the disco genre.\"}",
+        "correct_answer": "metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/metal/metal.00029.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"pop\"}",
+        "correct_answer": "pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/pop/pop.00078.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "country",
+        "correct_answer": "country",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/country/country.00046.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "blues",
+        "correct_answer": "blues",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/blues/blues.00099.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"rock\"}",
+        "correct_answer": "metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/metal/metal.00038.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "country",
+        "correct_answer": "country",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/country/country.00058.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"pop\"}",
+        "correct_answer": "pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/pop/pop.00094.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "metal",
+        "correct_answer": "metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/metal/metal.00028.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "metal",
+        "correct_answer": "metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/metal/metal.00026.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "hip-hop",
+        "correct_answer": "hiphop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/hiphop/hiphop.00045.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "disco",
+        "correct_answer": "disco",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/disco/disco.00083.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Hip-hop",
+        "correct_answer": "hiphop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/hiphop/hiphop.00051.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "pop",
+        "correct_answer": "pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/pop/pop.00070.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"analysis_request\": \"Please analyze the given audio clip and determine which one of the following genres it belongs to: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\"}",
+        "correct_answer": "jazz",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/jazz/jazz.00096.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "rock",
+        "correct_answer": "rock",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/rock/rock.00044.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "country",
+        "correct_answer": "country",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/country/country.00048.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "country",
+        "correct_answer": "country",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/country/country.00040.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Jazz",
+        "correct_answer": "jazz",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/jazz/jazz.00075.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Hip-hop",
+        "correct_answer": "hiphop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/hiphop/hiphop.00044.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"jazz\"}",
+        "correct_answer": "rock",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/rock/rock.00015.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "rock",
+        "correct_answer": "rock",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/rock/rock.00037.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Disco",
+        "correct_answer": "disco",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/disco/disco.00069.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"pop\"}",
+        "correct_answer": "pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/pop/pop.00082.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"blues\"}",
+        "correct_answer": "blues",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/blues/blues.00020.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"hip-hop\"}",
+        "correct_answer": "hiphop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/hiphop/hiphop.00026.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"jazz\"}",
+        "correct_answer": "country",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/country/country.00030.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"hearing_request\": \"Please provide the audio clip so I can listen and identify the genre.\"}",
+        "correct_answer": "reggae",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/reggae/reggae.00037.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"query\": \"But I know that it's been worth the wait, it feels like springtime in winter, it feels like Christmas in June lyrics genre\"}",
+        "correct_answer": "pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/pop/pop.00013.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"pop\"}",
+        "correct_answer": "disco",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/disco/disco.00078.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Reggae",
+        "correct_answer": "reggae",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/reggae/reggae.00068.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"jazz\"}",
+        "correct_answer": "jazz",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/jazz/jazz.00095.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"classical\"}",
+        "correct_answer": "classical",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/classical/classical.00024.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "disco",
+        "correct_answer": "disco",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/disco/disco.00021.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "hip-hop",
+        "correct_answer": "hiphop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/hiphop/hiphop.00069.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"metal\"}",
+        "correct_answer": "metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/metal/metal.00022.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"analysis to=functions.analyze_audio}\"metal\"",
+        "correct_answer": "metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/metal/metal.00083.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "",
+        "correct_answer": "jazz",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/jazz/jazz.00097.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "rock",
+        "correct_answer": "metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/metal/metal.00032.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Disco",
+        "correct_answer": "disco",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/disco/disco.00062.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"jazz\"}",
+        "correct_answer": "blues",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/blues/blues.00066.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "disco",
+        "correct_answer": "reggae",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/reggae/reggae.00088.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"jazz\"}",
+        "correct_answer": "jazz",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/jazz/jazz.00094.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Rock",
+        "correct_answer": "rock",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/rock/rock.00088.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\":\"jazz\"}",
+        "correct_answer": "blues",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/blues/blues.00071.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"classical\"}",
+        "correct_answer": "classical",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/classical/classical.00021.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Hip-hop",
+        "correct_answer": "hiphop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/hiphop/hiphop.00062.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre_prediction\": \"pop\"}",
+        "correct_answer": "pop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/pop/pop.00076.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "Disco",
+        "correct_answer": "disco",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/disco/disco.00058.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "{\"genre\": \"hip-hop\"}",
+        "correct_answer": "hiphop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/hiphop/hiphop.00040.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \nGenres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n",
+        "response": "rock",
+        "correct_answer": "metal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/GTZAN/Data/genres_original/metal/metal.00031.wav",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    }
+]

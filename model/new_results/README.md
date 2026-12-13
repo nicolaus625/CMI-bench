@@ -1,17 +1,25 @@
-# New-instruction outputs
+# Model outputs (current instructions)
 
-Model outputs on the tasks whose instructions changed in PR #3:
+All model outputs under the current task instructions, one folder per model:
+`<model>/<model>_<task>.jsonl`, in the same format as `model/results/`.
+
+Nine tasks changed instructions in PR #3, so models were rerun on them:
 NSynth instrument and pitch, MedleyDB, Guzheng_Tech, GTZAN and Ballroom beat/downbeat, and Lyra place.
-Each file is under `<model>/<model>_<task>.jsonl`, in the same format as `model/results/`.
+The other tasks did not change, so their outputs are the existing runs.
 
 Only complete runs are included. Still running:
 - audio_flamingo3: Lyra_place
-- audio_reasoner: MedleyDB, Guzheng_Tech, all four beat/downbeat tasks
+- audio_reasoner: MTT, MedleyDB, Guzheng_Tech, all four beat/downbeat tasks
 - salmonn: MedleyDB, Nsynth_instrument, Nsynth_pitch
 
-Not rerun:
-- pengi: its `describe()` ignores the instruction.
+Not rerun on the changed tasks, so those tasks are left out for these models:
 - ltu / ltu_as: the weight links (Dropbox) are disabled.
-- gpt_audio: deferred.
+- gpt_audio: deferred. Its outputs are on a sampled subset of each task, and Arab-Andalusian mizan/nawba/tab and SongFormBench have not been run.
 
-Generation cap: `CMI_MAX_NEW_TOKENS=2048` (Audio Flamingo 1: 1024).
+pengi was not rerun because its `describe()` ignores the instruction, so all its outputs are included.
+
+Some sample counts differ between model groups because of skipped samples:
+- The newer models skip clips longer than 300 s or whose audio is unavailable, e.g. SDD 706/1106 and DSing 480/482.
+- A sample with a fatal CUDA error is skipped and listed in `model/results/<model>/*.fatal.json`.
+
+Generation cap on the rerun tasks: `CMI_MAX_NEW_TOKENS=2048` (Audio Flamingo 1: 1024).

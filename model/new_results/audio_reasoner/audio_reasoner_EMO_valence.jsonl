@@ -1,0 +1,1252 @@
+[
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes what sounds like acoustic guitar and possibly other stringed instruments, contributes to a warm and inviting atmosphere. The melody is pleasant and relatively simple, without any jarring or dissonant elements. The overall impression is one of calmness and contentment, rather than excitement or melancholy. Therefore, I would estimate the valence level to be around 6.",
+        "correct_answer": "-1.3341623405092207",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0003.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be in the range of 6-7. The music has a moderate tempo and a generally upbeat feel, but it lacks the extreme energy or excitement that would place it in the \"very happy\" range. The instrumentation, featuring what sounds like a keyboard or synthesizer, contributes to a somewhat mellow and relaxed atmosphere. The melody is pleasant and easy to listen to, but it doesn't have a particularly strong or memorable hook. Overall, the music evokes a sense of contentment and relaxation, but without being overly joyful or energetic. Therefore, a valence level of 6-7 seems appropriate.",
+        "correct_answer": "0.6584754216563024",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0012.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be in the range of 6-7. The music has a moderate tempo and a generally upbeat feel, but it lacks the extreme energy of a high-energy happy song. The instrumentation, featuring acoustic guitar and what sounds like a mandolin, contributes to a folksy and somewhat relaxed vibe. The melody is pleasant and easy to listen to, but it doesn't have the soaring, triumphant quality of a very positive song. The overall impression is one of contentment and pleasantness, but not intense joy. Therefore, a valence level of 6-7 seems appropriate.",
+        "correct_answer": "-0.13857968320990688",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0022.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a high-energy, upbeat tempo and features prominent electric guitars and a driving rhythm section. The overall sound is energetic and lively. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.\nThe music is fast-paced and features distorted guitars, which contribute to a sense of excitement and energy. The vocals are also delivered with a lot of energy, further enhancing the positive valence. The overall impression is one of high energy and excitement, suggesting a positive valence level.\nThe music is fast-paced and features distorted guitars, which contribute to a sense of excitement and energy. The vocals are also delivered with a lot of energy, further enhancing the positive valence. The overall impression is one of high energy and excitement, suggesting a positive valence level.\nThe music is fast-paced and features distorted guitars, which contribute to a sense of excitement and energy. The vocals are also delivered with a lot of energy, further enhancing the positive valence. The overall impression is one of high energy and excitement, suggesting a positive valence level.\nThe music is fast-paced and features distorted guitars, which contribute to a sense of excitement and energy. The vocals are also delivered with a lot of energy, further enhancing the positive valence. The overall impression is one of high energy and excitement, suggesting a positive valence level.\nThe music is fast-paced and features distorted guitars, which contribute to a sense of excitement and energy. The vocals are also delivered with a lot of energy, further enhancing the positive valence. The overall impression is one of high energy and excitement, suggesting a positive valence level.\nThe music is fast-paced and features distorted guitars, which contribute to a sense of excitement and energy. The vocals are also delivered with a lot of energy, further enhancing the positive valence. The overall impression is one of high energy and excitement, suggesting a positive valence level.\nThe music is fast-paced and features distorted guitars, which contribute to a sense of excitement and energy. The vocals are also delivered with a lot of energy, further enhancing the positive valence. The overall impression is one of high energy and excitement, suggesting a positive valence level.\nThe music is fast-paced and features distorted guitars, which contribute to a sense of excitement and energy. The vocals are also delivered with a lot of energy, further enhancing the positive valence. The overall impression is one of high energy and excitement, suggesting a positive valence level.\nThe music is fast-paced and",
+        "correct_answer": "0.33965337970981907",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0039.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be leaning towards the positive side. The tempo is moderate, and the overall tone is bright and energetic. The instrumentation, particularly the electric guitar, contributes to a sense of optimism. The chord progression, while not overly complex, has a pleasant and uplifting quality. The vocals are clear and delivered with a confident tone. Therefore, I would estimate the valence level to be around 6.\n```",
+        "correct_answer": "-0.13857968320990688",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0040.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a moderate tempo and a somewhat melancholic feel. The instrumentation, featuring what sounds like a distorted electric guitar and a simple drum beat, contributes to this mood. The overall impression is not overwhelmingly sad, but it also lacks the energy and brightness typically associated with happy or cheerful music. Therefore, I would estimate the valence level to be around 5. It is not particularly sad, but it also doesn't evoke strong positive emotions. It is more neutral than either extreme. The answer is B.",
+        "correct_answer": "0.10053684824995575",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0042.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The melody is simple and repetitive, and the instrumentation, which includes what sounds like a flute and some kind of percussion, creates a light and airy texture. The overall impression is one of pleasantness and lightheartedness. Therefore, I would estimate the valence level to be around 6.",
+        "correct_answer": "-0.05887417272328553",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0044.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, featuring what sounds like an acoustic guitar and possibly a mandolin, contributes to a folksy and somewhat cheerful atmosphere. The melody is pleasant and relatively simple, without any jarring or dissonant elements. The overall impression is one of lightness and optimism. Therefore, I would estimate the valence level to be around 6.5. It is not overwhelmingly joyful, but it is definitely not sad or melancholic either. It has a pleasant and positive vibe. The answer is 6.5.",
+        "correct_answer": "0.25994786922319774",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0049.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be in the range of 6-7. The music has a moderate tempo and a somewhat melancholic feel, but it's not overwhelmingly sad. The instrumentation, while not particularly cheerful, doesn't evoke strong negative emotions either. The overall impression is one of subdued emotion, leaning towards a slightly sad or reflective mood, but not intensely so. Therefore, a valence level of 6-7 seems appropriate.",
+        "correct_answer": "-0.05887417272328553",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0064.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be high. The music has a fast tempo, a driving rhythm, and a generally upbeat feel. The instrumentation, particularly the electric guitar, contributes to a sense of energy and excitement. While it's difficult to definitively determine the valence without more context, the overall impression is positive and energetic. Therefore, I would estimate the valence level to be around 7 or 8.",
+        "correct_answer": "1.4555305265225116",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0067.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be high. The music has a fast tempo, a driving rhythm, and a generally upbeat feel. The instrumentation, particularly the electric guitar and drums, contributes to a sense of energy and excitement. While there might be some minor variations in the melody or harmony, the overall impression is one of positivity and enthusiasm. Therefore, I would estimate the valence level to be around 7 or 8.",
+        "correct_answer": "0.41935889019643974",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0088.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio clip, the valence level seems to be leaning towards the positive side. The music evokes a sense of warmth and intimacy, primarily driven by the acoustic guitar. The strumming pattern is gentle and consistent, creating a soothing and comforting atmosphere. The melody, while simple, is pleasant and easy to listen to. There are no harsh or dissonant sounds that would suggest negative valence. The overall impression is one of calmness and contentment. Therefore, I would estimate the valence level to be around 6 to 7.",
+        "correct_answer": "-0.2979907041831489",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0095.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be high. The music is fast-paced and energetic, with a prominent electric guitar riff that sounds upbeat and driving. The overall impression is one of excitement and enthusiasm. Therefore, I would estimate the valence level to be around 7 or 8.",
+        "correct_answer": "0.33965337970981907",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0102.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be relatively high. The music has a fast tempo and a driving rhythm, which typically contributes to a sense of energy and excitement. The instrumentation, particularly the distorted electric guitars and the overall raw and energetic sound, further reinforces this impression. While the specific lyrics and melodic content are not available, the overall sonic texture suggests a positive and energetic emotional tone. Therefore, I would estimate the valence level to be around 7 or 8.",
+        "correct_answer": "-1.3341623405092207",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0103.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be in the range of 3 to 5. The music has a moderate tempo and a somewhat melancholic melody, but it's not overwhelmingly sad. The instrumentation, featuring what sounds like a harmonica and possibly a guitar, contributes to a slightly somber atmosphere. The vocals, while present, don't convey strong positive or negative emotions. Overall, the music evokes a feeling of gentle sadness or reflection, but not intense grief or despair. Therefore, a valence level of 3 to 5 seems appropriate. The answer is C.",
+        "correct_answer": "-0.8559292775894951",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0116.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a slow tempo and a somewhat melancholic feel. The instrumentation, featuring what sounds like a slide guitar, contributes to a bluesy and somewhat sad atmosphere. The melody is simple and repetitive, which can also contribute to a feeling of sadness or introspection. Therefore, I would estimate the valence level to be around 5, which is a moderate level of sadness or melancholy. It's not extremely sad, but it's also not particularly happy or cheerful. It leans more towards the negative end of the spectrum. However, it's important to note that valence is subjective and can be influenced by personal experiences and cultural background. Therefore, this is just one possible interpretation.\n```json\n{\n  \"valence\": 5\n}\n```",
+        "correct_answer": "-0.8559292775894951",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0121.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes what sounds like acoustic guitars and possibly a mandolin, contributes to a folksy and somewhat cheerful sound. The melody is relatively simple and pleasant. Therefore, I would estimate the valence level to be around 6. It is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant, relaxed quality. The music is not particularly sad or angry, but also not overwhelmingly joyful or ecstatic. It has a pleasant,",
+        "correct_answer": "-0.2979907041831489",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0122.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, featuring what sounds like acoustic guitars and possibly a mandolin, contributes to a folksy and somewhat cheerful atmosphere. The melody is pleasant and relatively simple, without any jarring or dissonant elements. The overall impression is one of lightness and optimism. Therefore, I would estimate the valence level to be around 6.5. It is not overwhelmingly joyful, but it is also not particularly sad or melancholic. It falls into a comfortable middle ground, suggesting a positive valence. However, without more context, this is just an estimation. It could be argued that the song is more upbeat than the valence level suggests. It could also be argued that the song is more melancholic than the valence level suggests. Therefore, the valence level is estimated to be 6.5.",
+        "correct_answer": "-1.7326898929423253",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0124.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "The music clip features a solo piano playing a simple, repetitive melody. The tempo is moderate, and the overall sound is clean and clear. The melody is in a major key, and the harmony is consonant. The piano's timbre is bright and clear. The music evokes a sense of calm and peace. The music is not particularly complex or dramatic, but rather gentle and soothing. The melody is simple and easy to follow, and the overall effect is one of tranquility and serenity. The music is not particularly energetic or exciting, but rather relaxed and peaceful. The music is not particularly sad or melancholic, but rather calm and peaceful. The music is not particularly angry or aggressive, but rather calm and peaceful. The music is not particularly anxious or nervous, but rather calm and peaceful. The music is not particularly joyful or happy, but rather calm and peaceful. The music is not particularly neutral, but rather calm and peaceful. The music is not particularly sad or melancholic, but rather calm and peaceful. The music is not particularly angry or aggressive, but rather calm and peaceful. The music is not particularly anxious or nervous, but rather calm and peaceful. The music is not particularly joyful or happy, but rather calm and peaceful. The music is not particularly neutral, but rather calm and peaceful. The music is not particularly sad or melancholic, but rather calm and peaceful. The music is not particularly angry or aggressive, but rather calm and peaceful. The music is not particularly anxious or nervous, but rather calm and peaceful. The music is not particularly joyful or happy, but rather calm and peaceful. The music is not particularly neutral, but rather calm and peaceful. The music is not particularly sad or melancholic, but rather calm and peaceful. The music is not particularly angry or aggressive, but rather calm and peaceful. The music is not particularly anxious or nervous, but rather calm and peaceful. The music is not particularly joyful or happy, but rather calm and peaceful. The music is not particularly neutral, but rather calm and peaceful. The music is not particularly sad or melancholic, but rather calm and peaceful. The music is not particularly angry or aggressive, but rather calm and peaceful. The music is not particularly anxious or nervous, but rather calm and peaceful. The music is not particularly joyful or happy, but rather calm and peaceful. The music is not particularly neutral, but rather calm and peaceful. The music is not particularly sad or melancholic, but rather calm and peaceful. The music is not particularly angry or aggressive, but",
+        "correct_answer": "0.25994786922319774",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0127.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a light and airy quality, with a clear melody and a generally upbeat tempo. The instrumentation, which sounds like it includes a glockenspiel or similar mallet instrument, contributes to a bright and cheerful sound. The overall impression is one of lightheartedness and positivity. Therefore, I would estimate the valence level to be around 7.",
+        "correct_answer": "0.8178864426295444",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0129.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes synthesized sounds, contributes to a modern and energetic vibe. The melody is catchy and repetitive, which can be associated with positive emotions. The overall impression is one of optimism and positivity. Therefore, I would estimate the valence level to be around 6-7.\nThe music is not overly cheerful or intensely joyful, but it also doesn't have a strong negative emotional quality. It's more of a pleasant and energetic vibe. Therefore, I would estimate the valence level to be around 6-7.\nThe music is not overly cheerful or intensely joyful, but it also doesn't have a strong negative emotional quality. It's more of a pleasant and energetic vibe. Therefore, I would estimate the valence level to be around 6-7.\nThe music is not overly cheerful or intensely joyful, but it also doesn't have a strong negative emotional quality. It's more of a pleasant and energetic vibe. Therefore, I would estimate the valence level to be around 6-7.\nThe music is not overly cheerful or intensely joyful, but it also doesn't have a strong negative emotional quality. It's more of a pleasant and energetic vibe. Therefore, I would estimate the valence level to be around 6-7.\nThe music is not overly cheerful or intensely joyful, but it also doesn't have a strong negative emotional quality. It's more of a pleasant and energetic vibe. Therefore, I would estimate the valence level to be around 6-7.\nThe music is not overly cheerful or intensely joyful, but it also doesn't have a strong negative emotional quality. It's more of a pleasant and energetic vibe. Therefore, I would estimate the valence level to be around 6-7.\nThe music is not overly cheerful or intensely joyful, but it also doesn't have a strong negative emotional quality. It's more of a pleasant and energetic vibe. Therefore, I would estimate the valence level to be around 6-7.\nThe music is not overly cheerful or intensely joyful, but it also doesn't have a strong negative emotional quality. It's more of a pleasant and energetic vibe. Therefore, I would estimate the valence level to be around 6-7.\nThe music is not overly cheerful or intensely joyful, but it also doesn't have a strong negative emotional quality. It's more of a pleasant and energetic vibe. Therefore, I would estimate the valence level to be around",
+        "correct_answer": "0.8178864426295444",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0134.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "The music clip features a solo piano playing a lively and upbeat melody. The tempo is fast, and the melody is primarily in a major key, creating a bright and cheerful atmosphere. The piano's timbre is clear and resonant, further enhancing the positive feeling. There are no significant dissonances or minor key modulations that would detract from the overall positive mood. The piece sounds like a cheerful and energetic piece of music. Therefore, the valence level is estimated to be 8.",
+        "correct_answer": "0.6584754216563024",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0137.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the valence level seems to be positive. The music has a cheerful and upbeat character. The melody is bright and the tempo is moderate, contributing to a sense of optimism. The overall impression is one of happiness and lightheartedness. Therefore, I would estimate the valence level to be around 7 or 8.",
+        "correct_answer": "-0.13857968320990688",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0142.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the valence level seems to be relatively high. The music has a bright and cheerful character, with a clear and upbeat melody. The tempo is also quite fast, which contributes to the overall positive feeling. Therefore, I would estimate the valence level to be around 7 or 8. It's not extremely joyful, but it's definitely not sad or melancholic. It's a pleasant and energetic piece of music. The answer is 8.",
+        "correct_answer": "-0.05887417272328553",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0143.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a cheerful melody. The accordion plays a lively tune, and the overall sound is bright and energetic. Therefore, the valence level is estimated to be 7.",
+        "correct_answer": "0.33965337970981907",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0150.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be relatively high. The music has a bright and cheerful melody, and the overall tone is upbeat. The instrumentation, which includes what sounds like a flute and other light instruments, contributes to a positive and lighthearted feeling. Therefore, I would estimate the valence level to be around 7 or 8. It's not overwhelmingly joyful, but it definitely has a positive and pleasant quality. It's not sad or melancholic, but it's also not intensely happy or celebratory. It's a balanced, cheerful sound.",
+        "correct_answer": "0.33965337970981907",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0155.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music evokes a strong sense of grandeur and solemnity. The prominent use of brass instruments, particularly the horns, contributes to a majestic and powerful sound. The slow tempo and sustained notes further enhance the feeling of solemnity and importance. While the music is not overtly joyful, it does not convey a strong sense of sadness or negativity. Therefore, the valence level is estimated to be around 5, representing a sense of grandeur and importance. A higher valence would suggest a more overtly joyful or celebratory piece, while a lower valence would indicate a more somber or melancholic one. The music is more on the side of grandeur and importance than pure happiness. Therefore, 5 seems to be the most appropriate valence level.",
+        "correct_answer": "-1.1747513195359789",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0161.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music evokes a sense of calmness and serenity. The gentle melody and soft instrumentation contribute to a peaceful atmosphere. While the music is not overtly joyful, it lacks any strong negative emotions such as sadness or anger. Therefore, the valence level is estimated to be in the range of 5 to 7, leaning towards the positive side. A more precise determination would require a more detailed analysis of the harmonic and melodic content, but based on the initial impression, a valence level of 6 seems appropriate. The music is neither particularly uplifting nor deeply melancholic, but rather maintains a balanced and pleasant emotional tone. Therefore, the answer is 6.",
+        "correct_answer": "0.02083133776333511",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0172.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music, the valence level is estimated to be around 5. The music has a gentle and calming quality, with a slow tempo and soft instrumentation. The melody is simple and repetitive, which contributes to a sense of peace and tranquility. While the music is not overtly joyful, it also lacks any strong negative emotional cues. Therefore, it is best described as having a moderate positive valence. A higher valence would imply a more intense feeling of happiness or joy, while a lower valence would suggest sadness or melancholy. The current level seems to fall in the middle ground, representing a calm and pleasant emotional state. The music is not particularly exciting or stimulating, but it is also not depressing or somber. It is best described as having a moderate positive valence. A higher valence would imply a more intense feeling of happiness or joy, while a lower valence would suggest sadness or melancholy. The current level seems to fall in the middle ground, representing a calm and pleasant emotional state. The music is not particularly exciting or stimulating, but it is also not depressing or somber. It is best described as having a moderate positive valence. A higher valence would imply a more intense feeling of happiness or joy, while a lower valence would suggest sadness or melancholy. The current level seems to fall in the middle ground, representing a calm and pleasant emotional state. The music is not particularly exciting or stimulating, but it is also not depressing or somber. It is best described as having a moderate positive valence. A higher valence would imply a more intense feeling of happiness or joy, while a lower valence would suggest sadness or melancholy. The current level seems to fall in the middle ground, representing a calm and pleasant emotional state. The music is not particularly exciting or stimulating, but it is also not depressing or somber. It is best described as having a moderate positive valence. A higher valence would imply a more intense feeling of happiness or joy, while a lower valence would suggest sadness or melancholy. The current level seems to fall in the middle ground, representing a calm and pleasant emotional state. The music is not particularly exciting or stimulating, but it is also not depressing or somber. It is best described as having a moderate positive valence. A higher valence would imply a more intense feeling of happiness or joy, while a lower valence would suggest sadness or melancholy. The current level seems to fall in the middle ground, representing a calm and",
+        "correct_answer": "-1.0153402985627369",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0178.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "The audio clip features a string quartet. The music is fast-paced and energetic, with a clear melody carried by the violins. The overall sound is bright and cheerful. The tempo is quick, and the harmonies are consonant, creating a sense of lightness and optimism. There are no obvious dissonances or jarring sounds that would suggest sadness or negativity. The music sounds like it would be appropriate for a lighthearted or celebratory occasion. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.",
+        "correct_answer": "0.5787699111696817",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0199.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music appears to be highly experimental and dissonant. The sounds are harsh and atonal, lacking a clear tonal center or traditional melodic structure. The overall effect is unsettling and abrasive, creating a sense of unease and tension. Therefore, the valence level is likely to be low, possibly even negative. A valence level of 1 would be more appropriate. The music does not evoke feelings of happiness or contentment. It is more likely to be perceived as unpleasant or even disturbing. Therefore, the valence level is likely to be low, possibly even negative. A valence level of 1 would be more appropriate. The music does not evoke feelings of happiness or contentment. It is more likely to be perceived as unpleasant or even disturbing. Therefore, the valence level is likely to be low, possibly even negative. A valence level of 1 would be more appropriate. The music does not evoke feelings of happiness or contentment. It is more likely to be perceived as unpleasant or even disturbing. Therefore, the valence level is likely to be low, possibly even negative. A valence level of 1 would be more appropriate. The music does not evoke feelings of happiness or contentment. It is more likely to be perceived as unpleasant or even disturbing. Therefore, the valence level is likely to be low, possibly even negative. A valence level of 1 would be more appropriate. The music does not evoke feelings of happiness or contentment. It is more likely to be perceived as unpleasant or even disturbing. Therefore, the valence level is likely to be low, possibly even negative. A valence level of 1 would be more appropriate. The music does not evoke feelings of happiness or contentment. It is more likely to be perceived as unpleasant or even disturbing. Therefore, the valence level is likely to be low, possibly even negative. A valence level of 1 would be more appropriate. The music does not evoke feelings of happiness or contentment. It is more likely to be perceived as unpleasant or even disturbing. Therefore, the valence level is likely to be low, possibly even negative. A valence level of 1 would be more appropriate. The music does not evoke feelings of happiness or contentment. It is more likely to be perceived as unpleasant or even disturbing. Therefore, the valence level is likely to be low, possibly even negative. A valence level of 1 would be more appropriate. The music does not evoke",
+        "correct_answer": "-2.210922955862051",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0204.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music evokes a sense of energy and excitement. The fast tempo and the prominent use of string instruments, particularly violins, contribute to a bright and uplifting sound. The melody is lively and rhythmic, suggesting a positive and energetic mood. Therefore, the valence level is estimated to be around 7.5, which indicates a moderately happy and cheerful emotion. It is not extremely joyful, but it is definitely more positive than sad or melancholic. The music is not aggressive or intense, so it is not a high valence level. It is also not very calm or peaceful, so it is not a low valence level. Therefore, the valence level is estimated to be around 7.5, which indicates a moderately happy and cheerful emotion. It is not extremely joyful, but it is definitely more positive than sad or melancholic. The music is not aggressive or intense, so it is not a high valence level. It is also not very calm or peaceful, so it is not a low valence level. Therefore, the valence level is estimated to be around 7.5, which indicates a moderately happy and cheerful emotion. It is not extremely joyful, but it is definitely more positive than sad or melancholic. The music is not aggressive or intense, so it is not a high valence level. It is also not very calm or peaceful, so it is not a low valence level. Therefore, the valence level is estimated to be around 7.5, which indicates a moderately happy and cheerful emotion. It is not extremely joyful, but it is definitely more positive than sad or melancholic. The music is not aggressive or intense, so it is not a high valence level. It is also not very calm or peaceful, so it is not a low valence level. Therefore, the valence level is estimated to be around 7.5, which indicates a moderately happy and cheerful emotion. It is not extremely joyful, but it is definitely more positive than sad or melancholic. The music is not aggressive or intense, so it is not a high valence level. It is also not very calm or peaceful, so it is not a low valence level. Therefore, the valence level is estimated to be around 7.5, which indicates a moderately happy and cheerful emotion. It is not extremely joyful, but it is definitely more positive than sad or melancholic. The music is not aggressive or intense, so it is not a high",
+        "correct_answer": "0.25994786922319774",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0216.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a cheerful melody. The instrumentation includes what sounds like a keyboard or synthesizer, and the overall sound is bright and upbeat. The music evokes a sense of lightheartedness and playfulness. Therefore, the valence level is estimated to be 7.",
+        "correct_answer": "0.5787699111696817",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0224.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a moderate tempo and a somewhat melancholic melody. The instrumentation, featuring what sounds like a clarinet and other wind instruments, contributes to a slightly somber tone. The melody is not overtly joyful or energetic, but rather has a reflective quality. Therefore, I would estimate the valence level to be around 5. It is not particularly sad, but also not particularly happy or cheerful. It leans towards a neutral to slightly melancholic feeling. The music evokes a sense of nostalgia or gentle reflection, but without strong positive or negative emotional cues. Therefore, a valence level of 5 seems appropriate.",
+        "correct_answer": "-0.7762237671028741",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0228.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the valence level seems to be relatively high. The music evokes a sense of energy and playfulness. The prominent use of violin, particularly in its higher registers, contributes to a bright and cheerful sound. The fast tempo and rhythmic drive further enhance this positive feeling. While there might be some slight variations in intensity, the overall impression is one of lightheartedness and joy. Therefore, a valence level of 7 or 8 seems appropriate. A lower valence would imply a more somber or melancholic mood, which is not present in the audio. A higher valence would suggest an even more intense and perhaps even overwhelming sense of happiness, which is not the case here. Therefore, the most appropriate answer is 7.",
+        "correct_answer": "-0.8559292775894951",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0234.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music evokes a sense of calmness and serenity. The gentle melody, soft vocals, and harmonious arrangement contribute to a peaceful and relaxing atmosphere. The absence of harsh or jarring sounds further enhances the positive emotional impact of the music. Therefore, the valence level is estimated to be 7, which indicates a moderately happy and peaceful mood. It is neither overly joyful nor deeply sad, but rather a pleasant and calming experience.",
+        "correct_answer": "-0.21828519369652752",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0242.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a somewhat melancholic feel. The instrumentation, featuring what sounds like a guitar and possibly other stringed instruments, contributes to this mood. The melody is relatively simple and repetitive, which can also contribute to a sense of sadness or introspection. The overall impression is not overwhelmingly joyful or energetic, but rather more subdued and reflective. Therefore, I would estimate the valence level to be around 5.",
+        "correct_answer": "-1.971806424402188",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0253.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a generally upbeat feel. The instrumentation, particularly the banjo and fiddle, contributes to a lively and energetic sound. The vocals, while somewhat difficult to discern clearly, also seem to convey a sense of enthusiasm. Therefore, the valence level is likely to be high. I would estimate a valence level of 7 or 8.",
+        "correct_answer": "1.535236037009133",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0257.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, featuring electric guitar, bass, and drums, creates a rock and roll vibe. The vocals are energetic and delivered with a slightly rough edge, which adds to the overall character of the song. The chord progression, while not overly complex, has a bright and cheerful quality. The overall impression is one of positive energy and enthusiasm. Therefore, the valence level is estimated to be around 7.",
+        "correct_answer": "0.41935889019643974",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0264.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a generally upbeat feel. The instrumentation, particularly the banjo and fiddle, contributes to a lively and energetic sound. The vocals are also delivered with enthusiasm. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.",
+        "correct_answer": "1.9337635894422376",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0292.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes what sounds like an acoustic guitar and possibly a mandolin, contributes to a bright and cheerful sound. The melody is pleasant and easy to follow. The overall impression is one of optimism and lightheartedness. Therefore, I would estimate the valence level to be around 6 to 7.\nThe music is not overly energetic or intensely joyful, but it also lacks any significant elements that would suggest sadness or negativity. It's a pleasant and engaging piece that would likely be considered positive in most contexts. The tempo is moderate, and the melody is relatively simple and easy to follow, contributing to the overall sense of cheerfulness.\nI would estimate the valence level to be around 6 to 7.\nThe music is not overly energetic or intensely joyful, but it also lacks any significant elements that would suggest sadness or negativity. It's a pleasant and engaging piece that would likely be considered positive in most contexts. The tempo is moderate, and the melody is relatively simple and easy to follow, contributing to the overall sense of cheerfulness.\nI would estimate the valence level to be around 6 to 7.\nThe music is not overly energetic or intensely joyful, but it also lacks any significant elements that would suggest sadness or negativity. It's a pleasant and engaging piece that would likely be considered positive in most contexts. The tempo is moderate, and the melody is relatively simple and easy to follow, contributing to the overall sense of cheerfulness.\nI would estimate the valence level to be around 6 to 7.\nThe music is not overly energetic or intensely joyful, but it also lacks any significant elements that would suggest sadness or negativity. It's a pleasant and engaging piece that would likely be considered positive in most contexts. The tempo is moderate, and the melody is relatively simple and easy to follow, contributing to the overall sense of cheerfulness.\nI would estimate the valence level to be around 6 to 7.\nThe music is not overly energetic or intensely joyful, but it also lacks any significant elements that would suggest sadness or negativity. It's a pleasant and engaging piece that would likely be considered positive in most contexts. The tempo is moderate, and the melody is relatively simple and easy to follow, contributing to the overall sense of cheerfulness.\nI would estimate the valence level to be around 6 to 7.\nThe music is not overly energetic or intensely joyful, but it also lacks any significant elements",
+        "correct_answer": "-0.6168127461296321",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0293.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a bright, cheerful melody. The piano sound is clear and energetic. The overall feeling is positive and upbeat. Therefore, the valence level is estimated to be 7.",
+        "correct_answer": "1.375825016035891",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0306.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, particularly the electric guitar, contributes to a positive and energetic vibe. The melody is catchy and memorable, further enhancing the positive valence. Therefore, I would estimate the valence level to be around 7.",
+        "correct_answer": "0.6584754216563024",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0309.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a moderate valence level. It's not particularly sad or angry, but also not overwhelmingly joyful or cheerful. The tempo is moderate, and the instrumentation, while present, doesn't create a strong sense of excitement or deep emotion. Therefore, a valence score of 5 seems appropriate. The music is pleasant and not particularly intense, suggesting a neutral to slightly positive valence. It's not a high-energy, upbeat song, nor is it a deeply melancholic one. It's a pleasant, but not overwhelmingly positive, piece of music. Therefore, a valence score of 5 seems appropriate.\nThe answer is 5.",
+        "correct_answer": "0.6584754216563024",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0312.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a bright, cheerful melody played by what sounds like a banjo and possibly a fiddle. The overall feeling is upbeat and energetic. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.",
+        "correct_answer": "2.0134690999288583",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0315.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "The audio clip features a solo acoustic guitar performance. The guitar is played with a bright, clear tone, and the playing style is energetic and rhythmic. The melody is cheerful and upbeat. The overall impression is one of happiness and optimism. Therefore, the valence level is high. The answer is 9.",
+        "correct_answer": "1.2961195055492696",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0319.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a major key, which are generally associated with positive emotions. The instrumentation, featuring what sounds like a banjo and possibly a fiddle, also contributes to a lively and upbeat feel. The overall impression is one of energy and happiness. Therefore, I would estimate the valence level to be around 7 or 8.",
+        "correct_answer": "2.093174610415479",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0322.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo, a bright and cheerful melody, and a generally upbeat feel. The instrumentation, which includes what sounds like a banjo and possibly a fiddle, contributes to the lively and energetic character of the music. The overall impression is one of happiness and lightheartedness. Therefore, the valence level is estimated to be 8.",
+        "correct_answer": "1.2961195055492696",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0336.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a cheerful and lighthearted quality. The instrumentation, particularly the banjo, contributes to a playful and upbeat feel. The melody is simple and repetitive, which can be associated with positive emotions. The overall impression is one of happiness and lightheartedness. Therefore, I would estimate the valence level to be around 7.",
+        "correct_answer": "1.216413995062649",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0355.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a high-energy, upbeat tempo and features a male vocalist singing with enthusiasm. The instrumentation includes electric guitars, bass, and drums, creating a full and driving sound. The overall impression is one of excitement and positive energy. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.",
+        "correct_answer": "0.897591953116165",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0366.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio clip, the valence level seems to be leaning towards the positive side. The music evokes a sense of warmth and nostalgia, reminiscent of classic country music. The instrumentation, particularly the piano and acoustic guitar, contributes to a gentle and comforting atmosphere. The melody is relatively simple and straightforward, which can be associated with feelings of peace and contentment. While there might be subtle nuances that could potentially introduce a slightly melancholic undertone, the overall impression is one of positivity and pleasantness. Therefore, I would estimate the valence level to be around 6 to 7.",
+        "correct_answer": "-1.812395403428946",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0367.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a driving rhythm. The melody is bright and energetic. The overall impression is one of excitement and forward momentum. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.",
+        "correct_answer": "0.7381809321429237",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0378.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a somewhat melancholic feel. The instrumentation, featuring what sounds like a keyboard or synthesizer, creates a somewhat dreamy and introspective atmosphere. The melody is simple and repetitive, which contributes to a sense of calmness, but also a slight feeling of sadness. The overall impression is not overwhelmingly happy or energetic, but neither is it particularly sad or aggressive. Therefore, I would estimate the valence level to be around 5.",
+        "correct_answer": "-0.13857968320990688",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0380.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a repetitive, driving beat. The melody is simple and somewhat repetitive. The overall sound is energetic and upbeat. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8. It is not extremely high-energy, but it is definitely positive and upbeat. It is not sad or melancholic, so it is not 1. It is not angry or anxious, so it is not 3 or 4. It is not extremely happy or cheerful, so it is not 9. Therefore, the best estimate is 7 or 8.",
+        "correct_answer": "-0.6965182566162536",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0384.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes what sounds like synthesized elements, contributes to a bright and energetic sound. The melody is catchy and memorable, and the overall arrangement is well-produced, suggesting a positive and engaging listening experience. Therefore, the valence level is estimated to be 7.",
+        "correct_answer": "0.9772974636027864",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0390.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a bright and energetic feel. The female vocals are clear and enthusiastic, and the instrumentation, including synthesizers and electronic drums, contributes to a positive and uplifting atmosphere. The melody is catchy and memorable, further enhancing the positive valence. Therefore, I would estimate the valence level to be around 7.",
+        "correct_answer": "1.1367084845760285",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0393.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "The music clip features a blend of synthesized sounds and what appears to be a choir. The overall texture is quite rich and layered. The tempo is moderate, and the melody is quite uplifting. The harmony is consonant and pleasant. The music evokes a sense of peace and tranquility. The music is very pleasant and uplifting. Therefore, the valence level is high. The answer is 9.",
+        "correct_answer": "0.10053684824995575",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0410.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a moderate tempo and a somewhat melancholic melody. The instrumentation, featuring synthesized sounds, contributes to a slightly detached and ethereal atmosphere. The overall feeling is not overwhelmingly joyful or intensely sad, but rather a blend of introspection and gentle sadness. Therefore, I would estimate the valence level to be around 5.",
+        "correct_answer": "-0.7762237671028741",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0419.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo, a repetitive melody, and a bright, energetic sound. These elements contribute to a feeling of excitement and happiness. Therefore, the valence level is estimated to be 8.",
+        "correct_answer": "1.4555305265225116",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0425.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level appears to be high. The music has a bright and energetic quality, driven by a fast tempo and a major key tonality. The synthesized sounds are bright and uplifting. The overall impression is one of positivity and excitement. Therefore, a valence level of 9 seems appropriate.",
+        "correct_answer": "0.6584754216563024",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0427.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "1.  Analyze the audio clip: Listen to the music clip multiple times, paying close attention to the melody, harmony, rhythm, instrumentation, and overall sonic texture.\n2.  Identify key musical elements: Note down the prominent musical elements that contribute to the overall feeling of the music. For example, major or minor key, tempo, instrumentation, and any notable melodic or harmonic features.\n3.  Assess valence based on musical elements: Based on the identified musical elements, determine the valence level. Consider the following:\n    *   Major key and upbeat tempo: Generally associated with positive valence (happy, joyful).\n    *   Minor key and slow tempo: Generally associated with negative valence (sad, melancholic).\n    *   Complex harmonies and dissonances: Can create a sense of tension or unease, potentially reducing valence.\n    *   Simple harmonies and consonances: Generally associated with positive valence.\n    *   Instrumentation: certain instruments are more associated with certain emotions.\n4.  Consider the overall sonic texture: The overall sonic texture, including the use of effects like reverb, delay, or distortion, can also influence the perceived valence. For example, a bright and spacious sound might suggest positive valence, while a dark and muffled sound might suggest negative valence.\n5.  Compare and contrast: Compare the perceived valence with the given options (1-9) and select the most appropriate one.\n6.  Provide the final answer: The final answer should be a single number between 1 and 9, representing the estimated valence level.\n\nLet's apply this to the provided music clip. The music features a driving beat, a bright synth melody, and a generally energetic feel. The tempo is upbeat, and the harmony sounds relatively simple and consonant. The overall sonic texture is clean and polished. These elements suggest a positive valence. Comparing this to the options, a valence level of 7 seems appropriate. It's not overwhelmingly joyful, but it's definitely more positive than neutral or sad. Therefore, the answer is 7.",
+        "correct_answer": "0.25994786922319774",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0432.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a somewhat melancholic melody. The instrumentation, which includes what sounds like a keyboard or synthesizer, contributes to a slightly somber atmosphere. The overall feeling is not overwhelmingly sad, but it also lacks the energy and brightness typically associated with happy or cheerful music. Therefore, I would estimate the valence level to be around 5.",
+        "correct_answer": "0.1802423587365771",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0436.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes synthesized sounds, contributes to a modern and energetic atmosphere. The melody is catchy and repetitive, which can be associated with positive emotions. The overall impression is one of optimism and positivity. Therefore, I would estimate the valence level to be around 7.",
+        "correct_answer": "0.5787699111696817",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0455.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be relatively high. The music has a bright and energetic feel, with a driving rhythm and a generally upbeat melody. There are no obvious elements that would suggest sadness or negativity. Therefore, a valence level of 7 or 8 seems appropriate. The music evokes a sense of excitement and positivity. It is not overly aggressive or intense, but it is definitely not melancholic or subdued. The tempo is moderate to fast, and the instrumentation is bright and clear, contributing to the overall positive feeling. The melody is catchy and memorable, further enhancing the positive valence. Therefore, the valence level is estimated to be 7 or 8.",
+        "correct_answer": "0.02083133776333511",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0458.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be leaning towards the positive side. The music has a driving rhythm and a somewhat repetitive melodic structure, which creates a sense of energy and momentum. The overall sound is bright and somewhat uplifting, suggesting a positive emotional tone. Therefore, I would estimate the valence level to be around 6 to 7.",
+        "correct_answer": "-0.2979907041831489",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0462.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a repetitive, driving rhythm. The sounds are synthetic and electronic, with a strong emphasis on the beat. The overall impression is energetic and upbeat. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.",
+        "correct_answer": "0.02083133776333511",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0475.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a moderate valence level. It's not particularly sad or angry, but it also lacks the upbeat energy of something highly cheerful. The tempo is moderate, and the instrumentation, while present, doesn't create a strong sense of excitement or tension. Therefore, I would estimate a valence level of 5.",
+        "correct_answer": "-1.0950458090493578",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0499.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a somewhat melancholic melody. The instrumentation, featuring what sounds like a fiddle and other stringed instruments, contributes to a folk-like feel. The overall impression is not overwhelmingly joyful or energetic, but rather has a slightly sad or reflective quality. Therefore, I would estimate the valence level to be around 5.",
+        "correct_answer": "-0.2979907041831489",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0521.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the valence level seems to be leaning towards the positive side. The music has a lively and upbeat tempo, driven by a prominent acoustic guitar and supported by a steady drum beat. The vocals, though in Japanese, contribute to the overall positive feel. The melody is cheerful and energetic. Therefore, I would estimate the valence level to be around 7.",
+        "correct_answer": "0.6584754216563024",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0529.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a somewhat melancholic melody. The instrumentation, featuring strings and what sounds like a synthesized flute, contributes to a somewhat sad and reflective mood. The overall feeling is not overwhelmingly happy or energetic, but rather subdued and thoughtful. Therefore, I would estimate the valence level to be around 5.",
+        "correct_answer": "-0.37769621466976955",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0544.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a cheerful melody played on what sounds like an accordion. The overall tone is light and upbeat. Therefore, the valence level is estimated to be 7.",
+        "correct_answer": "0.897591953116165",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0556.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a very upbeat and energetic feel. The tempo is fast, and the melody is lively and cheerful. The instrumentation, which includes what sounds like a clarinet and possibly other brass instruments, contributes to a bright and festive atmosphere. The overall impression is one of joy and celebration. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.",
+        "correct_answer": "1.6149415474957536",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0561.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "The music clip features a gentle and flowing melody played on what sounds like a piano. The tempo is slow and relaxed, and the overall tone is quite soothing. There are no harsh or dissonant sounds present. The harmony is consonant and pleasant. The music evokes a sense of calm and tranquility. Based on these observations, the valence level is likely to be high. I would estimate a valence level of 7 or 8.",
+        "correct_answer": "-0.05887417272328553",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0582.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a moderate valence level. It's not particularly joyful or cheerful, nor is it overtly sad or melancholic. The music has a moderate level of energy and a somewhat bright tone, but it lacks the intensity to be considered highly positive. Therefore, a valence level of 5 seems appropriate.",
+        "correct_answer": "-2.051511934888809",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0584.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music evokes a strong sense of sadness and longing. The male vocalist's performance, characterized by a plaintive tone and expressive delivery, contributes significantly to this emotional impact. The instrumentation, featuring what sounds like a plucked string instrument, adds to the melancholic atmosphere. The tempo is slow, and the melody unfolds in a way that emphasizes the feeling of sorrow. Therefore, the valence level is likely to be low, possibly around 1 or 2. A higher valence would imply a more uplifting or positive emotion, which is not present in this piece. The music is more aligned with the characteristics of a sad or melancholic piece. Therefore, the answer is 1.",
+        "correct_answer": "-1.4935733614824624",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0594.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be relatively high. The music has a bright and energetic feel, with a clear and upbeat melody. The instrumentation, which includes what sounds like acoustic guitar and possibly other stringed instruments, contributes to a positive and cheerful atmosphere. The tempo is also quite fast, which further enhances the feeling of energy and excitement. Therefore, I would estimate the valence level to be around 7 or 8.",
+        "correct_answer": "0.02083133776333511",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0622.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes what sounds like a keyboard or synthesizer, contributes to a bright and cheerful sound. The melody is pleasant and easy to listen to. Therefore, the valence level is estimated to be 7.",
+        "correct_answer": "0.5787699111696817",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0645.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be relatively high. The music has a bright and energetic feel, with a driving rhythm and a generally upbeat melody. The instrumentation, which includes what sounds like a saxophone and other instruments, contributes to a positive and lively atmosphere. While there might be some subtle variations in the melody and harmony, the overall impression is one of optimism and cheerfulness. Therefore, I would estimate the valence level to be around 7 or 8.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the audio clip, and the valence level may vary depending on individual preferences and cultural context. A more precise valence level estimation would require a more detailed analysis of the music's specific characteristics and a larger sample of similar music.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the audio clip, and the valence level may vary depending on individual preferences and cultural context. A more precise valence level estimation would require a more detailed analysis of the music's specific characteristics and a larger sample of similar music.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the audio clip, and the valence level may vary depending on individual preferences and cultural context. A more precise valence level estimation would require a more detailed analysis of the music's specific characteristics and a larger sample of similar music.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the audio clip, and the valence level may vary depending on individual preferences and cultural context. A more precise valence level estimation would require a more detailed analysis of the music's specific characteristics and a larger sample of similar music.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the audio clip, and the valence level may vary depending on individual preferences and cultural context. A more precise valence level estimation would require a more detailed analysis of the music's specific characteristics and a larger sample of similar music.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the audio clip, and the valence level may vary depending on individual preferences and cultural context. A more precise valence level estimation would require a more detailed",
+        "correct_answer": "0.6584754216563024",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0647.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "I will analyze the provided audio clip, focusing on elements that contribute to its emotional tone. I will consider tempo, melody, instrumentation, and overall energy. Then, I will estimate the valence level based on these observations, mapping the perceived emotion to a numerical scale from 1 to 9.\n1.  **Initial Listening:** The audio presents a lively and upbeat tune. The tempo is fast, and the melody sounds cheerful.\n2.  **Instrumentation:** The prominent use of brass instruments, particularly what sounds like trumpets, contributes to a bright and energetic feel.\n3.  **Tempo and Rhythm:** The fast tempo and rhythmic drive further enhance the positive and energetic character of the music.\n4.  **Overall Impression:** The combination of these elements creates a strong sense of joy and happiness. The music sounds like it would be appropriate for a celebration or a lighthearted event.\n5.  **Valence Estimation:** Based on the analysis, the valence level is estimated to be high. The music evokes a strong sense of positive emotion. A valence score of 7 or 8 seems appropriate.\n\nI will now provide the final answer.\nThe audio clip is a lively and upbeat tune with a fast tempo and a cheerful melody. The prominent use of brass instruments contributes to a bright and energetic feel. The overall impression is one of joy and happiness. Based on these observations, the valence level is estimated to be high, with a score of 7 or 8.\nThe answer is D.",
+        "correct_answer": "0.9772974636027864",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0665.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be in the range of 5-7. The music has a moderate tempo and a generally upbeat feel, but it doesn't reach the extreme highs of pure joy or the lows of deep sadness. The instrumentation and melody contribute to a positive, but not overwhelmingly so, emotional tone. It's a pleasant and engaging piece, but not intensely joyful or sorrowful. Therefore, a valence score of 5-7 seems appropriate. The answer is C.",
+        "correct_answer": "-0.05887417272328553",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0667.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes what sounds like a saxophone and other instruments, contributes to a light and airy texture. The melody is pleasant and doesn't contain any jarring or dissonant sounds. The overall impression is one of lightheartedness and positivity. Therefore, I would estimate the valence level to be around 6.",
+        "correct_answer": "0.25994786922319774",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0668.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes what sounds like a guitar and possibly other stringed instruments, contributes to a positive and energetic vibe. The melody is pleasant and doesn't contain any jarring or dissonant sounds. The overall impression is one of optimism and lightness. Therefore, I would estimate the valence level to be around 6-7.",
+        "correct_answer": "-0.05887417272328553",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0684.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a lively, upbeat feel. The instrumentation, particularly the accordion, contributes to a bright and energetic sound. The overall impression is one of joy and celebration. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.\nThe answer is B.",
+        "correct_answer": "1.9337635894422376",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0687.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be in the positive range. The music has a bright and uplifting quality, with a clear melody and a generally cheerful rhythm. The instrumentation, which includes what sounds like a keyboard or synthesizer, contributes to the positive feel. The tempo is moderate, and the overall impression is one of optimism and energy. Therefore, a valence level of 7 or 8 seems appropriate.\n```json\n{\n  \"valence\": 7\n}\n```",
+        "correct_answer": "-1.0153402985627369",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0691.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be leaning towards the positive side. The tempo is upbeat, and the melody has a cheerful quality. The instrumentation, particularly the use of acoustic guitar, also contributes to a positive and relaxed feeling. Therefore, I would estimate the valence level to be around 7.",
+        "correct_answer": "-1.0153402985627369",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0698.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be relatively high. The music has a playful and energetic quality, driven by a prominent saxophone melody and a lively tempo. The overall impression is one of lightheartedness and fun. Therefore, I would estimate the valence level to be around 7 or 8.\n```json\n{\n  \"valence\": 7\n}\n```",
+        "correct_answer": "-0.6168127461296321",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0704.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the valence level is estimated to be around 6. The music has a moderate tempo and a somewhat melancholic feel, but it's not overwhelmingly sad. There's a sense of energy and drive, but it's not particularly joyful or cheerful. The overall impression is one of controlled intensity and perhaps a touch of longing or introspection. Therefore, a valence level of 6 seems appropriate.",
+        "correct_answer": "0.10053684824995575",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0710.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a major key, which are generally associated with positive emotions. The melody is lively and upbeat. The instrumentation, featuring what sounds like a violin, contributes to a bright and cheerful sound. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.",
+        "correct_answer": "1.216413995062649",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0718.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be in the range of 6-7. The music has a moderate tempo and a generally upbeat feel, but it lacks the extreme energy of something highly cheerful. The instrumentation, featuring electric guitar and what sounds like a keyboard, contributes to a somewhat relaxed and pleasant atmosphere. The melody is catchy and memorable, further enhancing the positive valence. However, the overall mood isn't overwhelmingly joyful or ecstatic, suggesting a more moderate level of positive emotion. Therefore, a valence score of 6-7 seems appropriate.",
+        "correct_answer": "0.41935889019643974",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0721.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes what sounds like a saxophone and other instruments, contributes to a lively and energetic atmosphere. The melody is pleasant and the overall sound is positive. Therefore, I would estimate the valence level to be around 6.5. It is not extremely happy or cheerful, but it is definitely not sad or melancholic either. It has a positive valence, but not at its peak. It is a moderate level of happiness.",
+        "correct_answer": "1.7743525684689956",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0723.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a major key, which are generally associated with positive emotions. The brass instruments, particularly the trumpet, play a lively melody. The overall sound is energetic and upbeat. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.",
+        "correct_answer": "0.897591953116165",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0724.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "I will analyze the provided audio clip, focusing on elements that contribute to valence, such as tempo, melody, harmony, and instrumentation. I will then estimate the valence level based on these observations and provide a single number between 1 and 9.\n1.  **Initial Impression:** The music sounds cheerful and upbeat.\n2.  **Tempo:** The tempo is moderate to fast, contributing to a sense of energy and movement.\n3.  **Melody:** The melody is bright and relatively simple, with a clear and memorable contour.\n4.  **Harmony:** The harmony is consonant and pleasant, avoiding dissonance or clashing chords.\n5.  **Instrumentation:** The instrumentation includes piano and what sounds like a xylophone or similar mallet instrument, which adds to the playful and lighthearted character.\n6.  **Overall Impression:** The combination of these elements creates a positive and uplifting atmosphere. The music evokes feelings of happiness and joy.\n7.  **Valence Level Estimation:** Based on the analysis, the valence level is estimated to be 7, which indicates a moderately happy and cheerful mood.\n8.  **Final Answer:** The valence level is 7.\n\nI will also try another approach to confirm the answer.\n\n1.  **Initial Impression:** The music sounds cheerful and upbeat.\n2.  **Tempo:** The tempo is moderate to fast, contributing to a sense of energy and movement.\n3.  **Melody:** The melody is bright and relatively simple, with a clear and memorable contour.\n4.  **Harmony:** The harmony is consonant and pleasant, avoiding dissonance or clashing chords.\n5.  **Instrumentation:** The instrumentation includes piano and what sounds like a xylophone or similar mallet instrument, which adds to the playful and lighthearted character.\n6.  **Overall Impression:** The combination of these elements creates a positive and uplifting atmosphere. The music evokes feelings of happiness and joy.\n7.  **Valence Level Estimation:** Based on the analysis, the valence level is estimated to be 7, which indicates a moderately happy and cheerful mood.\n8.  **Final Answer:** The valence level is 7.\n\nThe valence level is estimated to be 7, which indicates a moderately happy and cheerful mood. The answer is 7.",
+        "correct_answer": "-0.37769621466976955",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0727.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a driving rhythm. The instrumentation includes prominent percussion and what sounds like a brass section. The overall sound is energetic and upbeat. Therefore, the valence level is likely to be high. I would estimate a valence level of 7 or 8.",
+        "correct_answer": "-1.1747513195359789",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0729.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes what sounds like a saxophone and other instruments, contributes to a light and airy atmosphere. The melody is pleasant and easy to listen to. Therefore, the valence level is estimated to be around 6.",
+        "correct_answer": "0.02083133776333511",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0743.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, featuring a female vocalist and what sounds like a band, suggests a lively and engaging performance. The melody is pleasant and the overall sound is positive. Therefore, I would estimate the valence level to be around 6.5. It is not extremely happy, but it is definitely not sad or melancholic either. It has a cheerful and pleasant quality. The answer is 6.5.",
+        "correct_answer": "-0.2979907041831489",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0746.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a driving rhythm. The instrumentation includes electric guitars, bass, and drums, creating a high-energy sound. The overall impression is one of excitement and intensity. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.",
+        "correct_answer": "-0.45740172515639016",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0748.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes what sounds like a saxophone and other instruments, contributes to a lively and energetic atmosphere. The melody is pleasant and engaging. Therefore, the valence level is estimated to be around 6.",
+        "correct_answer": "-0.05887417272328553",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0749.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a repetitive, driving beat. The melody is simple and somewhat repetitive. The overall sound is energetic and upbeat. Therefore, the valence level is likely to be high. I would estimate a valence level of 7 or 8.",
+        "correct_answer": "1.4555305265225116",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0756.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a bright, energetic sound. The melody is simple and repetitive, and the overall impression is cheerful and upbeat. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.\nThe answer is C.",
+        "correct_answer": "0.7381809321429237",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0758.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes what sounds like a keyboard or synthesizer, contributes to a bright and cheerful sound. The melody is simple and pleasant, and the overall arrangement is relatively simple and uncluttered. The music does not contain any harsh or dissonant sounds. Therefore, the valence level is estimated to be 7.",
+        "correct_answer": "0.41935889019643974",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0763.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be relatively high. The music has a cheerful and upbeat tempo, with a clear and bright melody. The instrumentation, which includes what sounds like a ukulele and possibly other light percussion, contributes to a playful and lighthearted feel. The overall impression is one of positivity and energy. Therefore, I would estimate the valence level to be around 7 or 8.\nThe music is not overly complex or intense, but rather has a simple and direct quality that makes it feel accessible and pleasant. It doesn't have any jarring or dissonant elements that would suggest a negative valence. The tempo is moderate, and the melody is easy to follow, further reinforcing the positive and cheerful character of the music. The overall impression is one of happiness and lightheartedness.\nI would estimate the valence level to be around 7 or 8.\nThe music is not overly complex or intense, but rather has a simple and direct quality that makes it feel accessible and pleasant. It doesn't have any jarring or dissonant elements that would suggest a negative valence. The tempo is moderate, and the melody is easy to follow, further reinforcing the positive and cheerful character of the music. The overall impression is one of happiness and lightheartedness.\nI would estimate the valence level to be around 7 or 8.\nThe music is not overly complex or intense, but rather has a simple and direct quality that makes it feel accessible and pleasant. It doesn't have any jarring or dissonant elements that would suggest a negative valence. The tempo is moderate, and the melody is easy to follow, further reinforcing the positive and cheerful character of the music. The overall impression is one of happiness and lightheartedness.\nI would estimate the valence level to be around 7 or 8.\nThe music is not overly complex or intense, but rather has a simple and direct quality that makes it feel accessible and pleasant. It doesn't have any jarring or dissonant elements that would suggest a negative valence. The tempo is moderate, and the melody is easy to follow, further reinforcing the positive and cheerful character of the music. The overall impression is one of happiness and lightheartedness.\nI would estimate the valence level to be around 7 or 8.\nThe music is not overly complex or intense, but rather has a simple and direct quality that makes it feel",
+        "correct_answer": "0.5787699111696817",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0784.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the valence level seems to be relatively high. The music evokes a sense of warmth and nostalgia, with a gentle and soothing quality. The instrumentation, featuring acoustic guitars and what sounds like a mandolin, contributes to a folksy and intimate feel. The melody is pleasant and flowing, without any jarring or dissonant elements. The overall impression is one of calmness and contentment, suggesting a positive valence. Therefore, I would estimate the valence level to be around 7.",
+        "correct_answer": "0.1802423587365771",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0789.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes what sounds like a keyboard or synthesizer, contributes to a light and airy texture. The melody is simple and pleasant, and the overall arrangement is relatively simple and uncluttered. There are no harsh or dissonant sounds present. The music evokes a sense of calm and contentment. Therefore, I would estimate the valence level to be around 6.",
+        "correct_answer": "0.33965337970981907",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0797.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "The music clip is a fast-paced electronic track with a driving beat and synthesized melodies. It has a repetitive structure and a strong rhythmic pulse. The overall impression is energetic and upbeat. The synthesized sounds are bright and create a sense of excitement. The music is clearly designed to be danceable and uplifting. Therefore, the valence level is high, likely between 7 and 9. The music is not sad or melancholic, so it is unlikely to be 1 or 2. It is also not particularly aggressive or unsettling, so it is unlikely to be 3 or 4. It is not particularly dark or brooding, so it is unlikely to be 5 or 6. It is not particularly mysterious or suspenseful, so it is unlikely to be 7 or 8. The music is clearly designed to be danceable and uplifting, so it is likely to be 9. The music is not particularly aggressive or unsettling, so it is unlikely to be 3 or 4. It is not particularly dark or brooding, so it is unlikely to be 5 or 6. It is not particularly mysterious or suspenseful, so it is unlikely to be 7 or 8. The music is clearly designed to be danceable and uplifting, so it is likely to be 9. The music is not particularly aggressive or unsettling, so it is unlikely to be 3 or 4. It is not particularly dark or brooding, so it is unlikely to be 5 or 6. It is not particularly mysterious or suspenseful, so it is unlikely to be 7 or 8. The music is clearly designed to be danceable and uplifting, so it is likely to be 9. The music is not particularly aggressive or unsettling, so it is unlikely to be 3 or 4. It is not particularly dark or brooding, so it is unlikely to be 5 or 6. It is not particularly mysterious or suspenseful, so it is unlikely to be 7 or 8. The music is clearly designed to be danceable and uplifting, so it is likely to be 9. The music is not particularly aggressive or unsettling, so it is unlikely to be 3 or 4. It is not particularly dark or brooding, so it is unlikely to be 5 or 6. It is not particularly mysterious or suspenseful, so it is unlikely to be 7 or 8. The music is clearly designed to be danceable and uplifting, so it",
+        "correct_answer": "1.2961195055492696",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0810.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a bright, energetic feel. The melody is simple and repetitive, and the overall sound is quite cheerful. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8. A more precise determination would require a more in-depth analysis of the musical elements, but based on the initial impression, a valence level of 7 or 8 seems appropriate. The music is not overwhelmingly joyful, but it is certainly not sad or melancholic. It has a positive and energetic quality. Therefore, I would choose 7 or 8.",
+        "correct_answer": "1.4555305265225116",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0818.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a bright, energetic sound. The melody is simple and repetitive, and the overall impression is one of excitement and fun. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8. It is not extremely high-pitched or frantic, but it is definitely positive and upbeat. It is not sad or melancholic, so it is not 1. It is not angry or aggressive, so it is not 3 or 4. It is not anxious or tense, so it is not 5 or 6. It is not neutral, so it is not 7. It is not dark or brooding, so it is not 8. It is not extremely happy or cheerful, so it is not 9. Therefore, the best estimate is 7.",
+        "correct_answer": "1.6149415474957536",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0824.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a moderate valence level. It's not particularly sad or angry, but it also doesn't evoke strong feelings of happiness or excitement. The music has a calm and peaceful quality, which suggests a neutral to slightly positive valence. Therefore, I would estimate the valence level to be around 5.",
+        "correct_answer": "-0.21828519369652752",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0826.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes what sounds like acoustic guitar and possibly other stringed instruments, contributes to a warm and inviting atmosphere. The melody is pleasant and easy to follow, and the overall arrangement is simple and uncluttered, which enhances the sense of calm and relaxation. Therefore, the valence level is estimated to be around 6.",
+        "correct_answer": "-0.37769621466976955",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0829.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a bright, energetic sound. The melody is simple and repetitive, and the overall impression is one of excitement and anticipation. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.\nThe answer is C.",
+        "correct_answer": "-1.2544568300225998",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0844.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a moderate tempo and a cheerful melody. The overall tone is light and positive. Therefore, the valence level is estimated to be 7.",
+        "correct_answer": "-0.37769621466976955",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0855.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a moderate tempo and a generally upbeat feel. The instrumentation, which includes what sounds like acoustic guitars and possibly some light percussion, contributes to a positive and energetic vibe. The melody is pleasant and relatively simple, without any jarring or dissonant elements. The overall impression is one of optimism and lightheartedness. Therefore, I would estimate the valence level to be around 6.",
+        "correct_answer": "0.33965337970981907",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0886.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be relatively high. The music has a bright and uplifting quality, with a clear melody and a generally positive tone. The instrumentation, which includes acoustic guitar and what sounds like a ukulele, contributes to this cheerful atmosphere. While there might be some subtle variations in the melody and harmony, the overall impression is one of happiness and optimism. Therefore, I would estimate the valence level to be around 7 or 8.",
+        "correct_answer": "-0.21828519369652752",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0890.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a fast tempo and a high-energy feel. The instrumentation, which includes electric guitars, bass, and drums, contributes to a sense of urgency and excitement. The overall sound is intense and driving, suggesting a high level of energy. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.",
+        "correct_answer": "-1.3341623405092207",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0893.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music sounds cheerful and upbeat. The melody is lively and the tempo is fast. The overall impression is one of happiness and energy. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8. A perfect score would be 9, but it's hard to be absolutely certain without more context. The music is very positive and energetic, but it's not overwhelmingly so, so I would not give it a perfect 9.",
+        "correct_answer": "1.057002974089407",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0899.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music has a fast tempo and a generally upbeat feel. The instrumentation, which includes what sounds like a banjo and possibly other stringed instruments, contributes to a lively and energetic sound. The melody is also quite cheerful. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.",
+        "correct_answer": "0.9772974636027864",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0924.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a high-energy, upbeat tempo. The instrumentation, featuring electric guitars and drums, creates a driving rhythm. The vocals are energetic and delivered with passion. The overall sound is bright and lively. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.",
+        "correct_answer": "1.1367084845760285",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0934.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a driving rhythm. The electric guitars are distorted and play a prominent riff. The overall sound is energetic and intense. The music evokes a feeling of excitement and power. Therefore, the valence level is likely to be high. I would estimate the valence level to be around 7 or 8.",
+        "correct_answer": "-0.6168127461296321",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0938.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music evokes a sense of nostalgia and reflection. The acoustic guitar plays a gentle, arpeggiated melody, creating a warm and intimate atmosphere. The tempo is moderate, and the overall tone is soothing and calming. While the music is pleasant, it doesn't necessarily convey strong positive emotions like joy or excitement. Instead, it leans towards a more subdued and contemplative mood. Therefore, I would estimate the valence level to be around 5, which represents a moderate level of pleasantness, leaning towards neutral rather than strongly positive. A higher valence would be more appropriate if the music were more upbeat and energetic, while a lower valence would be more appropriate if the music were more melancholic or somber. The music is pleasant, but not overwhelmingly so. It is more reflective than joyful. Therefore, a valence of 5 seems appropriate.",
+        "correct_answer": "-0.6965182566162536",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0942.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided audio, the music evokes a sense of calmness and serenity. The slow tempo and gentle instrumentation contribute to a peaceful atmosphere. The melody is simple and repetitive, further enhancing the feeling of tranquility. There are no sudden changes or jarring elements that would disrupt the overall mood. Therefore, the valence level is estimated to be around 6.",
+        "correct_answer": "-1.7326898929423253",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0945.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be relatively high. The music has a bright and uplifting quality, with a clear melody and a driving rhythm. The instrumentation, which includes what sounds like synthesized elements, contributes to a sense of energy and optimism. While there might be some subtle variations in the texture, the overall impression is one of positivity and cheerfulness. Therefore, I would estimate the valence level to be around 7 or 8.\n```",
+        "correct_answer": "0.4990644006830604",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0955.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level is estimated to be around 5. The music has a fast tempo and a driving rhythm, which are generally associated with high energy and excitement. The distorted guitars and aggressive drumming contribute to a sense of intensity. While the overall sound is energetic, it lacks the clear melodic hooks or harmonic progressions that would strongly suggest a positive valence. The music leans towards a more aggressive and intense sound, which could be interpreted as having a slightly negative valence, but the high energy prevents it from being truly sad or melancholic. Therefore, a valence level of 5 seems appropriate, representing a balance between energy and intensity, leaning slightly towards the positive side but not being overwhelmingly cheerful. It is important to note that valence is subjective and can vary based on individual preferences and cultural context. The provided music clip is a punk rock song, which is known for its rebellious and energetic nature, but the specific song and its arrangement can still have a wide range of valence levels.",
+        "correct_answer": "-1.2544568300225998",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0962.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the audio, the music has a fast tempo and a bright, energetic sound. The melody is simple and repetitive, and the overall impression is cheerful and upbeat. Therefore, the valence level is likely to be high. I would estimate it to be around 7 or 8.",
+        "correct_answer": "1.2961195055492696",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0970.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be in the range of 5-7. The music has a moderate tempo and a generally upbeat feel, but it lacks the extreme energy of a high valence song. The instrumentation, featuring what sounds like a ukulele and possibly other acoustic instruments, contributes to a light and pleasant atmosphere. The melody is relatively simple and easy to follow, further enhancing the positive vibe. However, the overall impression isn't overwhelmingly joyful or ecstatic, suggesting a more moderate level of positive valence. It's not particularly sad or melancholic, but it also doesn't have a strong sense of excitement or triumph. Therefore, a valence level of 5-7 seems appropriate.",
+        "correct_answer": "0.897591953116165",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0985.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be high. The music has a fast tempo, a major key, and a generally upbeat feel. The instrumentation, which includes synthesized sounds and a driving rhythm, contributes to a sense of energy and excitement. The melody is also quite catchy and memorable, further enhancing the positive emotional impact. Therefore, I would estimate the valence level to be around 7 or 8.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the musical elements present in the clip. The valence level may vary depending on individual preferences and cultural context.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the musical elements present in the clip. The valence level may vary depending on individual preferences and cultural context.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the musical elements present in the clip. The valence level may vary depending on individual preferences and cultural context.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the musical elements present in the clip. The valence level may vary depending on individual preferences and cultural context.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the musical elements present in the clip. The valence level may vary depending on individual preferences and cultural context.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the musical elements present in the clip. The valence level may vary depending on individual preferences and cultural context.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the musical elements present in the clip. The valence level may vary depending on individual preferences and cultural context.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the musical elements present in the clip. The valence level may vary depending on individual preferences and cultural context.\n```json\n{\n  \"valence\": 7\n}\n```\nPlease note that this is a subjective assessment based on the musical elements present in the clip. The valence level may vary depending on individual preferences and cultural context.\n```",
+        "correct_answer": "0.7381809321429237",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/0988.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    },
+    {
+        "question": "Valence refers to the emotional quality or pleasantness of the emotion experienced, whether the emotion is positive or negative.\nYou are given a piece of music. Estimate its valence level on a scale from 1 (very sad/melancholic) to 9 (very happy/cheerful).\nPositive valence : Happy, joyful, content.\nNegative valence : Sad, angry, anxious.\nReturn a single number between 1 and 9 representing the perceived Valence level.",
+        "response": "Based on the provided music clip, the valence level seems to be relatively high. The music has a bright and energetic feel, with a clear and upbeat melody. The instrumentation, which includes what sounds like electric guitars and drums, contributes to a sense of forward momentum and excitement. While it's difficult to definitively determine the valence without more context, the overall impression is positive and uplifting. Therefore, I would estimate the valence level to be around 7 or 8.",
+        "correct_answer": "0.7293336204789082",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/EMO/emomusic/wav/1000.wav",
+        "audio_start": 0.0,
+        "audio_end": 45.0,
+        "other": ""
+    }
+]

@@ -1,0 +1,1412 @@
+[
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mahzūz al-thānī",
+        "uuid": "arab_andalusian_arab_andalusian_form_e0ce0420-165c-4339-8556-6d75a0b733c7_007",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/e0ce0420-165c-4339-8556-6d75a0b733c7/e0ce0420-165c-4339-8556-6d75a0b733c7.mp3",
+        "audio_start": 2549.0,
+        "audio_end": 2815.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mūssi‘",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_9b95a239-54c8-4cbe-b063-793b8718f022_004",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/9b95a239-54c8-4cbe-b063-793b8718f022/9b95a239-54c8-4cbe-b063-793b8718f022.mp3",
+        "audio_start": 431.0,
+        "audio_end": 447.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "mawwāl",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_1f623914-8002-4866-8a6e-4dc684e848d9_006",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/1f623914-8002-4866-8a6e-4dc684e848d9/1f623914-8002-4866-8a6e-4dc684e848d9.mp3",
+        "audio_start": 2506.0,
+        "audio_end": 2593.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "",
+        "correct_answer": "taqsīm",
+        "uuid": "arab_andalusian_arab_andalusian_form_13a8d4b9-8dbf-40c0-98df-db64791e43a9_006",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/13a8d4b9-8dbf-40c0-98df-db64791e43a9/13a8d4b9-8dbf-40c0-98df-db64791e43a9.mp3",
+        "audio_start": 1422.0,
+        "audio_end": 1688.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mūssi‘",
+        "correct_answer": "tawshīt al-mīzān",
+        "uuid": "arab_andalusian_arab_andalusian_form_a1eac726-208e-4c24-bd57-e34e9e93dcd3_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/a1eac726-208e-4c24-bd57-e34e9e93dcd3/a1eac726-208e-4c24-bd57-e34e9e93dcd3.mp3",
+        "audio_start": 47.0,
+        "audio_end": 88.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"result\": \"al-tawshīh al-sāb‘ah\"}",
+        "correct_answer": "al-mahzūz al-thānī",
+        "uuid": "arab_andalusian_arab_andalusian_form_ccbfa79b-5ca4-4719-9f6b-04076180642e_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/ccbfa79b-5ca4-4719-9f6b-04076180642e/ccbfa79b-5ca4-4719-9f6b-04076180642e.mp3",
+        "audio_start": 3090.0,
+        "audio_end": 3310.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mahzūz",
+        "uuid": "arab_andalusian_arab_andalusian_form_59fcb1d1-61f4-4cdc-9f7f-56757bf2400e_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/59fcb1d1-61f4-4cdc-9f7f-56757bf2400e/59fcb1d1-61f4-4cdc-9f7f-56757bf2400e.mp3",
+        "audio_start": 1537.0,
+        "audio_end": 1765.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_f8b75f4a-1524-43cb-ad45-622ac277d96e_004",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/f8b75f4a-1524-43cb-ad45-622ac277d96e/f8b75f4a-1524-43cb-ad45-622ac277d96e.mp3",
+        "audio_start": 2193.0,
+        "audio_end": 2256.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"inshād\"}",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_47e023e5-62a3-4dec-b61a-128ca5e23982_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/47e023e5-62a3-4dec-b61a-128ca5e23982/47e023e5-62a3-4dec-b61a-128ca5e23982.mp3",
+        "audio_start": 3487.0,
+        "audio_end": 3683.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"mawwal\"}",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_0d1d3cff-e68e-403d-bb3f-caca302bf5ab_004",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/0d1d3cff-e68e-403d-bb3f-caca302bf5ab/0d1d3cff-e68e-403d-bb3f-caca302bf5ab.mp3",
+        "audio_start": 2459.0,
+        "audio_end": 2549.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_6311c0de-d66f-482d-8dd1-8d8917ca6a76_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/6311c0de-d66f-482d-8dd1-8d8917ca6a76/6311c0de-d66f-482d-8dd1-8d8917ca6a76.mp3",
+        "audio_start": 0.0,
+        "audio_end": 63.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mūssi‘",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_2cf367de-583b-4bd6-83f3-fc036fe19fab_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/2cf367de-583b-4bd6-83f3-fc036fe19fab/2cf367de-583b-4bd6-83f3-fc036fe19fab.mp3",
+        "audio_start": 3.0,
+        "audio_end": 101.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"error\": \"Identifying the specific form from this excerpt requires expertise and context that I do not possess.\"}",
+        "correct_answer": "taqsīm",
+        "uuid": "arab_andalusian_arab_andalusian_form_a451a7fc-c53f-462a-b3fc-4377bb588105_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/a451a7fc-c53f-462a-b3fc-4377bb588105/a451a7fc-c53f-462a-b3fc-4377bb588105.mp3",
+        "audio_start": 1758.0,
+        "audio_end": 1857.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "Sorry, I can't identify the musical form from the audio sample you provided.",
+        "correct_answer": "tawshīt al-mīzān",
+        "uuid": "arab_andalusian_arab_andalusian_form_8ddaae6b-3657-41f1-98a1-7faffd6dcb5f_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/8ddaae6b-3657-41f1-98a1-7faffd6dcb5f/8ddaae6b-3657-41f1-98a1-7faffd6dcb5f.mp3",
+        "audio_start": 84.0,
+        "audio_end": 201.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_f8b75f4a-1524-43cb-ad45-622ac277d96e_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/f8b75f4a-1524-43cb-ad45-622ac277d96e/f8b75f4a-1524-43cb-ad45-622ac277d96e.mp3",
+        "audio_start": 456.0,
+        "audio_end": 640.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-tawshīh al-ūlá",
+        "correct_answer": "tawshīt al-nūbah",
+        "uuid": "arab_andalusian_arab_andalusian_form_52152ffb-5447-45dc-a332-2fdda533380e_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/52152ffb-5447-45dc-a332-2fdda533380e/52152ffb-5447-45dc-a332-2fdda533380e.mp3",
+        "audio_start": 0.0,
+        "audio_end": 92.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mahzūz",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_f461045b-50bc-4b20-a731-66fbd3a264ae_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/f461045b-50bc-4b20-a731-66fbd3a264ae/f461045b-50bc-4b20-a731-66fbd3a264ae.mp3",
+        "audio_start": 0.0,
+        "audio_end": 134.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mūssi‘",
+        "correct_answer": "al-mūssi‘",
+        "uuid": "arab_andalusian_arab_andalusian_form_7a6e069b-a84c-4848-b1d4-b4ac8f76d414_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/7a6e069b-a84c-4848-b1d4-b4ac8f76d414/7a6e069b-a84c-4848-b1d4-b4ac8f76d414.mp3",
+        "audio_start": 462.0,
+        "audio_end": 642.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mahzūz al-thānī",
+        "uuid": "arab_andalusian_arab_andalusian_form_e3003cd0-430a-4481-a33d-c15c22da2404_004",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/e3003cd0-430a-4481-a33d-c15c22da2404/e3003cd0-430a-4481-a33d-c15c22da2404.mp3",
+        "audio_start": 2582.0,
+        "audio_end": 2878.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"name\": \"taqsīm\"}",
+        "correct_answer": "tawshīt al-nūbah",
+        "uuid": "arab_andalusian_arab_andalusian_form_9727ddbe-eb79-461b-9861-8a60336b17f6_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/9727ddbe-eb79-461b-9861-8a60336b17f6/9727ddbe-eb79-461b-9861-8a60336b17f6.mp3",
+        "audio_start": 91.0,
+        "audio_end": 215.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mahzūz al-awl",
+        "correct_answer": "tawshīt al-mīzān",
+        "uuid": "arab_andalusian_arab_andalusian_form_64998568-2c8f-41f2-8462-5a9c798b6055_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/64998568-2c8f-41f2-8462-5a9c798b6055/64998568-2c8f-41f2-8462-5a9c798b6055.mp3",
+        "audio_start": 113.0,
+        "audio_end": 250.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"inshād\"}",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_3b8d2e45-3bfd-4596-bcc0-addc64551eda_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/3b8d2e45-3bfd-4596-bcc0-addc64551eda/3b8d2e45-3bfd-4596-bcc0-addc64551eda.mp3",
+        "audio_start": 1894.0,
+        "audio_end": 2093.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "mawwāl",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_bc9625f1-cee7-432f-9f8d-dc9881a47dc2_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/bc9625f1-cee7-432f-9f8d-dc9881a47dc2/bc9625f1-cee7-432f-9f8d-dc9881a47dc2.mp3",
+        "audio_start": 551.0,
+        "audio_end": 569.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_aecf65c2-ef6a-4e7a-a123-24fbe757684e_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/aecf65c2-ef6a-4e7a-a123-24fbe757684e/aecf65c2-ef6a-4e7a-a123-24fbe757684e.mp3",
+        "audio_start": 1745.0,
+        "audio_end": 1864.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_7a5cc189-4962-42d0-8141-d1374e933e46_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/7a5cc189-4962-42d0-8141-d1374e933e46/7a5cc189-4962-42d0-8141-d1374e933e46.mp3",
+        "audio_start": 0.0,
+        "audio_end": 118.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mūssi‘",
+        "correct_answer": "al-inṣirāf",
+        "uuid": "arab_andalusian_arab_andalusian_form_7a6e069b-a84c-4848-b1d4-b4ac8f76d414_008",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/7a6e069b-a84c-4848-b1d4-b4ac8f76d414/7a6e069b-a84c-4848-b1d4-b4ac8f76d414.mp3",
+        "audio_start": 780.0,
+        "audio_end": 917.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "mawwāl",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_3fb6107c-13be-4006-851a-a857ed2f80bb_007",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/3fb6107c-13be-4006-851a-a857ed2f80bb/3fb6107c-13be-4006-851a-a857ed2f80bb.mp3",
+        "audio_start": 1775.0,
+        "audio_end": 1831.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_70c04adf-b886-4d62-a88a-abdde5d93715_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/70c04adf-b886-4d62-a88a-abdde5d93715/70c04adf-b886-4d62-a88a-abdde5d93715.mp3",
+        "audio_start": 210.0,
+        "audio_end": 298.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mahzūz al-thānī",
+        "uuid": "arab_andalusian_arab_andalusian_form_eefa9d7d-6172-4c90-ba0c-ef9a41faa95d_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/eefa9d7d-6172-4c90-ba0c-ef9a41faa95d/eefa9d7d-6172-4c90-ba0c-ef9a41faa95d.mp3",
+        "audio_start": 2538.0,
+        "audio_end": 2676.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-tawshīh al-thālithah",
+        "uuid": "arab_andalusian_arab_andalusian_form_bc9625f1-cee7-432f-9f8d-dc9881a47dc2_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/bc9625f1-cee7-432f-9f8d-dc9881a47dc2/bc9625f1-cee7-432f-9f8d-dc9881a47dc2.mp3",
+        "audio_start": 712.0,
+        "audio_end": 785.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_a451a7fc-c53f-462a-b3fc-4377bb588105_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/a451a7fc-c53f-462a-b3fc-4377bb588105/a451a7fc-c53f-462a-b3fc-4377bb588105.mp3",
+        "audio_start": 2.0,
+        "audio_end": 78.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"offered_options\": [\n\"al-inṣirāf\",\n\"al-mahzūz\",\n\"al-mahzūz al-awl\",\n\"al-mahzūz al-thānī\",\n\"al-mashālīyah\",\n\"al-mūssi‘\",\n\"al-tawshīh al-khāmsah\",\n\"al-tawshīh al-rāb‘ah\",\n\"al-tawshīh al-sāb‘ah\",\n\"al-tawshīh al-sādsah\",\n\"al-tawshīh al-thālithah\",\n\"al-tawshīh al-thālithah lilnnūbah\",\n\"al-tawshīh al-thāniyah\",\n\"al-tawshīh al-thāniyah lilnnūbah\",\n\"al-tawshīh al-thāniyah linūbat al-istihlāl\",\n\"al-tawshīh al-ūlá\",\n\"al-tawshīh al-ūlá lilnnūbah\",\n\"al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi)\",\n\"inshād\",\n\"inṣirāf al-basīṭ\",\n\"mashālīyah\",\n\"mawwāl\",\n\"taqsīm\",\n\"tawshīt al-mīzān\",\n\"tawshīt al-mīzān ( bi-al-qawli)\",\n\"tawshīt al-nūbah\",\n\"tawshīt al-nūbah ( bi-al-qawli)\",\n\"ṣāmat ruṣṣad al-dhayl\"\n]}",
+        "correct_answer": "al-inṣirāf",
+        "uuid": "arab_andalusian_arab_andalusian_form_b3059282-a235-4fa4-9093-cb16a70d4b5d_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/b3059282-a235-4fa4-9093-cb16a70d4b5d/b3059282-a235-4fa4-9093-cb16a70d4b5d.mp3",
+        "audio_start": 952.0,
+        "audio_end": 1236.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"choices\": [\"al-inṣirāf\", \"al-mahzūz\", \"al-mahzūz al-awl\", \"al-mahzūz al-thānī\", \"al-mashālīyah\", \"al-mūssi‘\", \"al-tawshīh al-khāmsah\", \"al-tawshīh al-rāb‘ah\", \"al-tawshīh al-sāb‘ah\", \"al-tawshīh al-sādsah\", \"al-tawshīh al-thālithah\", \"al-tawshīh al-thālithah lilnnūbah\", \"al-tawshīh al-thāniyah\", \"al-tawshīh al-thāniyah lilnnūbah\", \"al-tawshīh al-thāniyah linūbat al-istihlāl\", \"al-tawshīh al-ūlá\", \"al-tawshīh al-ūlá lilnnūbah\", \"al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi)\", \"inshād\", \"inṣirāf al-basīṭ\", \"mashālīyah\", \"mawwāl\", \"taqsīm\", \"tawshīt al-mīzān\", \"tawshīt al-mīzān ( bi-al-qawli)\", \"tawshīt al-nūbah\", \"tawshīt al-nūbah ( bi-al-qawli)\", \"ṣāmat ruṣṣad al-dhayl\"]}",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_e79c1615-7172-43a4-acdf-e9475c224edf_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/e79c1615-7172-43a4-acdf-e9475c224edf/e79c1615-7172-43a4-acdf-e9475c224edf.mp3",
+        "audio_start": 2.0,
+        "audio_end": 222.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"error\": \"I’m sorry, but I cannot identify speakers or classify this music excerpt based on the audio alone.\"}",
+        "correct_answer": "al-mahzūz al-thānī",
+        "uuid": "arab_andalusian_arab_andalusian_form_a1eac726-208e-4c24-bd57-e34e9e93dcd3_006",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/a1eac726-208e-4c24-bd57-e34e9e93dcd3/a1eac726-208e-4c24-bd57-e34e9e93dcd3.mp3",
+        "audio_start": 2621.0,
+        "audio_end": 2723.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"error\": \"I'm unable to identify the specific form from the given list based solely on this short excerpt. Each of these forms typically requires context, lyrics, and specialized understanding. You might need to consult an expert in Arab-Andalusian music for accurate identification.\"}",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_8f32c379-c70a-4e9e-aabb-e0735611ecab_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/8f32c379-c70a-4e9e-aabb-e0735611ecab/8f32c379-c70a-4e9e-aabb-e0735611ecab.mp3",
+        "audio_start": 0.0,
+        "audio_end": 74.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mahzūz al-thānī",
+        "uuid": "arab_andalusian_arab_andalusian_form_f7bcb9af-6abb-4192-ae3d-37fa811034ce_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/f7bcb9af-6abb-4192-ae3d-37fa811034ce/f7bcb9af-6abb-4192-ae3d-37fa811034ce.mp3",
+        "audio_start": 2023.0,
+        "audio_end": 2130.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mashālīyah",
+        "correct_answer": "taqsīm",
+        "uuid": "arab_andalusian_arab_andalusian_form_3bb348f5-417d-4646-9041-42b935c54c28_006",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/3bb348f5-417d-4646-9041-42b935c54c28/3bb348f5-417d-4646-9041-42b935c54c28.mp3",
+        "audio_start": 1739.0,
+        "audio_end": 1791.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "tawshīt al-nūbah ( bi-al-qawli)",
+        "uuid": "arab_andalusian_arab_andalusian_form_3fb6107c-13be-4006-851a-a857ed2f80bb_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/3fb6107c-13be-4006-851a-a857ed2f80bb/3fb6107c-13be-4006-851a-a857ed2f80bb.mp3",
+        "audio_start": 72.0,
+        "audio_end": 245.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"error\": \"I'm sorry, I cannot identify the specific musical form from the excerpt.\"}",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_a1eac726-208e-4c24-bd57-e34e9e93dcd3_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/a1eac726-208e-4c24-bd57-e34e9e93dcd3/a1eac726-208e-4c24-bd57-e34e9e93dcd3.mp3",
+        "audio_start": 2455.0,
+        "audio_end": 2621.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "",
+        "correct_answer": "taqsīm",
+        "uuid": "arab_andalusian_arab_andalusian_form_f7bcb9af-6abb-4192-ae3d-37fa811034ce_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/f7bcb9af-6abb-4192-ae3d-37fa811034ce/f7bcb9af-6abb-4192-ae3d-37fa811034ce.mp3",
+        "audio_start": 1663.0,
+        "audio_end": 1788.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_860a5ee6-6f83-42b1-a277-8ebad8d15b37_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/860a5ee6-6f83-42b1-a277-8ebad8d15b37/860a5ee6-6f83-42b1-a277-8ebad8d15b37.mp3",
+        "audio_start": 2.0,
+        "audio_end": 42.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mūssi‘",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_c20e4852-d140-4909-acab-e850c0e7d8e8_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/c20e4852-d140-4909-acab-e850c0e7d8e8/c20e4852-d140-4909-acab-e850c0e7d8e8.mp3",
+        "audio_start": 0.0,
+        "audio_end": 113.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"analysis_request\":\"Arab-Andalusian music identification\"}",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_d66d44e9-f722-4b23-8753-0dea2818f475_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/d66d44e9-f722-4b23-8753-0dea2818f475/d66d44e9-f722-4b23-8753-0dea2818f475.mp3",
+        "audio_start": 2678.0,
+        "audio_end": 2801.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mahzūz",
+        "uuid": "arab_andalusian_arab_andalusian_form_07ee1daa-3bac-4bb8-922e-36729c11fc3a_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/07ee1daa-3bac-4bb8-922e-36729c11fc3a/07ee1daa-3bac-4bb8-922e-36729c11fc3a.mp3",
+        "audio_start": 2001.0,
+        "audio_end": 2202.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "Inshād",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_eefa9d7d-6172-4c90-ba0c-ef9a41faa95d_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/eefa9d7d-6172-4c90-ba0c-ef9a41faa95d/eefa9d7d-6172-4c90-ba0c-ef9a41faa95d.mp3",
+        "audio_start": 1903.0,
+        "audio_end": 1991.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mūssi‘",
+        "correct_answer": "tawshīt al-mīzān",
+        "uuid": "arab_andalusian_arab_andalusian_form_ec5d2ba0-7c04-4d87-83b9-f82d363ca319_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/ec5d2ba0-7c04-4d87-83b9-f82d363ca319/ec5d2ba0-7c04-4d87-83b9-f82d363ca319.mp3",
+        "audio_start": 141.0,
+        "audio_end": 348.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mahzūz",
+        "uuid": "arab_andalusian_arab_andalusian_form_2bf90ba7-210f-4210-b986-dbf57edcf861_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/2bf90ba7-210f-4210-b986-dbf57edcf861/2bf90ba7-210f-4210-b986-dbf57edcf861.mp3",
+        "audio_start": 2440.0,
+        "audio_end": 2616.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-tawshīh al-ūlá",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_dae13b1f-b7fd-4db3-af3c-11784d51d829_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/dae13b1f-b7fd-4db3-af3c-11784d51d829/dae13b1f-b7fd-4db3-af3c-11784d51d829.mp3",
+        "audio_start": 1.0,
+        "audio_end": 156.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-tawshīh al-ūlá",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_b8327bca-28eb-402b-9184-7777b980048c_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/b8327bca-28eb-402b-9184-7777b980048c/b8327bca-28eb-402b-9184-7777b980048c.mp3",
+        "audio_start": 0.0,
+        "audio_end": 72.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mashālīyah",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_bb7adfee-f63d-4004-a457-b31ae784a0bd_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/bb7adfee-f63d-4004-a457-b31ae784a0bd/bb7adfee-f63d-4004-a457-b31ae784a0bd.mp3",
+        "audio_start": 1577.0,
+        "audio_end": 1675.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_33423585-e406-40ec-ba28-88b0768cb668_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/33423585-e406-40ec-ba28-88b0768cb668/33423585-e406-40ec-ba28-88b0768cb668.mp3",
+        "audio_start": 219.0,
+        "audio_end": 270.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mahzūz",
+        "uuid": "arab_andalusian_arab_andalusian_form_f8b75f4a-1524-43cb-ad45-622ac277d96e_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/f8b75f4a-1524-43cb-ad45-622ac277d96e/f8b75f4a-1524-43cb-ad45-622ac277d96e.mp3",
+        "audio_start": 2257.0,
+        "audio_end": 2388.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-tawshīh al-rāb‘ah",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_0d0f31a6-dbf6-4aee-868e-76a6be2ffab3_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/0d0f31a6-dbf6-4aee-868e-76a6be2ffab3/0d0f31a6-dbf6-4aee-868e-76a6be2ffab3.mp3",
+        "audio_start": 2.0,
+        "audio_end": 115.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mahzūz al-awl",
+        "correct_answer": "al-mahzūz al-awl",
+        "uuid": "arab_andalusian_arab_andalusian_form_9b546274-eea6-459f-a0c2-918f0997fa2b_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/9b546274-eea6-459f-a0c2-918f0997fa2b/9b546274-eea6-459f-a0c2-918f0997fa2b.mp3",
+        "audio_start": 619.0,
+        "audio_end": 871.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mashālīyah",
+        "correct_answer": "tawshīt al-mīzān",
+        "uuid": "arab_andalusian_arab_andalusian_form_860a5ee6-6f83-42b1-a277-8ebad8d15b37_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/860a5ee6-6f83-42b1-a277-8ebad8d15b37/860a5ee6-6f83-42b1-a277-8ebad8d15b37.mp3",
+        "audio_start": 42.0,
+        "audio_end": 92.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "Inshād",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_b8327bca-28eb-402b-9184-7777b980048c_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/b8327bca-28eb-402b-9184-7777b980048c/b8327bca-28eb-402b-9184-7777b980048c.mp3",
+        "audio_start": 1996.0,
+        "audio_end": 2048.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-tawshīh al-ūlá",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_f7bcb9af-6abb-4192-ae3d-37fa811034ce_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/f7bcb9af-6abb-4192-ae3d-37fa811034ce/f7bcb9af-6abb-4192-ae3d-37fa811034ce.mp3",
+        "audio_start": 2.0,
+        "audio_end": 120.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mūssi‘",
+        "correct_answer": "tawshīt al-mīzān",
+        "uuid": "arab_andalusian_arab_andalusian_form_c2560f5e-e040-40ca-a390-72ed1ecd0792_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/c2560f5e-e040-40ca-a390-72ed1ecd0792/c2560f5e-e040-40ca-a390-72ed1ecd0792.mp3",
+        "audio_start": 195.0,
+        "audio_end": 234.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "mawwāl",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_7448d9c2-5261-4e70-bd98-6ed8416f908f_006",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/7448d9c2-5261-4e70-bd98-6ed8416f908f/7448d9c2-5261-4e70-bd98-6ed8416f908f.mp3",
+        "audio_start": 4233.0,
+        "audio_end": 4303.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-inṣirāf",
+        "uuid": "arab_andalusian_arab_andalusian_form_809e1d64-659c-4ef5-93ea-3d752eae25eb_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/809e1d64-659c-4ef5-93ea-3d752eae25eb/809e1d64-659c-4ef5-93ea-3d752eae25eb.mp3",
+        "audio_start": 662.0,
+        "audio_end": 715.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mūssi‘",
+        "correct_answer": "tawshīt al-mīzān",
+        "uuid": "arab_andalusian_arab_andalusian_form_7a5cc189-4962-42d0-8141-d1374e933e46_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/7a5cc189-4962-42d0-8141-d1374e933e46/7a5cc189-4962-42d0-8141-d1374e933e46.mp3",
+        "audio_start": 118.0,
+        "audio_end": 210.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"analysis_request\": \"Arab-Andalusian musical form identification\"}",
+        "correct_answer": "taqsīm",
+        "uuid": "arab_andalusian_arab_andalusian_form_d5cc773e-9d31-42e8-b9de-91374fe7153b_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/d5cc773e-9d31-42e8-b9de-91374fe7153b/d5cc773e-9d31-42e8-b9de-91374fe7153b.mp3",
+        "audio_start": 1641.0,
+        "audio_end": 1733.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-tawshīh al-rāb‘ah",
+        "uuid": "arab_andalusian_arab_andalusian_form_9b95a239-54c8-4cbe-b063-793b8718f022_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/9b95a239-54c8-4cbe-b063-793b8718f022/9b95a239-54c8-4cbe-b063-793b8718f022.mp3",
+        "audio_start": 448.0,
+        "audio_end": 479.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mahzūz al-awl",
+        "correct_answer": "tawshīt al-mīzān",
+        "uuid": "arab_andalusian_arab_andalusian_form_d5cc773e-9d31-42e8-b9de-91374fe7153b_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/d5cc773e-9d31-42e8-b9de-91374fe7153b/d5cc773e-9d31-42e8-b9de-91374fe7153b.mp3",
+        "audio_start": 108.0,
+        "audio_end": 210.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-inṣirāf",
+        "uuid": "arab_andalusian_arab_andalusian_form_e0ce0420-165c-4339-8556-6d75a0b733c7_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/e0ce0420-165c-4339-8556-6d75a0b733c7/e0ce0420-165c-4339-8556-6d75a0b733c7.mp3",
+        "audio_start": 1527.0,
+        "audio_end": 1640.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-inṣirāf",
+        "uuid": "arab_andalusian_arab_andalusian_form_bb44fb69-f787-4729-8470-1955eadb4862_006",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/bb44fb69-f787-4729-8470-1955eadb4862/bb44fb69-f787-4729-8470-1955eadb4862.mp3",
+        "audio_start": 1975.0,
+        "audio_end": 2258.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "mawwāl",
+        "correct_answer": "mawwāl",
+        "uuid": "arab_andalusian_arab_andalusian_form_2bf90ba7-210f-4210-b986-dbf57edcf861_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/2bf90ba7-210f-4210-b986-dbf57edcf861/2bf90ba7-210f-4210-b986-dbf57edcf861.mp3",
+        "audio_start": 1620.0,
+        "audio_end": 1846.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"inshad\"}",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_bb7adfee-f63d-4004-a457-b31ae784a0bd_007",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/bb7adfee-f63d-4004-a457-b31ae784a0bd/bb7adfee-f63d-4004-a457-b31ae784a0bd.mp3",
+        "audio_start": 2743.0,
+        "audio_end": 2851.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"al-inṣirāf\"}",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_689a2401-00b8-44f5-8107-76bfe75a36fe_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/689a2401-00b8-44f5-8107-76bfe75a36fe/689a2401-00b8-44f5-8107-76bfe75a36fe.mp3",
+        "audio_start": 1303.0,
+        "audio_end": 1426.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mahzūz al-awl",
+        "correct_answer": "tawshīt al-nūbah",
+        "uuid": "arab_andalusian_arab_andalusian_form_2d91d7e4-904a-46b7-bce2-230ca4e1b1c4_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/2d91d7e4-904a-46b7-bce2-230ca4e1b1c4/2d91d7e4-904a-46b7-bce2-230ca4e1b1c4.mp3",
+        "audio_start": 97.0,
+        "audio_end": 316.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-tawshīh al-ūlá",
+        "correct_answer": "al-mahzūz al-thānī",
+        "uuid": "arab_andalusian_arab_andalusian_form_2d8e2820-e4cf-4dc8-b4f1-45f8fb65de9e_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/2d8e2820-e4cf-4dc8-b4f1-45f8fb65de9e/2d8e2820-e4cf-4dc8-b4f1-45f8fb65de9e.mp3",
+        "audio_start": 2533.0,
+        "audio_end": 2739.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "tawshīt al-nūbah",
+        "uuid": "arab_andalusian_arab_andalusian_form_761e7fe4-871a-4f3e-8128-1cd1885d5288_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/761e7fe4-871a-4f3e-8128-1cd1885d5288/761e7fe4-871a-4f3e-8128-1cd1885d5288.mp3",
+        "audio_start": 26.0,
+        "audio_end": 122.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "mawwāl",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_07ee1daa-3bac-4bb8-922e-36729c11fc3a_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/07ee1daa-3bac-4bb8-922e-36729c11fc3a/07ee1daa-3bac-4bb8-922e-36729c11fc3a.mp3",
+        "audio_start": 1525.0,
+        "audio_end": 1687.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_4bb0c111-8864-488a-a1e9-49f504c36312_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/4bb0c111-8864-488a-a1e9-49f504c36312/4bb0c111-8864-488a-a1e9-49f504c36312.mp3",
+        "audio_start": 1596.0,
+        "audio_end": 1802.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mahzūz",
+        "uuid": "arab_andalusian_arab_andalusian_form_02b76946-deec-48cf-9007-770c37b6c3cc_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/02b76946-deec-48cf-9007-770c37b6c3cc/02b76946-deec-48cf-9007-770c37b6c3cc.mp3",
+        "audio_start": 1687.0,
+        "audio_end": 1927.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_0d0f31a6-dbf6-4aee-868e-76a6be2ffab3_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/0d0f31a6-dbf6-4aee-868e-76a6be2ffab3/0d0f31a6-dbf6-4aee-868e-76a6be2ffab3.mp3",
+        "audio_start": 180.0,
+        "audio_end": 245.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mahzūz al-awl",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_07ee1daa-3bac-4bb8-922e-36729c11fc3a_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/07ee1daa-3bac-4bb8-922e-36729c11fc3a/07ee1daa-3bac-4bb8-922e-36729c11fc3a.mp3",
+        "audio_start": 2.0,
+        "audio_end": 143.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_2c44caec-ea8c-474b-9dda-c55c660df969_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/2c44caec-ea8c-474b-9dda-c55c660df969/2c44caec-ea8c-474b-9dda-c55c660df969.mp3",
+        "audio_start": 0.0,
+        "audio_end": 108.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mahzūz",
+        "correct_answer": "tawshīt al-mīzān",
+        "uuid": "arab_andalusian_arab_andalusian_form_80e8e9d5-c0ee-4d24-9418-f098b7110ca7_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/80e8e9d5-c0ee-4d24-9418-f098b7110ca7/80e8e9d5-c0ee-4d24-9418-f098b7110ca7.mp3",
+        "audio_start": 68.0,
+        "audio_end": 109.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mahzūz al-thānī",
+        "uuid": "arab_andalusian_arab_andalusian_form_b11237b9-d45b-4b3a-a97b-ab7d198f927f_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/b11237b9-d45b-4b3a-a97b-ab7d198f927f/b11237b9-d45b-4b3a-a97b-ab7d198f927f.mp3",
+        "audio_start": 1991.0,
+        "audio_end": 2084.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mūssi‘",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_e0ce0420-165c-4339-8556-6d75a0b733c7_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/e0ce0420-165c-4339-8556-6d75a0b733c7/e0ce0420-165c-4339-8556-6d75a0b733c7.mp3",
+        "audio_start": 0.0,
+        "audio_end": 69.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mashālīyah",
+        "correct_answer": "tawshīt al-mīzān",
+        "uuid": "arab_andalusian_arab_andalusian_form_761e7fe4-871a-4f3e-8128-1cd1885d5288_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/761e7fe4-871a-4f3e-8128-1cd1885d5288/761e7fe4-871a-4f3e-8128-1cd1885d5288.mp3",
+        "audio_start": 193.0,
+        "audio_end": 270.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"error\": \"I'm unable to directly identify the specific Arab-Andalusian musical form from listening.\"}",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_e3003cd0-430a-4481-a33d-c15c22da2404_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/e3003cd0-430a-4481-a33d-c15c22da2404/e3003cd0-430a-4481-a33d-c15c22da2404.mp3",
+        "audio_start": 1926.0,
+        "audio_end": 2073.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"final_answer\": \"al-mūssi‘\"}",
+        "correct_answer": "tawshīt al-mīzān",
+        "uuid": "arab_andalusian_arab_andalusian_form_4cfc03f4-9378-41d3-acd5-87b09c68d46b_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/4cfc03f4-9378-41d3-acd5-87b09c68d46b/4cfc03f4-9378-41d3-acd5-87b09c68d46b.mp3",
+        "audio_start": 86.0,
+        "audio_end": 284.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "tawshīt al-nūbah",
+        "uuid": "arab_andalusian_arab_andalusian_form_c20e4852-d140-4909-acab-e850c0e7d8e8_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/c20e4852-d140-4909-acab-e850c0e7d8e8/c20e4852-d140-4909-acab-e850c0e7d8e8.mp3",
+        "audio_start": 114.0,
+        "audio_end": 269.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"name\": \"inshād\"}",
+        "correct_answer": "al-mahzūz al-thānī",
+        "uuid": "arab_andalusian_arab_andalusian_form_c20e4852-d140-4909-acab-e850c0e7d8e8_007",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/c20e4852-d140-4909-acab-e850c0e7d8e8/c20e4852-d140-4909-acab-e850c0e7d8e8.mp3",
+        "audio_start": 1353.0,
+        "audio_end": 1463.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_c2560f5e-e040-40ca-a390-72ed1ecd0792_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/c2560f5e-e040-40ca-a390-72ed1ecd0792/c2560f5e-e040-40ca-a390-72ed1ecd0792.mp3",
+        "audio_start": 2.0,
+        "audio_end": 194.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mūssi‘",
+        "correct_answer": "tawshīt al-nūbah",
+        "uuid": "arab_andalusian_arab_andalusian_form_7448d9c2-5261-4e70-bd98-6ed8416f908f_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/7448d9c2-5261-4e70-bd98-6ed8416f908f/7448d9c2-5261-4e70-bd98-6ed8416f908f.mp3",
+        "audio_start": 131.0,
+        "audio_end": 240.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"analysis_request\":\"audio\"}",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_a025eef0-d130-496f-9581-f5ce40bd1783_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/a025eef0-d130-496f-9581-f5ce40bd1783/a025eef0-d130-496f-9581-f5ce40bd1783.mp3",
+        "audio_start": 2.0,
+        "audio_end": 117.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-inṣirāf",
+        "uuid": "arab_andalusian_arab_andalusian_form_023b4a37-1ab4-4593-b03a-850ee0db8350_004",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/023b4a37-1ab4-4593-b03a-850ee0db8350/023b4a37-1ab4-4593-b03a-850ee0db8350.mp3",
+        "audio_start": 5387.0,
+        "audio_end": 5612.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "Inshād",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_bb44fb69-f787-4729-8470-1955eadb4862_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/bb44fb69-f787-4729-8470-1955eadb4862/bb44fb69-f787-4729-8470-1955eadb4862.mp3",
+        "audio_start": 1889.0,
+        "audio_end": 1975.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_99c711e8-0683-4a44-9116-fc2b9448d98d_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/99c711e8-0683-4a44-9116-fc2b9448d98d/99c711e8-0683-4a44-9116-fc2b9448d98d.mp3",
+        "audio_start": 0.0,
+        "audio_end": 129.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"error\": \"audio_analysis_not_supported\"}",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_ec5d2ba0-7c04-4d87-83b9-f82d363ca319_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/ec5d2ba0-7c04-4d87-83b9-f82d363ca319/ec5d2ba0-7c04-4d87-83b9-f82d363ca319.mp3",
+        "audio_start": 2.0,
+        "audio_end": 140.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mashālīyah",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_3e5a82a2-d806-45cc-876e-6fa8a2b5a61d_004",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/3e5a82a2-d806-45cc-876e-6fa8a2b5a61d/3e5a82a2-d806-45cc-876e-6fa8a2b5a61d.mp3",
+        "audio_start": 345.0,
+        "audio_end": 393.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_bc9625f1-cee7-432f-9f8d-dc9881a47dc2_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/bc9625f1-cee7-432f-9f8d-dc9881a47dc2/bc9625f1-cee7-432f-9f8d-dc9881a47dc2.mp3",
+        "audio_start": 0.0,
+        "audio_end": 49.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "mawwāl",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_224bfb11-f761-4976-bc71-42d9805e5d63_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/224bfb11-f761-4976-bc71-42d9805e5d63/224bfb11-f761-4976-bc71-42d9805e5d63.mp3",
+        "audio_start": 1264.0,
+        "audio_end": 1341.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mahzūz",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_97223154-d5c2-4c37-8e6c-4c998056a674_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/97223154-d5c2-4c37-8e6c-4c998056a674/97223154-d5c2-4c37-8e6c-4c998056a674.mp3",
+        "audio_start": 1.0,
+        "audio_end": 38.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_689a2401-00b8-44f5-8107-76bfe75a36fe_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/689a2401-00b8-44f5-8107-76bfe75a36fe/689a2401-00b8-44f5-8107-76bfe75a36fe.mp3",
+        "audio_start": 2.0,
+        "audio_end": 121.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"inshād\"}",
+        "correct_answer": "al-mahzūz",
+        "uuid": "arab_andalusian_arab_andalusian_form_679856bc-132f-4982-b04e-cbf6b5b1129b_004",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/679856bc-132f-4982-b04e-cbf6b5b1129b/679856bc-132f-4982-b04e-cbf6b5b1129b.mp3",
+        "audio_start": 1790.0,
+        "audio_end": 2010.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"name\": \"al-inṣirāf\"}",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_9781e524-92de-43f2-87e3-1e9f05931f0e_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/9781e524-92de-43f2-87e3-1e9f05931f0e/9781e524-92de-43f2-87e3-1e9f05931f0e.mp3",
+        "audio_start": 1.0,
+        "audio_end": 130.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"error\": \"Unable to identify the exact musical form from the provided audio excerpt.\"}",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_3e39495a-443d-483d-93d7-cdf96248c374_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/3e39495a-443d-483d-93d7-cdf96248c374/3e39495a-443d-483d-93d7-cdf96248c374.mp3",
+        "audio_start": 1595.0,
+        "audio_end": 1689.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_769ff214-27f4-4ac1-8750-a03015d51161_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/769ff214-27f4-4ac1-8750-a03015d51161/769ff214-27f4-4ac1-8750-a03015d51161.mp3",
+        "audio_start": 0.0,
+        "audio_end": 102.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"error\": \"I'm unable to identify the specific form of the Arab-Andalusian music excerpt from just the audio.\"}",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_3e5a82a2-d806-45cc-876e-6fa8a2b5a61d_006",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/3e5a82a2-d806-45cc-876e-6fa8a2b5a61d/3e5a82a2-d806-45cc-876e-6fa8a2b5a61d.mp3",
+        "audio_start": 1696.0,
+        "audio_end": 1770.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_9727ddbe-eb79-461b-9861-8a60336b17f6_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/9727ddbe-eb79-461b-9861-8a60336b17f6/9727ddbe-eb79-461b-9861-8a60336b17f6.mp3",
+        "audio_start": 0.0,
+        "audio_end": 89.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_8842c1f0-e261-4069-bd59-768bb9a3315c_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/8842c1f0-e261-4069-bd59-768bb9a3315c/8842c1f0-e261-4069-bd59-768bb9a3315c.mp3",
+        "audio_start": 1625.0,
+        "audio_end": 1717.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mahzūz al-thānī",
+        "uuid": "arab_andalusian_arab_andalusian_form_7a5cc189-4962-42d0-8141-d1374e933e46_006",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/7a5cc189-4962-42d0-8141-d1374e933e46/7a5cc189-4962-42d0-8141-d1374e933e46.mp3",
+        "audio_start": 2323.0,
+        "audio_end": 2379.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi)",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_1f623914-8002-4866-8a6e-4dc684e848d9_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/1f623914-8002-4866-8a6e-4dc684e848d9/1f623914-8002-4866-8a6e-4dc684e848d9.mp3",
+        "audio_start": 3.0,
+        "audio_end": 136.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-inṣirāf",
+        "uuid": "arab_andalusian_arab_andalusian_form_bb7adfee-f63d-4004-a457-b31ae784a0bd_008",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/bb7adfee-f63d-4004-a457-b31ae784a0bd/bb7adfee-f63d-4004-a457-b31ae784a0bd.mp3",
+        "audio_start": 2852.0,
+        "audio_end": 3119.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"al-inṣirāf\"}",
+        "correct_answer": "al-mahzūz al-awl",
+        "uuid": "arab_andalusian_arab_andalusian_form_095b5074-e93e-40a9-93a4-d90b48feda79_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/095b5074-e93e-40a9-93a4-d90b48feda79/095b5074-e93e-40a9-93a4-d90b48feda79.mp3",
+        "audio_start": 891.0,
+        "audio_end": 959.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "tawshīt al-mīzān",
+        "uuid": "arab_andalusian_arab_andalusian_form_99004770-1152-4fec-802a-a0014e9b9930_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/99004770-1152-4fec-802a-a0014e9b9930/99004770-1152-4fec-802a-a0014e9b9930.mp3",
+        "audio_start": 156.0,
+        "audio_end": 456.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-inṣirāf",
+        "uuid": "arab_andalusian_arab_andalusian_form_25dde40c-24c8-4411-8e2d-e4c1990917df_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/25dde40c-24c8-4411-8e2d-e4c1990917df/25dde40c-24c8-4411-8e2d-e4c1990917df.mp3",
+        "audio_start": 528.0,
+        "audio_end": 583.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mahzūz",
+        "correct_answer": "tawshīt al-nūbah",
+        "uuid": "arab_andalusian_arab_andalusian_form_2c44caec-ea8c-474b-9dda-c55c660df969_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/2c44caec-ea8c-474b-9dda-c55c660df969/2c44caec-ea8c-474b-9dda-c55c660df969.mp3",
+        "audio_start": 110.0,
+        "audio_end": 152.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"transcription\": \"Muwashshahat nabighat, wa bima na na na, ... anananana.\"}",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_f7bcb9af-6abb-4192-ae3d-37fa811034ce_007",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/f7bcb9af-6abb-4192-ae3d-37fa811034ce/f7bcb9af-6abb-4192-ae3d-37fa811034ce.mp3",
+        "audio_start": 2592.0,
+        "audio_end": 2684.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "",
+        "correct_answer": "tawshīt al-mīzān",
+        "uuid": "arab_andalusian_arab_andalusian_form_023b4a37-1ab4-4593-b03a-850ee0db8350_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/023b4a37-1ab4-4593-b03a-850ee0db8350/023b4a37-1ab4-4593-b03a-850ee0db8350.mp3",
+        "audio_start": 141.0,
+        "audio_end": 350.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"analysis\": \"Based on the musical characteristics of the excerpt—its melodic structure, rhythm, and performance style—this matches the form known as 'taqsīm', which typically involves instrumental improvisation commonly heard in Arab-Andalusian music.\"}",
+        "correct_answer": "al-tawshīh al-thāniyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_9b95a239-54c8-4cbe-b063-793b8718f022_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/9b95a239-54c8-4cbe-b063-793b8718f022/9b95a239-54c8-4cbe-b063-793b8718f022.mp3",
+        "audio_start": 189.0,
+        "audio_end": 340.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mahzūz al-thānī",
+        "uuid": "arab_andalusian_arab_andalusian_form_7448d9c2-5261-4e70-bd98-6ed8416f908f_004",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/7448d9c2-5261-4e70-bd98-6ed8416f908f/7448d9c2-5261-4e70-bd98-6ed8416f908f.mp3",
+        "audio_start": 3639.0,
+        "audio_end": 3920.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_4bb0c111-8864-488a-a1e9-49f504c36312_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/4bb0c111-8864-488a-a1e9-49f504c36312/4bb0c111-8864-488a-a1e9-49f504c36312.mp3",
+        "audio_start": 1.0,
+        "audio_end": 128.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"transcription\": \"It sounds like an instrumental piece with a structured melodic line and distinctive rhythm, characteristic of Arab-Andalusian forms such as 'tawshīh' or 'inṣirāf'. Given the style, I would identify this as 'taqs\\u012bm'.\"}",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_78593333-603a-4abe-9c9b-6c4db3abc61e_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/78593333-603a-4abe-9c9b-6c4db3abc61e/78593333-603a-4abe-9c9b-6c4db3abc61e.mp3",
+        "audio_start": 120.0,
+        "audio_end": 188.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mahzūz al-thānī",
+        "uuid": "arab_andalusian_arab_andalusian_form_769ff214-27f4-4ac1-8750-a03015d51161_004",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/769ff214-27f4-4ac1-8750-a03015d51161/769ff214-27f4-4ac1-8750-a03015d51161.mp3",
+        "audio_start": 2262.0,
+        "audio_end": 2414.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-inṣirāf",
+        "uuid": "arab_andalusian_arab_andalusian_form_97223154-d5c2-4c37-8e6c-4c998056a674_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/97223154-d5c2-4c37-8e6c-4c998056a674/97223154-d5c2-4c37-8e6c-4c998056a674.mp3",
+        "audio_start": 39.0,
+        "audio_end": 163.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"error\": \"I'm sorry, but I cannot identify speakers from a voice sample.\"}",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_799b1ba0-46ec-4d0d-bdff-e07d1dc07b09_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/799b1ba0-46ec-4d0d-bdff-e07d1dc07b09/799b1ba0-46ec-4d0d-bdff-e07d1dc07b09.mp3",
+        "audio_start": 1679.0,
+        "audio_end": 1788.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_13a8d4b9-8dbf-40c0-98df-db64791e43a9_004",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/13a8d4b9-8dbf-40c0-98df-db64791e43a9/13a8d4b9-8dbf-40c0-98df-db64791e43a9.mp3",
+        "audio_start": 252.0,
+        "audio_end": 326.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mūssi‘",
+        "uuid": "arab_andalusian_arab_andalusian_form_4cfc03f4-9378-41d3-acd5-87b09c68d46b_004",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/4cfc03f4-9378-41d3-acd5-87b09c68d46b/4cfc03f4-9378-41d3-acd5-87b09c68d46b.mp3",
+        "audio_start": 2014.0,
+        "audio_end": 2292.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mūssi‘",
+        "uuid": "arab_andalusian_arab_andalusian_form_7a6e069b-a84c-4848-b1d4-b4ac8f76d414_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/7a6e069b-a84c-4848-b1d4-b4ac8f76d414/7a6e069b-a84c-4848-b1d4-b4ac8f76d414.mp3",
+        "audio_start": 161.0,
+        "audio_end": 306.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mahzūz",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_02b76946-deec-48cf-9007-770c37b6c3cc_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/02b76946-deec-48cf-9007-770c37b6c3cc/02b76946-deec-48cf-9007-770c37b6c3cc.mp3",
+        "audio_start": 1.0,
+        "audio_end": 8.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_dae13b1f-b7fd-4db3-af3c-11784d51d829_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/dae13b1f-b7fd-4db3-af3c-11784d51d829/dae13b1f-b7fd-4db3-af3c-11784d51d829.mp3",
+        "audio_start": 1272.0,
+        "audio_end": 1420.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "tawshīt al-mīzān",
+        "uuid": "arab_andalusian_arab_andalusian_form_689a2401-00b8-44f5-8107-76bfe75a36fe_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/689a2401-00b8-44f5-8107-76bfe75a36fe/689a2401-00b8-44f5-8107-76bfe75a36fe.mp3",
+        "audio_start": 122.0,
+        "audio_end": 231.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mahzūz",
+        "uuid": "arab_andalusian_arab_andalusian_form_aecf65c2-ef6a-4e7a-a123-24fbe757684e_005",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/aecf65c2-ef6a-4e7a-a123-24fbe757684e/aecf65c2-ef6a-4e7a-a123-24fbe757684e.mp3",
+        "audio_start": 2622.0,
+        "audio_end": 2827.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"analysis\": \"Given the melismatic and improvisational nature of the singing in the provided sample, it strongly resembles a mawwāl, which is a traditional form of vocal improvisation often found in Arab-Andalusian music and other Middle Eastern traditions.\"}",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_13a8d4b9-8dbf-40c0-98df-db64791e43a9_009",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/13a8d4b9-8dbf-40c0-98df-db64791e43a9/13a8d4b9-8dbf-40c0-98df-db64791e43a9.mp3",
+        "audio_start": 2597.0,
+        "audio_end": 2710.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-inṣirāf",
+        "uuid": "arab_andalusian_arab_andalusian_form_761e7fe4-871a-4f3e-8128-1cd1885d5288_001",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/761e7fe4-871a-4f3e-8128-1cd1885d5288/761e7fe4-871a-4f3e-8128-1cd1885d5288.mp3",
+        "audio_start": 123.0,
+        "audio_end": 193.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"error\": \"I don't have the musical expertise to determine the specific form from the given list.\"}",
+        "correct_answer": "al-inṣirāf",
+        "uuid": "arab_andalusian_arab_andalusian_form_99004770-1152-4fec-802a-a0014e9b9930_006",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/99004770-1152-4fec-802a-a0014e9b9930/99004770-1152-4fec-802a-a0014e9b9930.mp3",
+        "audio_start": 3444.0,
+        "audio_end": 3634.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mūssi‘",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_44183247-4857-40cd-82bc-b4e9e3f458f1_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/44183247-4857-40cd-82bc-b4e9e3f458f1/44183247-4857-40cd-82bc-b4e9e3f458f1.mp3",
+        "audio_start": 0.0,
+        "audio_end": 77.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_9b95a239-54c8-4cbe-b063-793b8718f022_002",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/9b95a239-54c8-4cbe-b063-793b8718f022/9b95a239-54c8-4cbe-b063-793b8718f022.mp3",
+        "audio_start": 341.0,
+        "audio_end": 358.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-mūssi‘",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_b787f4e2-dce1-4bfe-89b3-193cbaa5c90d_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/b787f4e2-dce1-4bfe-89b3-193cbaa5c90d/b787f4e2-dce1-4bfe-89b3-193cbaa5c90d.mp3",
+        "audio_start": 0.0,
+        "audio_end": 131.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_33423585-e406-40ec-ba28-88b0768cb668_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/33423585-e406-40ec-ba28-88b0768cb668/33423585-e406-40ec-ba28-88b0768cb668.mp3",
+        "audio_start": 0.0,
+        "audio_end": 170.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "mawwāl",
+        "correct_answer": "inshād",
+        "uuid": "arab_andalusian_arab_andalusian_form_3e5a82a2-d806-45cc-876e-6fa8a2b5a61d_008",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/3e5a82a2-d806-45cc-876e-6fa8a2b5a61d/3e5a82a2-d806-45cc-876e-6fa8a2b5a61d.mp3",
+        "audio_start": 2043.0,
+        "audio_end": 2206.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_095b5074-e93e-40a9-93a4-d90b48feda79_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/095b5074-e93e-40a9-93a4-d90b48feda79/095b5074-e93e-40a9-93a4-d90b48feda79.mp3",
+        "audio_start": 1.0,
+        "audio_end": 113.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-inṣirāf",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_c20e4852-d140-4909-acab-e850c0e7d8e8_004",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/c20e4852-d140-4909-acab-e850c0e7d8e8/c20e4852-d140-4909-acab-e850c0e7d8e8.mp3",
+        "audio_start": 383.0,
+        "audio_end": 446.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "{\"file_path\": \"user_audio.mp3\", \"task\": \"classify_arab_andalusian_form\"}",
+        "correct_answer": "al-tawshīh al-thāniyah lilnnūbah",
+        "uuid": "arab_andalusian_arab_andalusian_form_33423585-e406-40ec-ba28-88b0768cb668_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/33423585-e406-40ec-ba28-88b0768cb668/33423585-e406-40ec-ba28-88b0768cb668.mp3",
+        "audio_start": 271.0,
+        "audio_end": 449.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "",
+        "correct_answer": "al-tawshīh al-thāniyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_bc9625f1-cee7-432f-9f8d-dc9881a47dc2_003",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/bc9625f1-cee7-432f-9f8d-dc9881a47dc2/bc9625f1-cee7-432f-9f8d-dc9881a47dc2.mp3",
+        "audio_start": 569.0,
+        "audio_end": 695.0,
+        "other": ""
+    },
+    {
+        "question": "Identify the musical form of this Arab-Andalusian music excerpt.\nYou must choose exactly one transliterated name from the following list:\nal-inṣirāf, al-mahzūz, al-mahzūz al-awl, al-mahzūz al-thānī, al-mashālīyah, al-mūssi‘, al-tawshīh al-khāmsah, al-tawshīh al-rāb‘ah, al-tawshīh al-sāb‘ah, al-tawshīh al-sādsah, al-tawshīh al-thālithah, al-tawshīh al-thālithah lilnnūbah, al-tawshīh al-thāniyah, al-tawshīh al-thāniyah lilnnūbah, al-tawshīh al-thāniyah linūbat al-istihlāl, al-tawshīh al-ūlá, al-tawshīh al-ūlá lilnnūbah, al-tūāshī al-sab‘ ( dūn al-ūlá wal-sāb‘ahi), inshād, inṣirāf al-basīṭ, mashālīyah, mawwāl, taqsīm, tawshīt al-mīzān, tawshīt al-mīzān ( bi-al-qawli), tawshīt al-nūbah, tawshīt al-nūbah ( bi-al-qawli), ṣāmat ruṣṣad al-dhayl.\nReturn only the selected name. No explanation.",
+        "response": "al-tawshīh al-khāmsah",
+        "correct_answer": "al-mashālīyah",
+        "uuid": "arab_andalusian_arab_andalusian_form_3fb6107c-13be-4006-851a-a857ed2f80bb_000",
+        "audioid": "/data/home/qp252387/CMI-bench/data/arab_andalusian/documents/3fb6107c-13be-4006-851a-a857ed2f80bb/3fb6107c-13be-4006-851a-a857ed2f80bb.mp3",
+        "audio_start": 2.0,
+        "audio_end": 71.0,
+        "other": ""
+    }
+]

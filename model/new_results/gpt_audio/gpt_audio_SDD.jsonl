@@ -1,0 +1,922 @@
+[
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_clip\": \"https://example.com/song_clip.mp3\"}",
+        "correct_answer": "Electronic song, so loopable, with cycle structures and a strong set base.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/99/1180599.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"This Is My House\", \"artist\": \"Unknown\", \"genre\": \"Electronic/House\", \"description\": \"A driving electronic house track with a steady beat, synthesized bass lines, and repetitive vocal samples stating 'This is my house.' The rhythm is energetic and suitable for dancing, characteristic of house music.\"}",
+        "correct_answer": "Electronic instrumental house music that builds up quickly and can be used in a club or in the background while studying or relaxing",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/97/1116697.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"analysis_request\": \"The user has provided a musical clip. They want a description of the song, so I will analyze the audio to identify genre, style, tempo, and mood.\"}",
+        "correct_answer": "Innocent and playful classical music for orchestra featuring wind musical instruments such as oboes or fagots.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/88/146588.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_query\": \"The piano piece played\"}",
+        "correct_answer": "Calming and tense classical music played only on piano with strong variance in change of dynamics (velocity)",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/06/1169706.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Break Me Shake Me\", \"artist\": \"Savage Garden\", \"album\": \"Savage Garden\", \"year\": 1997, \"genre\": \"Pop Rock\"}",
+        "correct_answer": "00s indie pop rock song with a 50s rythim vibe.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/17/741317.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"result\": \"The music seems to have a solemn and emotional tone, characterized by slow, deliberate piano chords and a gentle melodic progression. It conveys a sense of melancholy or introspection, evoking feelings of nostalgia or contemplation.\"}",
+        "correct_answer": "Slow stoic pop piano with choir like vocals and string instrumentation later accented by modern feeling drums.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/46/5346.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_title\": \"Unknown Song\", \"artist\": \"Unknown Artist\", \"description\": \"The song features gentle acoustic guitar strumming with a calm and reflective melody. The lyrics express sentiments of introspection and realization, suggesting that the singer has seen or experienced everything they have before. The overall mood of the song feels contemplative and somewhat melancholic, evoking a sense of nostalgia or familiarity.\"}",
+        "correct_answer": "Acoustic guitar and vocal only song using open chords with a sad feeling",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/45/66945.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"analysis_request\": \"Please provide a description of the song, including its genre, mood, tempo, and any prominent instruments or notable musical elements.\"}",
+        "correct_answer": "Instrumental with mostly piano that has a melancholic feel which can be heard alone",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/22/376422.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_sample\": \"audio_data_placeholder\"}",
+        "correct_answer": "Sexy dance music with a bit of irregular meter. Occasional female voice on top.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/13/1336413.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song\": \"Flash floods and forest fires, your eyes in the rearview mirror. Raining on a lonely wire.\", \"artist\": \"Unknown\"}",
+        "correct_answer": "A slow paced acoustic folk/indie type song featuring a man and his guitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/54/1156054.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_sample\": \"drumming and shakuhachi flute\"}",
+        "correct_answer": "This track features a prominent african style drum beat that later layers on with other atmospheric beats",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/59/7259.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_audio\": \"\"}",
+        "correct_answer": "A symphonic orchestra intro, followed by piano and electronic sounds, builds into a modern calm electronic song with female vocals and some ethnic atmosphere.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/90/1057890.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"music_url\": \"user_uploaded_clip\"}",
+        "correct_answer": "A lively and happy ska song featuring energetic brass and children vocals.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/08/415208.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_snippet\": null}",
+        "correct_answer": "Soft French jazz instrumental song in ternary rhythm with a lead electric guitar.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/21/48721.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_request\": \"See the magical circle, tattooed on my ankle...\"}",
+        "correct_answer": "A classic chord progression used in a playful way to give sound for sunny day.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/71/1009671.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_sample_base64\":\"U29uZyBmaWxlIGNvbnRlbnQgaGVyZQ==\"}",
+        "correct_answer": "This track is calm, quite and repetitive, evoking a dream.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/40/5340.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Grind On\", \"artist\": \"J-Kwon\", \"album\": \"Hood Hop\", \"year\": 2004, \"genre\": \"Hip-Hop\"}",
+        "correct_answer": "Contemporary hip-hop with a single male rapper and classical Indian instrumentation",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/21/172021.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_sample\": \"attachment\"}",
+        "correct_answer": "Oh, this track has the adequate guitar effects. Minimal lyrics.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/19/1357019.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Smoke on the Water\", \"artist\": \"Deep Purple\", \"album\": \"Machine Head\", \"year\": 1972, \"genre\": \"Hard Rock\"}",
+        "correct_answer": "Instrumental mostly on acoustic guitar and drums that has a lively feel and can be used before the start of a concert or event or in the background of a festival",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/44/1159244.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"audio_data\": \"UklGRkYAAABXQVZFZm10IBAAAAABAAEAgD4AAIA+AAABAAgAZGF0YQAAAAA=\"}",
+        "correct_answer": "Lovely piece perfectly synchronized, one can hear every voice.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/86/285486.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Smooth Jazz Groove\", \"artist\": \"Unknown\", \"genre\": \"Jazz\", \"details\": \"The song features a smooth saxophone melody with a laid-back groove. It has a relaxed, soulful rhythm, accompanied by gentle percussion and mellow guitar chords. The arrangement gives off a classic smooth jazz vibe, suitable for easy listening.\"}",
+        "correct_answer": "A groovy saxophone plays freely to open, which gives way to a relaxed guitar and minute drum backing. The mood feels like basking in a hot tub in midsummer, at a Californian poolside. The guitar harmonies bob around each other gracefully. The music continues to amble along gently.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/00/1060600.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song\":\"Automatic\",\"artist\":\"The Mowgli's\",\"album\":\"American Feelings\",\"release_year\":2019,\"genre\":\"Indie pop\",\"description\":\"This indie pop track from The Mowgli's blends catchy melodies with introspective lyrics. The song explores themes of self-worth and vulnerability, focusing on the feeling of inadequacy when comparing oneself to someone else. The upbeat instrumentation contrasts with the emotional weight of the lyrics, creating a dynamic and engaging listening experience.\"}",
+        "correct_answer": "Vocal pop song with piano accompaniment that is sad with rock-style instrumentation in a professional recording session.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/01/1051201.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Unknown Song\", \"description\": \"The song features a series of steady, electronic beats with a mid-tempo rhythm. It seems to have a consistent percussion pattern throughout, giving it a hypnotic or trance-like quality. There may be layers of synthesizers providing atmospheric texture, but there are no obvious vocals or distinct melodic lines present in the provided segment.\"}",
+        "correct_answer": "a soothing electronic piece with shimmering sounds, tribal percussion and, repetitive synth motif and several layers of pads",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/45/1053845.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"En Vacances\", \"artist\": \"Pierre-Jean Gaucher\", \"language\": \"French\", \"theme\": \"A cheerful song about going on vacation, expressing excitement and happiness despite the gloomy weather in the skies of France. The singer looks forward to reaching the seaside, spending time with his wife and dog, and enjoying some beers after a long journey.\"}",
+        "correct_answer": "Heavy metal song with folk influences, drum and distorted guitars are sustained by a French speaking male voice and a synth lead, in some point the music stops and there is a rain sample.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/89/103089.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"analysis of the song\":\"The song features a mellow, finger-picked guitar progression with a warm, resonant tone. The chord progression feels relaxed and contemplative, giving the piece a calm and soothing atmosphere. It's likely an instrumental piece, focusing on the gentle interplay of chords and a steady rhythm, creating a sense of tranquility and introspection.\"}",
+        "correct_answer": "The song starts with an acoustic guitar and then a electric guitar is added. It is an ambient rock song.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/01/387501.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"analysis of the audio\": \"The track features a steady, mid-tempo beat with a groovy bassline, rhythmic percussion, and bright, melodic elements. The overall mood seems upbeat and laid-back, giving off a relaxed, funky vibe. It's mostly instrumental with elements suggestive of chill electronic or nu-disco genres.\"}",
+        "correct_answer": "Instrumental jazz ensemble with a bossa nova rhythmic vibe that conveys a sense of positivity.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/72/1353972.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Breathe\", \"artist\": \"Télépopmusik\", \"album\": \"Genetic World\", \"release_year\": 2001}",
+        "correct_answer": "The song has a spanish jazz blues vibe that uses a bunch of instruments to complement the vocals, bass and acoustic melody which one can listen to while relaxing having a glass of wine either in a bar or at home",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/20/457120.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"songUrl\": \"\"}",
+        "correct_answer": "It sounds like punchy cheesey club music. some echoic backing vocals,  quite fast-paced, feels like being in a European club or an advert for a holiday/club that you would see on the TV. something about it also feels a bit sad, with boisterous basslines/beat.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/00/945200.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_descriptions\":{\"lyrics\":\"Seeing through my eyes, advantage isn’t clear. Never understood, I was always labeled weird. When my lips part, my words become truth. Then I become something we can’t undo.\",\"possible_themes\":[\"feeling misunderstood\",\"embracing personal authenticity\",\"the power of speech\"]}}",
+        "correct_answer": "An English pop song with dancing rhythm in 4/4 beat, with a synthesized counter melody.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/57/135657.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"analysis_request\": \"description of song\"}",
+        "correct_answer": "Genre seems like a electric music and it reminds me of a club where people are dressed in 1980's fashion(neon, colorful outfit).",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/95/508495.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Dust on My Halo\", \"artist\": \"Shawn Colvin\", \"album\": \"All Fall Down\", \"year\": 2012, \"description\": \"The song 'Dust on My Halo' by Shawn Colvin portrays themes of vulnerability, reflection, and imperfection. It blends acoustic and folk influences, featuring heartfelt lyrics about life's ups and downs and embracing personal flaws. With a soothing melody and introspective tone, the song invites listeners to connect with their own personal journeys and experiences.\"}",
+        "correct_answer": "Indie rock song from a 4 piece band that has a faster tempo and energetic beat",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/20/1357120.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_sample\": \"data:audio/...\"}",
+        "correct_answer": "Intriguing, slowly progressing electronic tune perfectly match for an indie platform game",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/81/348881.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Walk in the Sunshine\", \"description\": \"This song is an uplifting anthem about reclaiming one's joy and confidence. The lyrics speak about taking a joyous walk in the sunshine and asserting ownership over one's world, which has been neglectful for too long. The tone is positive and empowering, encouraging listeners to step forward into the light and proclaim their presence.\"}",
+        "correct_answer": "This is an energetic and positive rock song with guitars, keyboard, drums and a male vocal.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/18/1357118.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Twisted by the New Religion\", \"artist\": \"Golden Earring\", \"album\": \"Cut\", \"release_year\": 1982, \"genre\": \"Rock\"}",
+        "correct_answer": "In this song there are indie-rock sounds, the instruments used are guitars, bass and drums. It's the song of a band in which are present two voices, the principal voice is of a man and the chorus is done by a woman. It reminds some nostalgic feeling",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/13/1356313.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_clip\": \"data\"}",
+        "correct_answer": "This song starts with a piano that can be heard from far but then gets exciting with guitar and a fast-paced male vocal.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/07/6007.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_clip\": \"data:audio/wav;base64,UklGRjwAAABXQVZFZm10IBAAAAABAAEAgD4AAAB9AAACABAAZGF0YQAAAAA=\"}",
+        "correct_answer": "Electronic instrumental music with a base melody that stays the same throughout the song and other melodies are layered on top that can be used in a club or casual listening",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/18/24018.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Break\", \"artist\": \"Three Days Grace\", \"album\": \"Life Starts Now\", \"release_year\": 2009, \"genre\": \"Alternative Rock/Post-Grunge\", \"description\": \"A high-energy song featuring powerful guitar riffs and strong vocals, 'Break' conveys themes of liberation and the desire to break free from negativity. The lyrics encourage listeners to free themselves from situations or influences that are holding them back.\"}",
+        "correct_answer": "It's an alternative rock song, with male vocals, drums bass, and guitar which sounds like a synth with a heavy chorus. It sounds sad and melancholy",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/89/450989.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Be Prepared\"}",
+        "correct_answer": "Its a instrumental song, sounds epic and grand, like a score of a movie, has drums, keys, strings. It is kind of mysterious, sad, epic spacey",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/62/1157362.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_name\": \"Down with the Sickness\", \"artist\": \"Disturbed\"}",
+        "correct_answer": "A traditional heavy metal riff intro with a transition to grunge-like verse.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/90/127590.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Listen to the Leaves\", \"lyrics_snippet\": \"listen to the leaves, crashing\"}",
+        "correct_answer": "starts with a very sad sounding string, but then introduces male vocal and acoustic guitar which conflicts the vibe. A mysterious song, because of the elements used, but overall has a sad vibe",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/72/243172.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"analyze_audio\": true}",
+        "correct_answer": "Instrumental piano with a classical genre that has a feel of something going up and down and yet is optimistic",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/18/1169718.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Here It Goes Again\", \"artist\": \"OK Go\", \"album\": \"Oh No\", \"year\": 2005, \"genre\": \"Alternative Rock/Power Pop\"}",
+        "correct_answer": "A sweet and fun track featuring slide guitar and a male vocal.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/90/323090.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Dreamscape\", \"artist\": \"Acoustic Moods\", \"album\": \"Gentle Strings\", \"year\": 2021, \"description\": \"Dreamscape is a soothing instrumental track featuring gentle guitar strums and soft melodic lines. The piece exudes a calm, peaceful atmosphere and is often used for relaxation or as background music for studying and meditation.\"}",
+        "correct_answer": "Cheesy pop song with a 80s vibe. A female voice with a guitar in the back and a soft drum beat, with a basic synth lead strongly reverbed.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/39/780639.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"artist\": \"Jamey Johnson\", \"track\": \"It Feels Like Rain\"}",
+        "correct_answer": "Folk song, countryside music. It is  relax, peaceful. Male voice.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/35/786935.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"songTitle\": \"I Love You\", \"artist\": \"Unknown\", \"theme\": \"Expressions of deep affection\", \"lyricsSummary\": \"The singer expresses their profound love for someone, suggesting that every molecule in their body would sing this person's name. They convey the intensity of their feelings, emphasizing that they love the person not because it's easy but simply because they do.\", \"mood\": \"Warm, heartfelt, intimate\"}",
+        "correct_answer": "Love pop songs primarily vocal and finger style acoustic guitar focused with lyrics expressing affection towards their lover",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/04/1294004.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Epic Cinematic Adventure\", \"duration\": 182}",
+        "correct_answer": "At first, this track recalls a slow movement of a Mahler symphony - lush, enveloping orchestral strings slowly spinning a mournful dirge - but its lack of melodic direction, and its repetitiveness, suggest that it is movie music.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/79/25379.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"analysis_request\":\"The user provided audio and asked for a description of the song. I will need to process the content of the audio to describe it.\"}",
+        "correct_answer": "Soothing ambient soundscape with characteristic piano flourishes and a soft drum backdrop",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/37/208937.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Flacon Crayon Pinceau Blaireau\", \"artist\": \"Thomas Fersen\", \"album\": \"Pièce Montée des Grands Jours\", \"genre\": \"Chanson française\", \"year\": 2003}",
+        "correct_answer": "an acoustic French song with soft singing taking some influences from country music",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/58/76658.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"track_name\": \"Yellow\", \"artist_name\": \"Coldplay\"}",
+        "correct_answer": "Very country-blusy fantastic guitar riffs, smooth & calm. Perfect mix of multiple guitars",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/25/785425.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"audio_url\":\"The provided audio seems like an instrumental track with ambient and electronic elements. It features a slow, atmospheric build-up with smooth synths and possibly subtle beats, creating a soothing and immersive soundscape. The overall mood of the song is calm and introspective.\"}",
+        "correct_answer": "The track intro reminds me to Radiohead, then when the groove starts it sounds like Primal Scream.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/97/415597.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"voice_sample\": \"The audio features a gentle acoustic guitar melody with a light, soothing arrangement. The guitar playing is melodic and calming, suggesting a relaxed and serene atmosphere. The tune doesn't include any lyrics or vocals, focusing entirely on the instrumental performance. The style could be described as acoustic, folk, or soft instrumental music, suitable for peaceful backgrounds or reflective moments.\"}",
+        "correct_answer": "A deeply soothing track featuring two string instruments makes one peaceful with theirselves and the world.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/54/1063454.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"analysis_type\":\"describe\"}",
+        "correct_answer": "Genre seems like a electric music played with violin and feels like I'm about to do some challenging things, and the mood is pretty dark",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/17/700217.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_url\": \"\"}",
+        "correct_answer": "This track feels like OST of a musical movie which is based in London, full of fog and mystery.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/46/14046.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_sample\": \"The landing is on the Sea of Tranquility...\"}",
+        "correct_answer": "Instrumentals in which the drums specifically the snare drum is pronounced and vocals that creates a large halo effect",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/93/437793.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Snowflakes Like Feathers\", \"artist\": \"Unknown\", \"album\": \"Unknown\", \"description\": \"The song is a reflective piece, describing four individuals standing together under the night sky as snowflakes fall gently around them. Its mood conveys serenity and togetherness, evoking the tranquility of a snowy evening.\"}",
+        "correct_answer": "Acoustic guitar brings in a rueful tune to begin; finger-picking provides accompaniment to a male vocalist who sings a pretty and lamenting tune that reminds me of a song that would be played at the end of a drama TV show while a montage plays.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/90/43990.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"analysis_request\": \"The user has provided an audio clip of a song and would like a description of it. I'll listen to the audio and then describe it.\"}",
+        "correct_answer": "A medium-paced EDM-style song with an intro by a synthesizer, features some ambient sound and simple drum.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/84/1245184.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"analysis_request\": \"The provided audio contains a classical piano piece. Please identify the piece and provide a brief description.\"}",
+        "correct_answer": "Classical instrumental piano that gives a range of emotions from soothing to tension",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/53/359653.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Matroshka\", \"artist\": \"Dani Shay\", \"album\": \"Dani Shay\"}",
+        "correct_answer": "A retrospective track to 80's sound with industrial vocals.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/87/364087.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"analysis_request\":\"The user provided an audio clip of a song. They would like a description of the song. The description may include the genre, mood, tempo, instrumentation, and any notable characteristics.\"}",
+        "correct_answer": "This song starts with a ukulele and builds up with percussion using claps and an acoustic guitar that plays the same rhythm as the ukulele with melody played on a xylophone and has a very upbeat feel to it",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/13/1143013.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"audio_data\": \"UklGRtQAAABXQVZFZm10IBAAAAABAAEAESsAACJWAAACABAAZGF0YdgAAACAgICA\"}",
+        "correct_answer": "A relaxing cinematic ambient soundtrack with synthesized strings playing delicately and harmoniously.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/68/509068.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Hand Me Down My Walking Cane\", \"artist\": \"Traditional\", \"genre\": \"Folk\", \"themes\": [\"Departure\", \"Travel\", \"Freedom\"], \"release_year\": null}",
+        "correct_answer": "Blue-grass leaning country with banjos, slide guitar, and a gruff male lead singer",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/39/786939.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"query\": \"given song\"}",
+        "correct_answer": "String-led number that grows in stature and has a cinematic feel",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/01/1162101.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Gimme All Your Lovin'\", \"artist\": \"ZZ Top\", \"album\": \"Eliminator\", \"release_year\": 1983, \"genre\": \"Rock\"}",
+        "correct_answer": "This track conveys a celebratory mood as in a road trip, where one is having time of his/her life exploring new things, discovering their inner thrill-seeker persona.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/02/12302.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_sample\": \"The given audio appears to be an instrumental track with a strong rhythm and melody. It features multiple instruments, including a prominent use of strings and possibly percussion. The mood is upbeat and lively, which might suggest that it's from a genre such as pop or a film score. However, to give a more precise description, I can utilize a specialized function.\"}",
+        "correct_answer": "Classic video instruction background song with major chord and ukelele.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/65/938065.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"hearing_task\": \"describe_audio\"}",
+        "correct_answer": "initially calm and slightly solemn solo piano with pronounced quick double attacks on some notes making it more lively later on",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/62/359662.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_url\": \"\"}",
+        "correct_answer": "A very energetic and bright funk rock song which features a noticeably solid guitar licks.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/95/6495.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"artist\": \"John Legend\", \"track\": \"All of Me\"}",
+        "correct_answer": "electronic music track that has chill and relaxed beats",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/03/108303.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"artist\": \"10,000 Maniacs\", \"track\": \"Like the Weather\", \"album\": \"In My Tribe\", \"year\": 1987, \"description\": \"A dreamy and melodic tune that captures the feeling of change and introspection. The song uses whimsical, poetic imagery to describe a character's moods and the spaces she inhabits, inviting listeners on a reflective journey.\"}",
+        "correct_answer": "The beat is similar to one played in a circus like that of leaps and runs with acoustic guitar and vocal licks accompanying vocal lines",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/44/260844.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_sample\": \"data\"}",
+        "correct_answer": "A dreamy and ethereal piece of electronic music with a Spanish guitar.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/81/1245181.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"audio\": \"example_audio_clip_url\"}",
+        "correct_answer": "The waves in the background give the track a lofi feeling. the drums are crunchy and not lack some low-end but are quite present. The piano in the background feels almost improvisational. Overall, it feels like a melancholic boom-bap track.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/80/1242780.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"audio_data\": \"UklGRiQAAABXQVZFZm10IBAAAAABAAEAgD4AAIA+AAABAAgAZGF0YQAAAAA=\"}",
+        "correct_answer": "A positive tune with a surprising mix of instruments: acoustic guitar, tabla and sitar",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/15/785415.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"analysis\": \"This song features a smooth, mid-tempo instrumental with a catchy, repetitive guitar or synth riff serving as the main hook. It's likely from a pop or rock genre, emphasizing rhythm and melody. The composition uses a consistent beat, creating a laid-back and engaging atmosphere. The harmonies are relatively simple, which makes the song accessible and easy to listen to.\"}",
+        "correct_answer": "Pop, cheerful and happy. listen it when you wake up. male voice, handbells and synth.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/71/1356871.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Stanley's Song\", \"artist\": \"Peter Wolf Crier\", \"album\": \"Inter-Be\", \"release_year\": 2010, \"genre\": \"Indie Folk\"}",
+        "correct_answer": "Pop song with claps, piano chords and vocals",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/34/1036934.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"artist\": \"Legião Urbana\", \"song\": \"Tempo Perdido\", \"language\": \"Portuguese\", \"description\": \"This is a classic Brazilian rock song by the band Legião Urbana. 'Tempo Perdido' features poetic lyrics about the passage of time, life experiences, and the inevitability of change. The track is marked by a melodic guitar riff and introspective vocals, creating an emotional and reflective atmosphere.\"}",
+        "correct_answer": "A driving indie rock song sung in Spanish by a male vocalist.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/58/1312858.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Petite Fillette\", \"language\": \"French\", \"theme\": \"A little girl skipping through a forest\", \"details\": \"The song describes a young girl with a pink backpack featuring Hello Kitty, happily skipping along with a regular rhythm. The mood is joyful and carefree, capturing a moment of simple childhood happiness.\"}",
+        "correct_answer": "Emotional and intimate lovely French song featuring acoustic guitars and soft male vocals",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/89/986589.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Violin Solo in D Major\", \"artist\": \"Unknown Violinist\", \"genre\": \"Classical\", \"mood\": \"Serene\", \"instruments\": [\"Violin\"], \"tempo\": \"Moderate\"}",
+        "correct_answer": "Sad melodic instrumental using violin and piano and elements of xylophone as a percussion",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/16/865116.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_request\": {\"lyrics\": \"Avance, avance. Oui patron, avance. Oui patron. Voilà. Dis-moi, si je t'enlève tes chaînes, tu me promets d'être bien sage? C'est promis patron. Comment tu t'appelles déjà? John Coffey patron, comme le café mais ça s'écrit pas pareil. Assieds-toi là-bas. Oui patron.\"}}",
+        "correct_answer": "This song starts with a strange french conversation and chain sounds and then gives way to a very heavy and intense synth metal section.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/53/3453.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "",
+        "correct_answer": "Electronic pop song from 2010 with rapping-ish male vocals in verse and melodic female vocals in chorus.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/78/354778.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"hearing_sample\": \"\"}",
+        "correct_answer": "It is a folk song, with violin a drum beat, guitar, and pipes . It is also an instrumental song",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/27/599227.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"For The Love\", \"artist\": \"Rashad and Confidence\", \"description\": \"The song 'For The Love' by Rashad and Confidence talks about devotion and commitment. The lyrics express a desire to settle down, leave behind the lifestyle of seeking fleeting thrills, and focus on a loving relationship. The tone is heartfelt, emphasizing loyalty and the willingness to do anything for a partner. The song’s production, typical of Rashad and Confidence, likely includes soulful samples and classic hip-hop beats, supporting the earnest message of the lyrics.\"}",
+        "correct_answer": "A well produced fun rap song that features some arabesque elements.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/31/172031.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Lost\", \"artist\": \"Dermot Kennedy\", \"album\": \"Without Fear\", \"release_year\": 2019, \"genre\": \"Indie Folk\"}",
+        "correct_answer": "Pop rock uptempo song reminding of the 60s but with a more modern overall sound. Male voice,  with a catchy chorus that surprisingly moves to a short synth interlude before the second verse. An happy sounding song with a hint of melancholy.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/73/1009673.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_query\": \"Joyeux ne l'est plus vraiment...\"}",
+        "correct_answer": "This is a high bpm heavy metal song sung in french that sounds like System of a Down",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/05/39105.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Canção do Mar\", \"artist\": \"Dulce Pontes\", \"album\": \"Lusitana\", \"release_year\": 1993, \"description\": \"A fado-influenced song that captures longing and nostalgia, often associated with Portuguese culture and the sea.\"}",
+        "correct_answer": "Joyful Brazilian samba with a flamenco guitar and a soft female voice.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/67/83867.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Theme from Jurassic Park\", \"composer\": \"John Williams\", \"description\": \"An iconic orchestral theme from the 1993 film Jurassic Park, characterized by its majestic and awe-inspiring melody that evokes wonder and the grandeur of dinosaurs and prehistoric landscapes.\"}",
+        "correct_answer": "Ambient cinematic instrumental song. Starts with a glockenspiel that quickly moves to a soft and warm major lullaby with strings and a soft female choir, with a pure fairytale atmosphere. A flute is introduced halfway with a lead melody. Afterwards the glock starts a fast melody and the choir quickly comes in, the song becomes darker, gothic, but still fiabesque.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/52/1173652.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"song_title\":\"Someone Like You\",\"artist\":\"Adele\"}",
+        "correct_answer": "A simple reverberant piano track with background discordant ambience.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/75/916175.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Meio Fio\", \"artist\": \"Kid Abelha\"}",
+        "correct_answer": "A reggae style drum groove with accompanying stylistic echoes, performed with electric guitar and a male vocal singing in French.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/41/1327741.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Unknown\", \"artist\": \"Unknown\", \"genre\": \"Unknown\"}",
+        "correct_answer": "starts with guitar ostinato over a descending cyclic minor harmonic progression, inducing some melancholic tension, after which the B section consists of a lyrical heavy rock / metal guitar solo",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/12/461012.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Señorita\", \"artists\": [\"Shawn Mendes\", \"Camila Cabello\"], \"album\": \"Single\", \"release_date\": \"2019-06-21\", \"genre\": [\"Pop\", \"Latin Pop\"], \"description\": \"A sultry summer duet with playful lyrics and catchy Latin-inspired melody, the song describes a passionate romance and features a back-and-forth between Shawn Mendes and Camila Cabello.\"}",
+        "correct_answer": "mood: uplifting, inspiring\nvocals: male singer\ninstruments: guitar, electronic synthesizers",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/95/1093795.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"analysis\": \"The audio contains a piano melody with a soft and uplifting tone, played at a moderate tempo. The repeated arpeggiated chords create a gentle, flowing rhythm, evoking a sense of calmness and inspiration. The overall sound is smooth and harmonious, making it feel peaceful and emotionally uplifting.\", \"description\": \"This song features a gentle and uplifting piano melody, built on flowing arpeggiated chords. Its moderate tempo and smooth, harmonious progression create a peaceful and inspirational atmosphere.\"}",
+        "correct_answer": "Girl singing on top of a dramatic electronic tune with a violin and muted guitar.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/20/700220.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"title\": \"Te he prometido\", \"artist\": \"Leo Dan\", \"description\": \"A heartfelt ballad expressing unrequited love and the promise to remain devoted despite heartache, featuring a classic Latin pop sound with guitars and sentimental vocals.\"}",
+        "correct_answer": "Happy Spanish music that provide a good relaxed music with a man singing in spanish with trumpets",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/65/357365.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"analysis_type\":\"describe\"}",
+        "correct_answer": "A bright and light piece of piano music that conveys innocence and peace.",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/73/1313073.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Please provide the description of given song.",
+        "response": "{\"music_description_request\": \"interpreting a part of song\"}",
+        "correct_answer": "Easygoing acoustic guitar duet with an on-the-road appeal",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/SDD/audio/audio/23/785423.2min.mp3",
+        "audio_start": 0.0,
+        "audio_end": 30.0,
+        "other": ""
+    }
+]
