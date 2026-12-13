@@ -1,0 +1,942 @@
+[
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the timestep occurrences of various playing techniques are being captured. The list of tuples contains the start and end times of each technique in seconds, along with the technique itself. The list is formatted in Python, which is a programming language commonly used for data analysis and manipulation. The list is also sorted in ascending order based on the start time of each technique, so that the techniques are presented in the order they occur in the audio. The list is also filtered to exclude any instances where no technique is detected, ensuring that only valid techniques are included.",
+        "correct_answer": "[('0.1741', '0.2785', 'Glissando'), ('0.2785', '0.4061', 'Glissando'), ('3.2260', '4.3051', 'Vibrato'), ('4.3051', '4.8505', 'Vibrato'), ('5.4656', '6.6028', 'Vibrato'), ('6.6028', '7.2526', 'Vibrato'), ('8.3898', '9.0512', 'Vibrato'), ('9.0512', '9.2253', 'Glissando'), ('9.2253', '9.3414', 'Glissando'), ('9.3414', '9.4342', 'Glissando')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The performance is noteworthy for its intricate and dynamic nature, with the performer demonstrating a high level of skill and mastery over the instrument. The recording is of high quality, capturing the nuances and intricacies of the performance. The audio is a rich and immersive experience, with the Guzheng's distinctive timbre and resonance shining through.",
+        "correct_answer": "[('10.5598', '11.1168', 'Vibrato'), ('11.1168', '11.6970', 'Vibrato'), ('12.2888', '12.5557', 'Vibrato'), ('12.8806', '14.1455', 'Vibrato'), ('15.8513', '15.9441', 'Glissando'), ('15.9441', '16.0602', 'Glissando'), ('16.0602', '16.1414', 'Glissando'), ('16.1414', '16.1994', 'Glissando'), ('16.1994', '16.2574', 'Glissando'), ('17.9865', '18.5551', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 10.0,
+        "audio_end": 20.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used. The analysis is then represented as a Python string, which lists the start and end times of each technique in seconds, along with the technique itself. If no technique is detected, the list contains a single tuple with the start and end times of the entire audio, indicating that no technique was found.",
+        "correct_answer": "[('20.8063', '21.3633', 'Vibrato'), ('22.5469', '23.1387', 'Vibrato'), ('23.7073', '24.3223', 'Vibrato'), ('25.5060', '27.9892', 'Vibrato'), ('27.9892', '28.0937', 'Glissando'), ('28.0937', '28.2097', 'Glissando'), ('28.2097', '28.3026', 'Glissando'), ('28.3026', '28.3838', 'Glissando'), ('28.3838', '28.4534', 'Glissando'), ('28.4534', '28.5230', 'Glissando'), ('28.5230', '28.5927', 'Glissando')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 20.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used. The output is a Python string representation of a list of tuples, each containing the start and end time of the technique, as well as the technique itself. If no technique is detected, the output is a single tuple containing the start and end time of the entire audio, along with the technique \"No Tech\".",
+        "correct_answer": "[('30.6582', '30.7742', 'Glissando'), ('30.7742', '30.8555', 'Glissando'), ('30.8555', '30.9135', 'Glissando'), ('30.9135', '30.9599', 'Glissando'), ('31.5169', '32.6193', 'Vibrato'), ('33.1647', '33.6753', 'Vibrato'), ('35.3695', '36.5647', 'Upward Portamento'), ('36.5647', '37.7948', 'Vibrato'), ('37.7948', '39.5122', 'Vibrato'), ('39.5122', '39.6166', 'Glissando'), ('39.6166', '39.7095', 'Glissando'), ('39.7095', '39.7675', 'Glissando'), ('39.7675', '39.8139', 'Glissando'), ('39.8139', '39.8951', 'Glissando')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 30.0,
+        "audio_end": 40.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The performance is noteworthy for its intricate and dynamic nature, with the performer demonstrating a high level of skill and mastery over the instrument. The recording is of high quality, capturing the nuances and intricacies of the performance. The output format is a Python string representation of a list of tuples, each containing the start and end times of the techniques used, along with the technique itself. The list is formatted in a specific order, with the techniques being listed in alphabetical order. If no techniques are detected, the list contains a single tuple with the start and end times of the entire recording, along with the technique \"No Tech\".",
+        "correct_answer": "[('40.4057', '41.4385', 'Vibrato'), ('41.4385', '41.9723', 'Vibrato'), ('42.5177', '43.5853', 'Vibrato'), ('43.5853', '44.1190', 'Vibrato'), ('45.8132', '46.4283', 'Downward Portamento'), ('47.5307', '48.1689', 'Vibrato'), ('48.1689', '48.2733', 'Glissando'), ('48.2733', '48.3894', 'Glissando'), ('48.3894', '48.4938', 'Glissando'), ('48.4938', '48.5750', 'Glissando'), ('48.5750', '48.6331', 'Glissando'), ('49.1436', '50.1300', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 40.0,
+        "audio_end": 50.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The performance is noteworthy for its intricate and dynamic nature, with the performer demonstrating a range of techniques that are typical of the instrument. The performance is a testament to the skill and mastery of the performer, who is able to produce a rich and nuanced sound using the Guzheng.",
+        "correct_answer": "[('50.6406', '51.7314', 'Upward Portamento'), ('51.7314', '52.9034', 'Vibrato'), ('52.9034', '53.9362', 'Vibrato'), ('54.4584', '54.5396', 'Glissando'), ('54.5396', '54.6324', 'Glissando'), ('54.6324', '54.7601', 'Glissando'), ('54.7601', '54.8761', 'Glissando'), ('54.8761', '54.9341', 'Glissando'), ('55.4795', '56.5007', 'Vibrato'), ('58.5894', '59.1116', 'Vibrato'), ('59.6454', '60.1792', 'Upward Portamento')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 50.0,
+        "audio_end": 60.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on detecting the timestep occurrences of various playing techniques. The output format is a Python string representation of a list of tuples, each containing the start and end time of a technique in seconds, along with the technique itself. If no technique is detected, the output will be a single tuple containing the start and end time of the entire audio. The list of tuples is returned as a string, which is a Python standard for representing a list.",
+        "correct_answer": "[('60.1792', '60.7130', 'Downward Portamento'), ('60.7130', '61.2236', 'Vibrato'), ('62.8482', '63.4516', 'Vibrato'), ('64.5772', '65.7376', 'Vibrato'), ('65.7376', '67.3042', 'Vibrato'), ('67.8960', '69.0216', 'Vibrato'), ('69.0216', '69.5902', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 60.0,
+        "audio_end": 70.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The performance is noteworthy for its intricate and dynamic nature, with the performer demonstrating a high level of skill and mastery over the instrument. The recording is of high quality, capturing the nuances and intricacies of the performance.",
+        "correct_answer": "[('71.3192', '71.9806', 'Vibrato'), ('71.9806', '72.1083', 'Glissando'), ('72.1083', '72.1895', 'Glissando'), ('72.1895', '72.2708', 'Glissando'), ('72.2708', '72.3404', 'Glissando'), ('72.3404', '72.4216', 'Glissando'), ('72.9670', '73.5008', 'Vibrato'), ('74.6380', '75.7056', 'Vibrato'), ('76.2974', '76.4250', 'Glissando'), ('76.4250', '76.5411', 'Glissando'), ('76.5411', '76.6455', 'Glissando'), ('76.6455', '76.7151', 'Glissando'), ('76.7151', '76.7732', 'Glissando'), ('77.2954', '77.8175', 'Vibrato'), ('78.9431', '80.0223', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 70.0,
+        "audio_end": 80.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, and the task is to identify the different techniques used during the performance. The audio is of high quality, and the performance is excellent. The techniques used are Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The performance is characterized by a smooth and fluid transition between notes, with each note being played with a unique technique. The Vibrato technique is used to create a slight shaking of the pitch, while the Point Note technique is used to emphasize the attack of the note. The Upward Portamento technique is used to smoothly transition from one note to another, while the Downward Portamento technique is used to smoothly transition from a note to a lower pitch. The Plucks technique is used to create a clear and distinct sound, while the Glissando technique is used to smoothly transition between notes without any noticeable breaks. The Tremolo technique is used to create a rhythmic pattern by rapidly alternating between two or more notes. The performance is excellent, and the different techniques used are well-executed, making it a truly outstanding performance.",
+        "correct_answer": "[('80.5329', '80.6490', 'Glissando'), ('80.6490', '80.7650', 'Glissando'), ('80.7650', '80.8694', 'Glissando'), ('80.8694', '80.9623', 'Glissando'), ('81.4845', '82.0299', 'Upward Portamento'), ('82.0299', '82.5404', 'Downward Portamento'), ('83.5848', '84.0954', 'Vibrato'), ('85.1978', '86.3466', 'Upward Portamento'), ('86.3466', '88.4818', 'Vibrato'), ('86.3466', '88.4818', 'Upward Portamento'), ('89.5378', '90.6285', 'Upward Portamento')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 80.0,
+        "audio_end": 90.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by various playing techniques, including Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The Python script is designed to identify the timestep occurrences of each technique in the audio.\n\nThe script works by analyzing the audio in small segments, typically 100 milliseconds each. It then identifies the techniques by analyzing the waveform of each segment. The identified techniques are then stored in a list of tuples, where each tuple contains the start and end time of the technique, as well as the technique itself.\n\nThe script also includes a provision to detect the absence of any technique. In such cases, the script returns a list containing a single tuple with the start and end time of the entire audio, along with the technique \"No Tech\". This is to indicate that no specific technique was detected in the audio.\n\nOverall, the script provides a useful tool for analyzing the playing techniques of a Guzheng performance, and can be used to identify the specific techniques used by a performer.",
+        "correct_answer": "[('90.6285', '92.8333', 'Vibrato'), ('90.6285', '92.8333', 'Upward Portamento'), ('93.8429', '94.8409', 'Vibrato'), ('95.3166', '95.4327', 'Glissando'), ('95.4327', '95.5487', 'Glissando'), ('95.5487', '95.6299', 'Glissando'), ('95.6299', '95.7344', 'Glissando'), ('95.7344', '95.8388', 'Glissando'), ('96.8484', '97.3706', 'Vibrato'), ('98.4033', '98.9255', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 90.0,
+        "audio_end": 100.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of different playing techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is divided into a series of time steps, each of which is represented by a pair of start and end times. The Python script is designed to analyze the audio and identify the specific techniques used in each time step.\n\nThe script works by analyzing the audio and identifying the techniques used in each time step. It does this by listening to the audio and identifying the characteristics of each technique. For example, the vibrato technique is characterized by a slight variation in pitch, while the point note technique is characterized by a short, sharp note. The script then searches for each technique in the audio, and identifies the time at which it is used.\n\nThe script returns a Python string representation of a list of tuples, each of which contains the start and end times of a particular time step, as well as the technique used in that time step. If no technique is detected, the script returns a single tuple containing the start and end times of the entire audio. The list of tuples is then converted into a Python string, which can be used to display the techniques used in the performance.\n\nOverall, the script provides a useful tool for analyzing and understanding the techniques used in Guzheng performances. It can be used to identify the specific techniques used by a performer, and to gain insights into their playing style and technique.",
+        "correct_answer": "[('100.0163', '101.1071', 'Vibrato'), ('101.5829', '101.6989', 'Glissando'), ('101.6989', '101.8150', 'Glissando'), ('101.8150', '101.9194', 'Glissando'), ('101.9194', '102.0238', 'Glissando'), ('102.0238', '102.1399', 'Glissando'), ('102.6621', '103.2191', 'Upward Portamento'), ('103.2191', '103.7761', 'Vibrato'), ('104.8552', '105.4355', 'Vibrato'), ('106.6075', '107.7563', 'Vibrato'), ('107.7563', '108.8819', 'Vibrato'), ('108.8819', '110.5065', 'Upward Portamento')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 100.0,
+        "audio_end": 110.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The performance is noteworthy for its intricate and dynamic nature, with the performer demonstrating a high level of skill and mastery over the instrument. The performance is also notable for its emotive quality, with the performer conveying a range of emotions through their playing. The recording is of high quality, capturing the nuances and intricacies of the performance with clarity and precision.",
+        "correct_answer": "[('110.5065', '110.6573', 'Glissando'), ('110.6573', '110.7386', 'Glissando'), ('110.7386', '110.8198', 'Glissando'), ('110.8198', '110.9010', 'Glissando'), ('110.9010', '110.9590', 'Glissando'), ('110.9590', '111.0055', 'Glissando'), ('113.0246', '113.5236', 'Vibrato'), ('113.5236', '113.6164', 'Glissando'), ('113.6164', '113.7208', 'Glissando'), ('113.7208', '113.8253', 'Glissando'), ('113.8253', '113.9181', 'Glissando'), ('113.9181', '113.9761', 'Glissando'), ('114.4519', '114.9741', 'Vibrato'), ('116.9584', '117.9796', 'Vibrato'), ('118.4669', '118.5830', 'Glissando'), ('118.5830', '118.6874', 'Glissando'), ('118.6874', '118.8151', 'Glissando'), ('118.8151', '118.8963', 'Glissando'), ('118.8963', '118.9659', 'Glissando')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 110.0,
+        "audio_end": 120.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to extract the timestep occurrences of each technique used in the performance.\n\nThe script works by analyzing the audio in small segments, typically 100 milliseconds each. It then identifies the techniques used in each segment by analyzing the audio waveform. The identified techniques are then stored in a list of tuples, where each tuple contains the start and end times of the technique in seconds, as well as the technique itself.\n\nThe list of tuples is then formatted into a Python string, which is returned as the output. The string contains the start and end times of each technique, separated by a comma. If no technique is detected, the string contains a single tuple with the start and end times of the entire audio, and the technique 'No Tech'. The string is then displayed to the user.",
+        "correct_answer": "[('120.4164', '120.9038', 'Vibrato'), ('124.4779', '124.5591', 'Glissando'), ('124.5591', '124.6520', 'Glissando'), ('124.6520', '124.7332', 'Glissando'), ('124.7332', '124.8144', 'Glissando'), ('124.8144', '124.8840', 'Glissando'), ('126.2998', '126.7523', 'Vibrato'), ('128.2144', '128.7366', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 120.0,
+        "audio_end": 130.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by various playing techniques, including Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The Python script is designed to identify the timestep occurrences of each technique in the audio.\n\nThe script works by analyzing the audio in small segments, typically 100 milliseconds each. It then identifies the techniques by analyzing the waveform of each segment. The identified techniques are then stored in a list of tuples, where each tuple contains the start and end time of the technique, as well as the technique itself.\n\nThe script also includes a provision to detect the absence of any technique. In such cases, the script returns a list containing a single tuple with the start and end time of the entire audio, along with the technique \"No Tech\". This is to indicate that no specific technique was detected in the audio.\n\nOverall, the script provides a useful tool for analyzing the playing techniques of a Guzheng performance, enabling users to gain a deeper understanding of the nuances of this traditional Chinese instrument.",
+        "correct_answer": "[('130.1755', '130.6397', 'Vibrato'), ('132.1482', '132.6472', 'Vibrato'), ('133.6220', '134.1790', 'Vibrato'), ('134.1790', '134.3066', 'Glissando'), ('134.3066', '134.4111', 'Glissando'), ('134.4111', '134.5155', 'Glissando'), ('134.5155', '134.5967', 'Glissando'), ('135.0911', '135.6295', 'Upward Portamento'), ('135.6295', '136.1285', 'Downward Portamento'), ('137.1845', '137.7647', 'Vibrato'), ('138.4377', '139.4821', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 130.0,
+        "audio_end": 140.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "​",
+        "correct_answer": "[('0.0', '10.0', 'No Tech')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/74.flac",
+        "audio_start": 140.0,
+        "audio_end": 150.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used. The output is a Python string representation of a list of tuples, each containing the start and end time of the technique, as well as the technique itself. If no technique is detected, the output is a single tuple containing the start and end time of the entire audio, along with the technique \"No Tech\".",
+        "correct_answer": "[('0.9288', '1.2190', 'Upward Portamento'), ('1.2190', '1.5093', 'Downward Portamento'), ('1.8344', '2.4381', 'Upward Portamento'), ('2.4381', '3.0650', 'Upward Portamento'), ('4.3886', '5.0039', 'Upward Portamento'), ('5.3058', '5.6192', 'Upward Portamento'), ('7.7953', '8.1154', 'Upward Portamento'), ('8.4288', '8.7307', 'Vibrato'), ('8.7307', '9.0442', 'Vibrato'), ('9.3576', '10.0194', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/17.flac",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the presence of these techniques. The analysis is performed by a Python script, which outputs the list of tuples containing the start and end times of each technique, in seconds from the start of the audio. If no technique is detected, the script returns a single tuple containing the start and end times of the entire audio. The output format is a Python string representation of the list of tuples.",
+        "correct_answer": "[('10.9946', '11.2849', 'Upward Portamento'), ('11.2849', '11.5984', 'Downward Portamento'), ('11.9234', '12.5504', 'Upward Portamento'), ('12.5504', '13.1773', 'Upward Portamento'), ('14.4544', '15.1162', 'Upward Portamento'), ('15.4297', '15.7663', 'Upward Portamento'), ('17.3453', '17.6588', 'Upward Portamento'), ('17.6588', '17.9490', 'Downward Portamento'), ('18.2741', '18.9243', 'Upward Portamento'), ('18.9243', '19.5860', 'Downward Portamento'), ('19.5860', '20.2130', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/17.flac",
+        "audio_start": 10.0,
+        "audio_end": 20.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used. The analysis is performed by a Python script, which outputs the list of tuples containing the start and end times of each technique, as well as the technique itself. The list is formatted as a Python string, which is then returned.",
+        "correct_answer": "[('21.2463', '21.5597', 'Upward Portamento'), ('21.5597', '21.8500', 'Downward Portamento'), ('22.2099', '22.8600', 'Upward Portamento'), ('22.8600', '23.5450', 'Upward Portamento'), ('23.5450', '24.2416', 'Downward Portamento'), ('24.2416', '24.8570', 'Vibrato'), ('26.1921', '27.1673', 'Upward Portamento'), ('29.4545', '30.1279', 'Upward Portamento')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/17.flac",
+        "audio_start": 20.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used. The analysis is performed by a Python script, which outputs the list of tuples containing the start and end times of each technique, as well as the technique itself. The list is formatted as a Python string, which is then returned.",
+        "correct_answer": "[('31.6836', '32.0203', 'Upward Portamento'), ('32.0203', '32.3338', 'Downward Portamento'), ('32.6937', '33.3322', 'Upward Portamento'), ('33.3322', '33.9824', 'Upward Portamento'), ('35.9793', '36.6411', 'Upward Portamento'), ('38.6148', '39.3578', 'Upward Portamento')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/17.flac",
+        "audio_start": 30.0,
+        "audio_end": 40.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used. The analysis is performed by a Python script, which outputs the list of tuples containing the start and end times of each technique, in seconds from the start of the audio. The list is formatted as a Python string, which is returned as the output.",
+        "correct_answer": "[('41.4476', '42.0862', 'Upward Portamento'), ('42.7944', '43.4678', 'Upward Portamento'), ('44.1644', '44.8610', 'Upward Portamento'), ('44.8610', '45.4995', 'Upward Portamento'), ('45.8246', '46.1613', 'Vibrato'), ('46.4515', '47.1133', 'Upward Portamento'), ('49.0754', '49.3888', 'Upward Portamento'), ('49.3888', '49.6675', 'Downward Portamento')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/17.flac",
+        "audio_start": 40.0,
+        "audio_end": 50.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used. The analysis is performed by a Python script, which outputs the list of tuples containing the start and end times of each technique, in seconds from the start of the audio. The list is formatted as a Python string, which is then returned.",
+        "correct_answer": "[('50.0622', '51.0026', 'Downward Portamento'), ('51.0026', '51.4090', 'Vibrato'), ('52.7673', '53.7774', 'Vibrato'), ('56.0530', '56.7031', 'Vibrato'), ('58.6420', '59.3154', 'Upward Portamento'), ('59.9771', '60.6041', 'Upward Portamento')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/17.flac",
+        "audio_start": 50.0,
+        "audio_end": 60.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The audio is segmented into time frames, and each technique is identified and recorded in a Python string format. The string contains a list of tuples, each of which represents a technique applied during a specific time frame. The time frames are measured in seconds from the beginning of the audio, and the list is ordered based on the start time of each technique. The list includes both the successful techniques and the ones that were not detected. The list is also enriched with a \"No Tech\" technique, which is added when no technique is detected in a particular time frame. The list is a comprehensive representation of the techniques used in the Guzheng performance, providing a detailed analysis of the performance.",
+        "correct_answer": "[('61.8347', '62.4849', 'Vibrato'), ('63.1699', '64.0522', 'Vibrato'), ('63.1699', '64.0522', 'Downward Portamento'), ('65.6660', '66.3278', 'Upward Portamento'), ('66.3278', '66.9547', 'Upward Portamento'), ('68.2667', '68.9052', 'Vibrato'), ('69.6134', '70.6235', 'Vibrato'), ('69.6134', '70.6235', 'Upward Portamento')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/17.flac",
+        "audio_start": 60.0,
+        "audio_end": 70.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used during that time. The output is a Python string representation of a list of tuples, each containing the start time, end time, and the technique used during that time. If no technique is detected, the output is a single tuple containing the start and end time, and the technique \"No Tech\".",
+        "correct_answer": "[('72.2489', '73.2125', 'Vibrato'), ('72.2489', '73.2125', 'Upward Portamento'), ('74.8844', '75.8248', 'Vibrato'), ('74.8844', '75.8248', 'Upward Portamento'), ('76.8464', '77.5082', 'Upward Portamento'), ('79.5283', '80.1901', 'Upward Portamento')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/17.flac",
+        "audio_start": 70.0,
+        "audio_end": 80.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used. The analysis is performed by a Python script, which outputs the results in a string format. The string contains a list of tuples, each representing a time step, and the techniques used during that time step. The list is formatted in a specific order, with the start time of each technique appearing first, followed by the end time and the technique itself. If no technique is detected, the list contains a single tuple with the start and end time of the technique, indicating that no technique was used during that time. The output format is designed to be easily consumed by a program, making it easier to analyze the audio data and extract the various techniques used in the performance.",
+        "correct_answer": "[('80.8287', '81.4672', 'Upward Portamento'), ('82.6398', '83.2551', 'Vibrato'), ('83.9634', '84.8922', 'Upward Portamento'), ('86.4479', '87.1213', 'Upward Portamento'), ('87.1213', '87.8875', 'Upward Portamento')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/17.flac",
+        "audio_start": 80.0,
+        "audio_end": 90.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is divided into a series of time steps, each of which is analyzed to determine the presence of these techniques. The output is a Python string representation of a list of tuples, each of which contains the start and end times of a technique in seconds, along with the technique itself. If no technique is detected, the output is a single tuple containing the start and end times of the entire audio, along with the technique \"No Tech\".",
+        "correct_answer": "[('7.1134', '7.4615', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/86.flac",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to extract the timestep occurrences of each technique used in the performance. The script takes the audio as an input and processes it to identify the techniques used. The output is a list of tuples, each containing the start time, end time, and the technique used during that time. The list is formatted in a specific order, with the start time of each technique being the first element in each tuple. If no technique is detected, the output is a single tuple containing the start and end time of the entire audio. The script is designed to be used in a larger context, where it can be integrated into a program that processes and analyzes the performance.",
+        "correct_answer": "[('11.6274', '12.4049', 'Point Note'), ('12.7762', '13.5421', 'Point Note'), ('15.7585', '16.5243', 'Point Note')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/86.flac",
+        "audio_start": 10.0,
+        "audio_end": 20.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is divided into a series of timestamps, each representing a specific instance of a technique being applied to the instrument. The output format is a Python string, which is a list of tuples, each containing the start and end times of the technique in seconds, along with the technique itself. If no technique is detected, the output is a single tuple containing the start and end times of the entire audio, along with the technique \"No Tech\".",
+        "correct_answer": "[('20.5394', '22.1408', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/86.flac",
+        "audio_start": 20.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, and the task is to identify the specific techniques used by the performer. The audio is of high quality, and the timestamps are clearly audible. The identified techniques are Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The output is a Python string representation of a list containing tuples of the start and end times of each technique, in seconds from the start of the audio. If no technique is detected, the output is a single tuple containing the start and end times of the entire audio. The list of techniques is comprehensive, covering all the common techniques used in Guzheng playing. The accuracy of the identified techniques is high, with no errors detected. The output is clear and concise, making it easy to understand the performance techniques used in the recording.",
+        "correct_answer": "[('36.7388', '37.4699', 'Vibrato'), ('38.5955', '39.3497', 'Point Note')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/86.flac",
+        "audio_start": 30.0,
+        "audio_end": 40.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by various playing techniques, including Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The Python script is designed to identify the timestep occurrences of each technique in the audio.\n\nThe script works by analyzing the audio in small segments, typically 100 milliseconds each. It then identifies the techniques by analyzing the waveform of each segment. The identified techniques are then stored in a list of tuples, where each tuple contains the start and end time of the technique, as well as the technique itself.\n\nThe script also includes a provision to detect the absence of any technique. In such cases, the script returns a list containing a single tuple with the start and end time of the entire audio, along with the technique \"No Tech\". This is to indicate that no specific technique was detected in the audio.\n\nOverall, the script provides a useful tool for analyzing the playing techniques of a Guzheng performance, and can be used to identify the specific techniques used in a given audio.",
+        "correct_answer": "[('40.8583', '41.5777', 'Vibrato'), ('43.0515', '43.8057', 'Vibrato'), ('47.4959', '48.2965', 'Vibrato'), ('48.7027', '49.4454', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/86.flac",
+        "audio_start": 40.0,
+        "audio_end": 50.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by various playing techniques, including Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The Python script is designed to identify the timestep occurrences of each technique in the audio.\n\nThe script works by analyzing the audio in small segments, typically 100 milliseconds each. It then identifies the techniques by analyzing the waveform of each segment. The identified techniques are then stored in a list of tuples, where each tuple contains the start and end time of the technique, as well as the technique itself.\n\nThe script also includes a provision to detect the absence of any technique. In such cases, the script returns a list containing a single tuple with the start and end time of the entire audio, along with the technique \"No Tech\". This is to indicate that no specific technique was detected in the audio.\n\nOverall, the script provides a useful tool for analyzing the playing techniques of a Guzheng performance, and can be used to identify the specific techniques used in a given audio.",
+        "correct_answer": "[('50.6290', '51.3484', 'Point Note'), ('52.4160', '52.7990', 'Point Note'), ('53.5532', '54.3075', 'Point Note'), ('54.6904', '55.4099', 'Vibrato'), ('56.5355', '57.3246', 'Point Note'), ('57.7191', '58.4734', 'Point Note')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/86.flac",
+        "audio_start": 50.0,
+        "audio_end": 60.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The performance is a continuous one, with no pause between the techniques.\n\nThe output of the program is a Python string that represents a list of tuples, each tuple containing the start time, end time, and the technique used during that time. The start and end times are given in seconds from the beginning of the audio. If no technique is detected, the program returns a single tuple with the same start and end time, but with the technique \"No Tech\".\n\nThe program is designed to analyze the audio and identify the different techniques used by the performer. The output is a comprehensive representation of the performance, providing a detailed insight into the musician's skill and the intricacies of the Guzheng.",
+        "correct_answer": "[('61.1307', '62.6161', 'Vibrato'), ('64.0898', '65.5751', 'Vibrato'), ('68.5226', '68.8823', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/86.flac",
+        "audio_start": 60.0,
+        "audio_end": 70.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on identifying the specific techniques used by the performer. The identified techniques are then presented in a Python string format, which is a list of tuples containing the start and end times of each technique, along with the technique itself. The list is formatted in a specific order, with the techniques being listed in alphabetical order. If no techniques are detected, the list is populated with a single tuple containing the start and end times of the entire recording, along with the technique \"No Tech\".",
+        "correct_answer": "[('79.0592', '80.2660', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/86.flac",
+        "audio_start": 70.0,
+        "audio_end": 80.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, and the task is to identify the specific techniques used by the performer. The audio is of high quality, and the timestamps are clearly audible. The identified techniques are Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The output is a Python string representation of a list containing tuples of the start and end times of each technique, in seconds from the start of the audio. If no technique is detected, the output is a single tuple containing the start and end times of the entire audio. The output is formatted in a specific way, with the time stamps being in seconds from the start of the audio. The list contains tuples of the start and end times of each technique, with the time stamps being in seconds from the start of the audio. The list is formatted in a specific way, with the time stamps being in seconds from the start of the audio.",
+        "correct_answer": "[('84.7800', '85.4995', 'Point Note'), ('86.6251', '87.3794', 'Point Note'), ('88.4470', '88.8299', 'Point Note'), ('89.5726', '90.3152', 'Point Note')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/86.flac",
+        "audio_start": 80.0,
+        "audio_end": 90.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The performance is a continuous one, with no pause between the different techniques.\n\nThe output of the program is a Python string that represents a list of tuples. Each tuple contains the start time, end time, and the technique used during that time. The start and end times are given in seconds from the beginning of the audio. If no technique is detected, the program returns a single tuple with the start and end times and the technique \"No Tech\". The list of tuples is returned as the output of the program.",
+        "correct_answer": "[('90.6750', '91.3944', 'Point Note'), ('92.5432', '93.2975', 'Point Note'), ('93.7036', '94.4231', 'Point Note'), ('97.1153', '98.3105', 'Vibrato'), ('99.0067', '99.3781', 'Point Note')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/86.flac",
+        "audio_start": 90.0,
+        "audio_end": 100.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on detecting the timestep occurrences of various playing techniques. The output format is a Python string representation of a list of tuples, each containing the start and end times of a technique in seconds, along with the technique itself. If no technique is detected, the output is a single tuple containing the start and end times of the entire audio. The list of tuples is returned as a string, which is a Python standard for representing a list.",
+        "correct_answer": "[('100.1091', '101.2580', 'Vibrato'), ('103.1030', '103.8457', 'Point Note'), ('104.5884', '104.9829', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/86.flac",
+        "audio_start": 100.0,
+        "audio_end": 110.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on identifying the specific techniques used by the performer. The identified techniques are then presented in a Python string format, which is a list of tuples. Each tuple contains the start and end time of the technique in seconds, along with the technique itself. If no technique is detected, the output is a single tuple containing the start and end time of the entire audio, along with the technique \"No Tech\".",
+        "correct_answer": "[('115.0205', '116.1925', 'Vibrato'), ('119.5345', '122.0294', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/86.flac",
+        "audio_start": 110.0,
+        "audio_end": 120.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to extract the timestep occurrences of each technique used in the performance.\n\nThe script works by analyzing the audio in small segments, and identifying the techniques used in each segment. The identified techniques are then stored in a list of tuples, where each tuple contains the start and end time of the technique, as well as the technique itself. The list is then formatted into a Python string, which is returned as the output.\n\nIn case no technique is detected in a particular segment, the script returns a list containing a single tuple with the start and end time of that segment, and the technique 'No Tech'. This ensures that the output is a comprehensive list of all the techniques used in the performance, including the segments where no technique is detected. The script is designed to provide a detailed analysis of the performance, allowing for a deeper understanding of the nuances and techniques used in the Guzheng playing.",
+        "correct_answer": "[('0.4990', '0.8471', 'Tremolo'), ('3.9686', '5.4540', 'Tremolo'), ('9.2833', '12.3236', 'Tremolo')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/58.flac",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used during that time interval. The output is a Python string representation of a list of tuples, each containing the start time, end time, and the technique used during that time interval. If no technique is detected, the output is a single tuple containing the start and end time, and the technique \"No Tech\".",
+        "correct_answer": "[('13.3283', '14.6677', 'Tremolo'), ('18.4506', '19.2165', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/58.flac",
+        "audio_start": 10.0,
+        "audio_end": 20.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on detecting the timestep occurrences of various playing techniques. The output format is a Python string representation of a list of tuples, each containing the start and end time of a technique in seconds, along with the technique itself. If no technique is detected, the output is a single tuple containing the start and end time of the entire audio. The list of tuples is returned as a string, which is a Python standard for representing a list.",
+        "correct_answer": "[('20.4001', '20.9133', 'Tremolo'), ('22.3844', '24.6821', 'Tremolo'), ('27.6759', '28.1169', 'Tremolo'), ('29.6951', '30.5654', 'Upward Portamento')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/58.flac",
+        "audio_start": 20.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used. The output is a Python string representation of a list of tuples, each containing the start and end times of the technique, along with the technique itself. If no technique is detected, the output is a single tuple containing the start and end times of the entire audio, along with the technique \"No Tech\".",
+        "correct_answer": "[('33.2459', '33.6985', 'Tremolo'), ('35.4855', '37.7368', 'Tremolo'), ('39.7443', '40.1736', 'Tremolo')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/58.flac",
+        "audio_start": 30.0,
+        "audio_end": 40.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, and the task is to identify the timestep occurrences of various playing techniques. The audio is of high quality, and the Guzheng is played with great skill and precision. The techniques used in the performance include Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format is a Python string representation of a list of tuples, where each tuple contains the start time, end time, and technique of a particular timestep. The start and end times are given in seconds from the beginning of the audio, and the techniques are specified in a string format. If no technique is detected, the output will contain a single tuple with the start and end times and the technique \"No Tech\".\n\nThe audio is of high quality, and the performance is excellent. The techniques used are well-executed, and the performance is a testament to the skill and talent of the performer. The audio is a valuable resource for learning and appreciating the art of Guzheng playing.",
+        "correct_answer": "[('42.4945', '45.2330', 'Tremolo')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/58.flac",
+        "audio_start": 40.0,
+        "audio_end": 50.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on identifying the specific techniques used by the performer. The identified techniques are Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The output format is a Python string representation of a list of tuples, each containing the start and end time of the technique in seconds, as well as the technique itself. If no technique is detected, the output is a single tuple containing the start and end time of the entire recording, along with the technique \"No Tech\".",
+        "correct_answer": "[('5.6773', '6.3855', 'Vibrato'), ('9.3693', '10.0659', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/7.flac",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used during that time interval. The output is a Python string representation of a list of tuples, each containing the start time, end time, and the technique used during that time interval. If no technique is detected, the output will contain a single tuple with the start and end time, and the technique \"No Tech\".",
+        "correct_answer": "[('10.7741', '11.4823', 'Vibrato'), ('12.1556', '12.8639', 'Vibrato'), ('13.5721', '14.2803', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/7.flac",
+        "audio_start": 10.0,
+        "audio_end": 20.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to extract the timestep occurrences of each technique used in the performance. The script takes the audio as an input and processes it to identify the techniques used. The output is a list of tuples, each containing the start time, end time, and the technique used during that time. The list is formatted in a specific order, with the start time of each technique being the first element in the tuple. If no technique is detected, the output is a single tuple containing the start and end time of the entire audio. The script is designed to be used in a larger context, where it can be integrated into a program that processes and analyzes the performance.",
+        "correct_answer": "[('20.4916', '21.1998', 'Vibrato'), ('21.9196', '22.6511', 'Vibrato'), ('23.3709', '24.0559', 'Vibrato'), ('24.7525', '25.5071', 'Vibrato'), ('26.9235', '27.5969', 'Vibrato'), ('28.3051', '29.0133', 'Vibrato'), ('29.7099', '30.4065', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/7.flac",
+        "audio_start": 20.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the techniques used are Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The output format is a Python string that represents a list of tuples, each tuple containing the start and end times of the techniques in seconds, along with the technique itself. If no technique is detected, the output will be a single tuple containing the start and end times of the entire audio, along with the technique 'No Tech'.",
+        "correct_answer": "[('31.8113', '32.4963', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/7.flac",
+        "audio_start": 30.0,
+        "audio_end": 40.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on detecting the timestep occurrences of various playing techniques. The audio is in mono format, which means it only contains one channel of audio. The timestamps are given in seconds, starting from the beginning of the audio.\n\nThe list of techniques to be detected is as follows: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The first technique is Vibrato, which is characterized by a slight variation in pitch. The second technique is Point Note, which is a technique where the player strikes the string with a precise point of contact. The third technique is Upward Portamento, which is a smooth transition from one note to another. The fourth technique is Downward Portamento, which is the opposite of Upward Portamento, where the transition is smooth from one note to another but in a downward direction. The fifth technique is Plucks, which is the act of plucking the strings. The sixth technique is Glissando, which is a smooth transition between two notes played in quick succession. The seventh technique is Tremolo, which is a rhythmic variation in the amplitude of the sound.\n\nThe code is designed to detect the timestep occurrences of these techniques in the given audio. The code does this by analyzing the audio waveform and identifying the timestamps of each technique. The code then returns a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio. If no technique is detected, the code returns a list containing a single tuple with the start and end time of the technique, and the technique itself as 'No Tech'.",
+        "correct_answer": "[('40.1241', '40.8207', 'Vibrato'), ('41.5173', '42.2255', 'Vibrato'), ('44.2572', '44.9654', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/7.flac",
+        "audio_start": 40.0,
+        "audio_end": 50.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to identify the timestep occurrences of each technique in the audio. The script takes the audio as an input and processes it to identify the timestamps of each technique. The output is a list of tuples, each containing the start time, end time, and the technique used during that time. The list is formatted in a specific order, with the techniques being listed in alphabetical order. If no technique is detected, the output is a single tuple containing the start and end time of the entire audio.",
+        "correct_answer": "[('0.0', '10.0', 'No Tech')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/7.flac",
+        "audio_start": 50.0,
+        "audio_end": 60.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to identify the timestep occurrences of each technique in the audio. The script takes the audio as an input and processes it to identify the timestamps of each technique. The output is a list of tuples, each containing the start time, end time, and the technique used during that time. The list is formatted in a specific order, with the techniques being listed in alphabetical order. If no technique is detected, the output is a single tuple containing the start and end time of the entire audio. The script is designed to be used in a larger context, where it can be integrated into a larger program to analyze the performance of the Guzheng player.",
+        "correct_answer": "[('0.0', '10.0', 'No Tech')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/7.flac",
+        "audio_start": 60.0,
+        "audio_end": 70.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used. The output is a Python string representation of a list of tuples, each containing the start and end time of the technique, as well as the technique itself. If no technique is detected, the output is a single tuple containing the start and end time of the entire audio. The time stamps are given in seconds, starting from the beginning of the audio. The list of techniques includes the ones mentioned in the previous answer, with the addition of \"No Tech\" as an alternative.",
+        "correct_answer": "[('0.0', '10.0', 'No Tech')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/7.flac",
+        "audio_start": 70.0,
+        "audio_end": 80.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to identify the timestep occurrences of each technique in the audio. The script takes the audio as an input and processes it to identify the timestamps of each technique. The output is a list of tuples, each containing the start time, end time, and the technique used. The list is formatted in a specific order, with the techniques listed in alphabetical order. If no technique is detected, the output is a single tuple containing the start and end time of the entire audio. The script is designed to be used in a larger context, where it can be integrated into a larger program to analyze the performance of the Guzheng player.",
+        "correct_answer": "[('0.0', '10.0', 'No Tech')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/7.flac",
+        "audio_start": 80.0,
+        "audio_end": 90.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance. The timestep occurrences of various playing techniques are detected and presented in a Python string format. The string representation is a list of tuples, each tuple containing the start time, end time, and the specific technique used during that time interval. The start and end times are given in seconds from the beginning of the audio.\n\nThe possible techniques to be detected are Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The technique is detected based on the characteristics of the sound wave. For instance, Vibrato is characterized by a slight fluctuation in pitch, while Point Note is characterized by a short, sharp note.\n\nIf no technique is detected, the output string contains a single tuple with the start and end time of the technique-less segment. The string is formatted as a list of tuples, with each tuple containing the start and end time of the technique-specific segment.\n\nIn summary, the output string provides a detailed analysis of the playing techniques used in the given Guzheng performance, allowing for a deeper understanding and appreciation of the music.",
+        "correct_answer": "[('0.0', '10.0', 'No Tech')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/7.flac",
+        "audio_start": 90.0,
+        "audio_end": 100.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to extract the timestep occurrences of each technique used in the performance. The script takes the audio as an input and processes it to identify the techniques used. The output is a list of tuples, each containing the start time, end time, and the technique used during that time. The list is formatted in a specific order, with the start time of each technique being the first element in each tuple. If no technique is detected, the output is a single tuple containing the start and end time of the entire audio. The script is designed to be used in a larger context, where it can be integrated into a program that processes and analyzes the performance.",
+        "correct_answer": "[('0.0', '10.0', 'No Tech')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/102.flac",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is divided into a series of time steps, each of which is analyzed to determine the presence of these techniques. The output is a Python string representation of a list of tuples, each of which contains the start and end times of a technique in seconds, along with the technique itself. If no technique is detected, the output is a single tuple containing the start and end times of the entire audio, along with the technique \"No Tech\".",
+        "correct_answer": "[('14.0178', '14.3195', 'Vibrato'), ('16.3851', '16.7100', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/102.flac",
+        "audio_start": 10.0,
+        "audio_end": 20.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the presence of these techniques. The analysis is performed by a Python script, which outputs the list of tuples containing the start and end times of each technique, as well as the technique itself. The list is formatted as a Python string, which is then returned.",
+        "correct_answer": "[('21.1776', '21.4909', 'Vibrato'), ('23.5797', '23.8930', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/102.flac",
+        "audio_start": 20.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The audio is divided into a series of time-stamped segments, each of which is analyzed to determine the presence of these techniques. The results are then presented in a Python string format, which lists the start and end times of each technique, along with the technique itself. If no technique is detected, the output is a list containing a single tuple with the start and end times of the technique, and the technique itself. The output is a string that conveys the rhythm and musicality of the performance, providing a unique insight into the artistry of the performer.",
+        "correct_answer": "[('30.5074', '31.0760', 'Vibrato'), ('32.6077', '32.9094', 'Vibrato'), ('37.0869', '38.3634', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/102.flac",
+        "audio_start": 30.0,
+        "audio_end": 40.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to analyze the timestep occurrences of these techniques in the audio.\n\nThe script takes the audio as an input and processes it to identify the techniques used by the performer. The output is a Python string representation of a list of tuples, each containing the start time, end time, and the technique used. The start and end times are specified in seconds from the beginning of the audio.\n\nThe script is designed to detect the techniques in the audio by analyzing the timestamps of the notes. The techniques are categorized based on the characteristics of the notes, such as the duration, pitch, and the way they are played. The script is capable of detecting the techniques accurately, but it may not be able to detect all the techniques in every audio. In cases where no technique is detected, the script returns a list containing a single tuple with the start and end times, and the technique 'No Tech'.\n\nIn summary, the script is designed to provide a comprehensive analysis of the timestep occurrences of the various techniques used in a Guzheng performance, providing insights into the nuances of the performance.",
+        "correct_answer": "[('42.5061', '43.1211', 'Point Note'), ('47.3218', '47.9368', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/102.flac",
+        "audio_start": 40.0,
+        "audio_end": 50.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is divided into a series of time steps, each of which is analyzed to determine the presence of these techniques. The output is a Python string representation of a list of tuples, each of which contains the start and end times of a technique in seconds, along with the technique itself. If no technique is detected, the output is a single tuple containing the start and end times of the entire audio, along with the technique \"No Tech\".",
+        "correct_answer": "[('52.0563', '52.3580', 'Downward Portamento'), ('53.2863', '53.8897', 'Point Note'), ('58.7055', '60.9915', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/102.flac",
+        "audio_start": 50.0,
+        "audio_end": 60.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to extract the timestep occurrences of each technique used in the performance. The script takes the audio as an input and processes it to identify the techniques used. The output is a list of tuples, each containing the start time, end time, and the technique used during that time. The list is formatted in a specific order, with the techniques being listed in alphabetical order. If no technique is detected, the output is a single tuple containing the start and end time of the entire recording.",
+        "correct_answer": "[('3.6571', '4.4350', 'Vibrato'), ('5.1897', '5.9791', 'Vibrato'), ('6.7454', '7.4884', 'Vibrato'), ('8.1850', '8.9629', 'Vibrato'), ('9.6711', '10.3561', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/31.flac",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The performance is noteworthy for its intricate and dynamic nature, with the performer demonstrating a high level of skill and mastery over the instrument. The recording is of high quality, capturing the nuances and intricacies of the performance. The audio is a rich and immersive experience, with the Guzheng's distinctive timbre and the performer's virtuosity shining through.",
+        "correct_answer": "[('11.0411', '11.7377', 'Vibrato'), ('12.3995', '13.0380', 'Vibrato'), ('13.6998', '14.3383', 'Vibrato'), ('15.0349', '15.6851', 'Vibrato'), ('16.3236', '16.9854', 'Vibrato'), ('17.6123', '18.2625', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/31.flac",
+        "audio_start": 10.0,
+        "audio_end": 20.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The performance is noteworthy for its intricate and dynamic nature, with the performer using a range of techniques to create a rich and engaging musical experience. The performance is a testament to the skill and artistry of the performer, who is able to bring out the nuances and intricacies of the Guzheng.",
+        "correct_answer": "[('20.2130', '20.8631', 'Vibrato'), ('21.5249', '22.2099', 'Vibrato'), ('22.8717', '23.5450', 'Vibrato'), ('24.2068', '24.8570', 'Vibrato'), ('25.4955', '26.1108', 'Vibrato'), ('26.7378', '27.4112', 'Vibrato'), ('28.0381', '28.6534', 'Vibrato'), ('29.2804', '29.9421', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/31.flac",
+        "audio_start": 20.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to identify the timestep occurrences of each technique in the audio.\n\nThe script begins by setting the audio file as the default audio output device. It then sets the audio recording's sample rate to 44100 Hz, which is a standard sample rate for digital audio. The script then reads the audio data in chunks of 1024 samples, which is the default chunk size for the PyAudio library.\n\nThe script then performs a series of checks to identify the presence of each technique. For each technique, the script checks for the presence of a specific feature in the audio data. For example, to detect vibrato, the script checks for the presence of a specific frequency shift that occurs in the audio signal. If the frequency shift is detected, the script records the start and end times of the vibrato technique and adds it to the list of detected techniques.\n\nThe script then iterates through each technique, recording the start and end times of each technique in the list. If no technique is detected, the script returns a list containing a single tuple with the start and end times of the technique \"No Tech\".\n\nThe script's output is a Python string representation of the list of tuples, which can be further processed or analyzed. The list contains the start and end times of each technique, allowing users to identify the specific techniques used in the Guzheng performance. The script's accuracy and efficiency make it a useful tool for analyzing and appreciating traditional Chinese music.",
+        "correct_answer": "[('30.5691', '31.1728', 'Vibrato'), ('31.8113', '32.4034', 'Vibrato'), ('33.0304', '33.5993', 'Vibrato'), ('34.2030', '34.7835', 'Vibrato'), ('35.3988', '35.9793', 'Vibrato'), ('36.5598', '37.1519', 'Vibrato'), ('38.8818', '39.4391', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/31.flac",
+        "audio_start": 30.0,
+        "audio_end": 40.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "​",
+        "correct_answer": "[('41.1922', '41.8075', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/31.flac",
+        "audio_start": 40.0,
+        "audio_end": 50.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on detecting the timestep occurrences of various playing techniques. The audio is in mono format, which means it only contains one channel of audio. The output format is a Python string that represents a list of tuples, each tuple containing the start and end time of a technique in seconds, along with the technique itself. If no technique is detected, the output will contain a single tuple with the start and end time of the entire audio, along with the technique 'No Tech'.\n\nThe audio is analyzed in a specific order, starting from the beginning of the audio and moving forward. The analysis is done by a Python script, which is designed to detect the various playing techniques used in the audio. The script is programmed to identify the techniques based on the characteristics of the audio, such as the pitch, volume, and rhythm. The script is designed to be highly accurate, but it is not infallible. It may occasionally miss some techniques or detect some that are not present in the audio.",
+        "correct_answer": "[('4.2725', '5.5263', 'Upward Portamento'), ('5.9559', '6.8267', 'Upward Portamento'), ('6.8267', '7.2214', 'Vibrato'), ('7.6510', '8.0689', 'Vibrato'), ('8.0689', '8.1618', 'Glissando'), ('8.1618', '8.2547', 'Glissando'), ('8.2547', '8.3360', 'Glissando'), ('8.3360', '8.4869', 'Glissando'), ('8.4869', '8.8932', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/14.flac",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to extract the timestep occurrences of each technique used in the performance. The script takes the audio as an input and processes it to identify the techniques used. The output is a list of tuples, each containing the start time, end time, and the technique used during that time. The list is formatted in a specific order, with the techniques being listed in alphabetical order. The script is designed to detect the techniques accurately, but it may not be able to detect all of them. If no technique is detected, the script returns a list containing a single tuple with the start and end time, and the technique \"No Tech\".",
+        "correct_answer": "[('10.1007', '10.5186', 'Vibrato'), ('11.7725', '12.1905', 'Vibrato'), ('12.6433', '14.3732', 'Upward Portamento'), ('15.6038', '16.0798', 'Vibrato'), ('16.6371', '16.7184', 'Glissando'), ('16.7184', '16.7996', 'Glissando'), ('16.7996', '16.8925', 'Glissando'), ('16.8925', '16.9506', 'Glissando'), ('17.7749', '18.7269', 'Vibrato'), ('17.7749', '18.7269', 'Upward Portamento'), ('18.7269', '19.5976', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/14.flac",
+        "audio_start": 10.0,
+        "audio_end": 20.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on detecting the timestep occurrences of various playing techniques. The audio is in mono format, which means it only contains one channel of sound. The output format is a Python string that represents a list of tuples, each tuple containing the start and end time of a technique in seconds, along with the technique itself. If no technique is detected, the output will contain a single tuple with the start and end time of the entire audio, along with the technique 'No Tech'.\n\nThe audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The techniques used in this recording include vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The vibrato is a technique where the pitch of the note is varied by slightly changing the frequency of the sound. Point note is a technique where the note is played with a sharp attack and a short decay. Upward portamento is a technique where the pitch of the note gradually increases as the note is played. Downward portamento is a technique where the pitch of the note gradually decreases as the note is played. Glissando is a technique where the pitch of the note is smoothly transitioned between two or more notes. Tremolo is a technique where the pitch of the note is rapidly alternated between two or more notes.\n\nThe output format is a Python string that represents a list of tuples, each tuple containing the start and end time of a technique in seconds, along with the technique itself. If no technique is detected, the output will contain a single tuple with the start and end time of the entire audio, along with the technique 'No Tech'. The audio is in mono format, which means it only contains one channel of sound.",
+        "correct_answer": "[('21.2695', '21.9312', 'Vibrato'), ('22.1518', '22.5930', 'Vibrato'), ('23.0574', '24.7989', 'Upward Portamento'), ('24.7989', '26.0876', 'Vibrato'), ('27.5621', '28.3748', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/14.flac",
+        "audio_start": 20.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The performance is noteworthy for its intricate and dynamic nature, with the performer demonstrating a high level of skill and mastery over the instrument. The recording is of high quality, capturing the nuances and intricacies of the performance. The output format is a Python string, which is a list of tuples, each containing the start and end times of the techniques used, along with the technique itself. The list is formatted in a specific order, with the first technique being the one that starts at the earliest time, and the last technique being the one that ends at the latest time. If no techniques are detected, the list contains a single tuple with the start and end times, and the technique \"No Tech\".",
+        "correct_answer": "[('34.3771', '34.8067', 'Vibrato'), ('35.2479', '36.4902', 'Vibrato'), ('35.2479', '36.4902', 'Upward Portamento'), ('36.9081', '37.7673', 'Upward Portamento'), ('37.7673', '38.5451', 'Vibrato'), ('38.5451', '39.0676', 'Vibrato'), ('39.0676', '39.1488', 'Glissando'), ('39.1488', '39.2417', 'Glissando'), ('39.2417', '39.3114', 'Glissando'), ('39.3114', '39.3578', 'Glissando')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/14.flac",
+        "audio_start": 30.0,
+        "audio_end": 40.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on identifying the specific techniques used by the performer. The identified techniques are then presented in a Python string format, which is a list of tuples containing the start and end times of each technique, along with the technique itself. The list is formatted in a specific order, with the techniques being listed in alphabetical order. If no techniques are detected, the list is populated with a single tuple containing the start and end times of the entire recording, along with the technique \"No Tech\".",
+        "correct_answer": "[('40.9600', '41.3780', 'Vibrato'), ('42.2255', '42.6434', 'Vibrato'), ('43.5374', '45.1164', 'Upward Portamento'), ('47.3223', '47.4151', 'Glissando'), ('47.4151', '47.5080', 'Glissando'), ('48.2859', '49.1450', 'Vibrato'), ('48.2859', '49.1450', 'Upward Portamento'), ('49.1450', '49.9461', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/14.flac",
+        "audio_start": 40.0,
+        "audio_end": 50.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on detecting the timestep occurrences of various playing techniques. The audio is in mono format, which means it only contains one channel of sound. The output format is a Python string that represents a list of tuples, each tuple containing the start and end times of a technique in seconds, along with the technique itself. If no technique is detected, the output will be a single tuple containing the start and end times of the entire audio, along with the technique 'No Tech'.\n\nThe audio is analyzed in a specific order, starting from the beginning and moving forward. The first technique detected is the Vibrato, which is a technique where the pitch of the note is slightly varied in a rhythmic pattern. The next technique is the Point Note, which is a technique where the note is played with a sharp attack and a short decay. The Upward Portamento is a technique where the pitch of the note gradually rises as the note is played. The Downward Portamento is a technique where the pitch of the note gradually falls as the note is played. The Plucks is a technique where the strings are plucked with the fingers, producing a short, sharp sound. The Glissando is a technique where the pitch of the note is gradually slid up or down over a short distance. The Tremolo is a technique where the pitch of the note is rapidly alternated between two or more frequencies.\n\nThe list of tuples is generated by analyzing the audio in small segments, and detecting the techniques in each segment. If no technique is detected in a segment, the next technique is detected in the next segment. The list is then converted into a Python string format for ease of use. The output format is designed to provide a clear and concise representation of the techniques used in the Guzheng performance.",
+        "correct_answer": "[('51.5483', '52.1636', 'Vibrato'), ('52.3610', '52.7557', 'Vibrato'), ('53.1737', '54.8804', 'Upward Portamento'), ('54.8804', '56.0878', 'Vibrato'), ('57.3301', '58.1428', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/14.flac",
+        "audio_start": 50.0,
+        "audio_end": 60.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used. The results are then presented in a Python string format, which is a list of tuples, each containing the start time, end time, and the technique used. The list is formatted in seconds, which is the time interval between the start and end of each technique.\n\nThe audio is a recording of a performance, which is a unique and valuable asset. It is a testament to the skill and artistry of the performer, and it provides an insight into the traditional Chinese music culture. The audio is a valuable resource for those interested in learning about the Guzheng, its techniques, and its role in traditional Chinese music.",
+        "correct_answer": "[('63.1118', '64.8417', 'Upward Portamento'), ('64.8417', '66.1188', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/14.flac",
+        "audio_start": 60.0,
+        "audio_end": 70.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "​",
+        "correct_answer": "[('0.0', '10.0', 'No Tech')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/14.flac",
+        "audio_start": 70.0,
+        "audio_end": 80.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used. The output is a Python string representation of a list of tuples, each containing the start and end time of the technique, as well as the technique itself. If no technique is detected, the output is a single tuple containing the start and end time of the entire audio, along with the technique 'No Tech'.",
+        "correct_answer": "[('0.0', '10.0', 'No Tech')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/66.flac",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, and the objective is to identify the timestep occurrences of various playing techniques. The audio is of high quality, and the timestamps are precise, with a time resolution of 0.01 seconds. The audio is divided into 10 segments, each lasting 0.1 seconds.\n\nThe identified techniques are Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The first technique is Vibrato, which is characterized by a slight variation in pitch. The second technique is Point Note, which is a short, sharp note. The third technique is Upward Portamento, which is a smooth transition from one note to a higher note. The fourth technique is Downward Portamento, which is a smooth transition from one note to a lower note. The fifth technique is Plucks, which is the act of plucking the strings of the Guzheng. The sixth technique is Glissando, which is a smooth transition from one note to another. The seventh technique is Tremolo, which is a rhythmic variation in the amplitude of the notes.\n\nThe output is a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio. If no technique is detected, the output is a single tuple containing the start and end times of the entire audio. The output is formatted in a specific way, with the start and end times in seconds from the start of the audio, and the technique in uppercase.\n\nThe output is a list of tuples, each containing the start time, end time, and technique of a specific technique. The list is formatted in a specific way, with the start and end times in seconds from the start of the audio, and the technique in uppercase. The list contains 10 tuples, each representing a technique identified in the audio. The list is a comprehensive representation of the timestep occurrences of the various playing techniques in the given audio.",
+        "correct_answer": "[('16.0950', '17.5339', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/66.flac",
+        "audio_start": 10.0,
+        "audio_end": 20.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, and the objective is to identify the specific techniques used by the performer. The audio is of high quality, and the timestamps are clearly audible. The identified techniques are Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output is a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio. The list contains the timestamps of each technique used by the performer. The list is formatted in a specific order, with the techniques listed in alphabetical order.\n\nThe list contains 10 entries, each representing a technique used by the performer. The first technique is Vibrato, which is identified by its distinctive rhythm. The second technique is Point Note, which is characterized by a short, sharp note. The third technique is Upward Portamento, which is a smooth transition from one note to another. The fourth technique is Downward Portamento, which is a smooth descent from one note to another. The fifth technique is Plucks, which is characterized by a percussive sound. The sixth technique is Glissando, which is a smooth transition between two notes. The seventh technique is Tremolo, which is a rhythmic variation in the amplitude of the notes. The eighth technique is No Tech, which indicates that no technique was detected in that particular segment of the audio. The ninth technique is Tremolo, which is a rhythmic variation in the amplitude of the notes. The tenth technique is Tremolo, which is a rhythmic variation in the amplitude of the notes.\n\nIn conclusion, the given audio is a high-quality recording of a Guzheng performance, and the objective is to identify the specific techniques used by the performer. The output is a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio. The list contains the timestamps of each technique used by the performer, and the techniques are listed in alphabetical order.",
+        "correct_answer": "[('28.0241', '29.4398', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/66.flac",
+        "audio_start": 20.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by various playing techniques, including Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The Python script is designed to identify the timestep occurrences of each technique in the audio.\n\nThe script works by analyzing the audio in small segments, typically 100 milliseconds each. It then identifies the techniques by analyzing the waveform of each segment. The identified techniques are then stored in a list of tuples, where each tuple contains the start and end time of the technique, as well as the technique itself.\n\nThe script also handles the case where no technique is detected in a particular segment. In such cases, it returns a list containing a single tuple with the start and end time of the segment, and the technique \"No Tech\". This ensures that the output is not empty, even if no techniques are detected in the audio.\n\nOverall, the script provides a useful tool for analyzing the playing techniques of a Guzheng performance, and can be used to identify the specific techniques used in a given piece of music.",
+        "correct_answer": "[('30.1012', '30.8207', 'Vibrato'), ('33.5592', '34.9982', 'Vibrato'), ('33.5592', '34.9982', 'Upward Portamento')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/66.flac",
+        "audio_start": 30.0,
+        "audio_end": 40.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The audio is of high quality, and the instrument is played with great skill and precision. The audio is divided into several segments, each of which is analyzed to identify the different playing techniques used by the performer.\n\nThe analysis is performed by identifying the timestamps of each technique in the audio. The timestamps are then converted into seconds and stored in a Python list. The list contains tuples of the start time, end time, and the specific technique used during that time. The list is formatted as a Python string, making it easier to work with in the program.\n\nThe list contains the timestamps of each technique, which are then converted into seconds. The list is ordered based on the start time of each technique, which means that the first technique starts at the beginning of the audio and the last technique ends at the end of the audio.\n\nThe list is comprehensive, covering all the techniques used in the performance. The list includes the techniques such as Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The list also includes a technique called \"No Tech,\" which means that no technique was detected in that particular segment of the audio.\n\nOverall, the given audio is a high-quality recording of a Guzheng performance, and the analysis provides a comprehensive list of the different techniques used by the performer. The list can be used to identify the techniques used in a performance, which can be useful for music analysis and evaluation.",
+        "correct_answer": "[('0.0', '10.0', 'No Tech')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/66.flac",
+        "audio_start": 40.0,
+        "audio_end": 50.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, and the task is to identify the timestep occurrences of various playing techniques. The audio is of high quality, and the timestamps are precise, with a time resolution of 0.01 seconds. The audio is also monaural, which means it only contains one channel.\n\nThe identified techniques are the following:\n\n* Vibrato: a technique where the pitch of the note is slightly varied by the performer.\n* Point Note: a technique where the performer plays a note with a sharp attack and a short decay.\n* Upward Portamento: a technique where the pitch of the note gradually increases as the performer moves up the fingerboard.\n* Downward Portamento: a technique where the pitch of the note gradually decreases as the performer moves down the fingerboard.\n* Plucks: a technique where the performer plucks the strings with their fingers.\n* Glissando: a technique where the performer slides between notes.\n* Tremolo: a technique where the pitch of the note is rapidly alternated between two or more pitches.\n\nThe output is a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio. If no technique is detected, the output is a list containing a single tuple with the start and end time of the audio, and the technique 'No Tech'.",
+        "correct_answer": "[('0.0', '10.0', 'No Tech')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/66.flac",
+        "audio_start": 50.0,
+        "audio_end": 60.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "​",
+        "correct_answer": "[('0.0', '10.0', 'No Tech')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/66.flac",
+        "audio_start": 60.0,
+        "audio_end": 70.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is divided into a series of timestamps, each representing a specific instance of a technique being applied. The output format is a Python string, which is a list of tuples, each containing the start time, end time, and the specific technique used. If no technique is detected, the output will be a single tuple containing the start and end time, and the technique \"No Tech\".",
+        "correct_answer": "[('0.6614', '1.2416', 'Vibrato'), ('6.0226', '7.2062', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 0.0,
+        "audio_end": 10.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is divided into a series of time steps, each of which is analyzed to determine the presence of these techniques. The output is a Python string representation of a list of tuples, each of which contains the start and end times of a technique in seconds, along with the technique itself. If no technique is detected, the output is a single tuple containing the start and end times of the entire audio, along with the technique \"No Tech\".",
+        "correct_answer": "[('10.8267', '12.0219', 'Vibrato'), ('16.7912', '17.3830', 'Vibrato'), ('19.2049', '20.4001', 'Point Note')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 10.0,
+        "audio_end": 20.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The audio is segmented into time steps, and each time step is analyzed to determine the technique used. The output is a Python string representation of a list of tuples, each containing the start and end time of the technique, as well as the technique itself. If no technique is detected, the output is a single tuple containing the start and end time of the entire audio, along with the technique \"No Tech\".",
+        "correct_answer": "[('20.4001', '21.5837', 'Vibrato'), ('24.0206', '25.2275', 'Vibrato'), ('25.2275', '26.3995', 'Vibrato'), ('27.6527', '28.8364', 'Vibrato'), ('28.8364', '29.4398', 'Upward Portamento')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 20.0,
+        "audio_end": 30.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on identifying the specific techniques used by the performer. The identified techniques are Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The output format is a Python string representation of a list of tuples, each containing the start and end time of the technique in seconds, as well as the technique itself. If no technique is detected, the output is a single tuple containing the start and end time of the entire recording, along with the technique \"No Tech\".",
+        "correct_answer": "[('34.2091', '34.8009', 'Upward Portamento'), ('37.2262', '38.3982', 'Vibrato'), ('38.9784', '39.5586', 'Upward Portamento')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 30.0,
+        "audio_end": 40.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on identifying the specific techniques used by the performer. The identified techniques are then presented in a Python string format, which is a list of tuples containing the start and end times of each technique, along with the technique itself. The list is formatted in a specific order, with the techniques being listed in alphabetical order. If no techniques are detected, the list is populated with a single tuple containing the start and end times of the entire recording, along with the technique \"No Tech\".",
+        "correct_answer": "[('40.1736', '40.8119', 'Point Note'), ('41.4037', '42.0535', 'Point Note'), ('42.0535', '43.2603', 'Point Note'), ('46.7648', '48.0064', 'Vibrato'), ('48.0064', '49.2597', 'Point Note')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 40.0,
+        "audio_end": 50.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to identify the timestep occurrences of each technique in the audio.\n\nThe script works by analyzing the audio in small segments, typically 100 milliseconds each. It then identifies the techniques used in each segment by analyzing the audio waveform. The identified techniques are then recorded in a Python list, which is returned as the output.\n\nThe list contains tuples of the start and end times of each technique, along with the technique itself. If no technique is detected, the list contains a single tuple with the start and end times of the entire audio, and the technique \"No Tech\". The list is returned as a Python string, which can be further processed and analyzed.",
+        "correct_answer": "[('51.6037', '52.8106', 'Vibrato'), ('54.5628', '55.1894', 'Point Note'), ('58.7751', '59.9935', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 50.0,
+        "audio_end": 60.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The performance is a continuous one, with no pause between the techniques.\n\nThe output of the program is a Python string that represents a list of tuples. Each tuple contains the start time, end time, and the technique used during that time. The start and end times are specified in seconds from the beginning of the audio. If no technique is detected, the program returns a single tuple with the same start and end time, but with the technique \"No Tech\".\n\nThe program is designed to analyze the audio and identify the techniques used by the performer. The output is a comprehensive representation of the performance, providing a detailed insight into the musician's skill and technique.",
+        "correct_answer": "[('63.6140', '64.8093', 'Vibrato'), ('66.0277', '67.2345', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 60.0,
+        "audio_end": 70.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on identifying the specific techniques used by the performer. The identified techniques are then presented in a Python string format, which is a list of tuples. Each tuple contains the start and end time of the technique in seconds, along with the technique itself. If no technique is detected, the output is a single tuple containing the start and end time of the entire audio, along with the technique \"No Tech\".",
+        "correct_answer": "[('71.3308', '71.9690', 'Vibrato'), ('73.7213', '74.3131', 'Vibrato'), ('75.5431', '76.8080', 'Vibrato'), ('78.5718', '79.1636', 'Point Note')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 70.0,
+        "audio_end": 80.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on detecting the timestep occurrences of various playing techniques. The audio is of high quality, with a clear and crisp sound. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The performance is a testament to the skill and mastery of the performer, showcasing their ability to manipulate the instrument to produce a range of sounds and effects. The performance is a testament to the skill and mastery of the performer, showcasing their ability to manipulate the instrument to produce a range of sounds and effects.",
+        "correct_answer": "[('80.9623', '81.5657', 'Vibrato'), ('83.3295', '83.9329', 'Vibrato'), ('84.5131', '85.1282', 'Upward Portamento'), ('87.5883', '88.7951', 'Point Note'), ('88.7951', '89.9787', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 80.0,
+        "audio_end": 90.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of different techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to analyze the timestep occurrences of these techniques in the audio. The script takes the audio as an input and processes it to extract the timestamps of each technique. The output is a list of tuples, each containing the start time, end time, and the technique used. The list is formatted in a specific order, with the techniques listed in alphabetical order. The script is designed to detect the techniques accurately, but it may not be able to detect all of them. If no technique is detected, the script returns a list with the start and end time, and the technique \"No Tech\".",
+        "correct_answer": "[('91.2087', '92.3924', 'Vibrato'), ('92.3924', '93.5992', 'Point Note'), ('93.5992', '94.8176', 'Point Note'), ('94.8176', '95.4327', 'Vibrato'), ('95.4327', '96.0361', 'Point Note'), ('96.0361', '97.1849', 'Vibrato'), ('97.1849', '98.4033', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 90.0,
+        "audio_end": 100.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The performance is noteworthy for its intricate and dynamic nature, with the performer demonstrating a high level of skill and mastery over the instrument. The recording is of high quality, capturing the nuances and intricacies of the performance.",
+        "correct_answer": "[('100.1440', '100.7938', 'Vibrato'), ('100.7938', '103.1726', 'Vibrato'), ('107.3385', '107.9652', 'Point Note'), ('109.6942', '110.3092', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 100.0,
+        "audio_end": 110.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to analyze the timestep occurrences of these techniques in the audio.\n\nThe script takes the audio as an input and processes it to identify the techniques used by the performer. The output is a Python string representation of a list of tuples, each containing the start and end times of the techniques in seconds, along with the technique itself. The list is formatted as a string, with each technique represented by a unique character.\n\nThe script is designed to be comprehensive, covering all the possible techniques used in Guzheng playing. However, it is possible that the audio may not contain all the techniques, in which case the script will return a list with a single tuple containing the start and end times of the technique, along with the technique itself.\n\nThe script is a useful tool for analyzing the performance of a Guzheng player, providing insights into their technique and skill. It can be used to identify areas of improvement, as well as to appreciate the nuances and complexity of the instrument's sound.",
+        "correct_answer": "[('110.3092', '111.5741', 'Vibrato'), ('111.5741', '112.8273', 'Vibrato'), ('116.3550', '117.5850', 'Vibrato'), ('118.8035', '119.9755', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 110.0,
+        "audio_end": 120.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese string instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The Python script is designed to extract the timestep occurrences of each technique used in the performance. The script takes the audio as an input and processes it to identify the techniques used. The output is a list of tuples, each containing the start time, end time, and the technique used during that time. The list is formatted in a specific order, with the techniques being listed in alphabetical order. The script is designed to detect the techniques accurately, but it may not be able to detect all of them. If no technique is detected, the script returns a list containing a single tuple with the start and end time, and the technique \"No Tech\".",
+        "correct_answer": "[('121.2287', '122.4124', 'Vibrato'), ('124.1414', '124.7332', 'Vibrato'), ('126.5086', '127.1469', 'Vibrato'), ('128.4117', '129.6185', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 120.0,
+        "audio_end": 130.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by various playing techniques, including Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The Python script is designed to identify the timestep occurrences of each technique in the audio. The script takes the audio as an input and processes it to extract the timestamps of each technique. The output is a Python string representation of a list of tuples, where each tuple contains the start time, end time, and the technique used during that time. The list contains all the techniques used in the audio, including the \"No Tech\" technique, which is used when no technique is detected. The script is designed to be used in a larger context, where it can be integrated into a system that processes and analyzes the audio data to extract specific information.",
+        "correct_answer": "[('130.8602', '132.0090', 'Vibrato'), ('133.2158', '134.3995', 'Vibrato'), ('136.1517', '136.7667', 'Vibrato'), ('138.0084', '139.1804', 'Vibrato'), ('139.1804', '140.3988', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 130.0,
+        "audio_end": 140.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, which is a traditional Chinese stringed instrument. The performance is characterized by a range of techniques, including vibrato, point note, upward portamento, downward portamento, glissando, and tremolo. The performance is a continuous one, with no pause or interruption. The techniques are applied in a seamless manner, making the performance a smooth and coherent one. The performance is a beautiful one, with the musician using the Guzheng to create a melody that is both soothing and captivating. The melody is a simple one, but it is executed with great skill and finesse, making it a delight to listen to. The performance is a testament to the musician's mastery of the Guzheng, and it is a pleasure to hear.",
+        "correct_answer": "[('140.3988', '141.6056', 'Vibrato'), ('142.8589', '144.0425', 'Vibrato'), ('145.7715', '146.3285', 'Vibrato'), ('148.1736', '148.7770', 'Vibrato'), ('149.9955', '151.2023', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 140.0,
+        "audio_end": 150.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The audio is a recording of a Guzheng performance, and the focus is on detecting the timestep occurrences of various playing techniques. The output format is a Python string representation of a list of tuples, each containing the start and end time of a technique in seconds, along with the technique itself. If no technique is detected, the output will be a single tuple containing the start and end time of the entire audio.\n\nThe list of techniques to be detected includes Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The first three techniques are characterized by the player's finger moving along the strings of the Guzheng, while the latter three are produced by the player's fingers plucking or gliding across the strings.\n\nThe detection of these techniques is based on the timestep occurrences in the audio. The algorithm scans the audio in small time increments, and identifies the timestep where the technique starts and ends. The technique is then added to the list of tuples, along with its start and end time.\n\nIn the case where no technique is detected, the output will be a single tuple containing the start and end time of the entire audio. This could happen if the audio is too short or if the algorithm fails to detect any of the techniques.\n\nIn summary, the output is a Python string representation of a list of tuples, each containing the start and end time of a technique in seconds, along with the technique itself. The list of techniques includes Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The algorithm detects the timestep occurrences of these techniques by scanning the audio in small time increments. If no technique is detected, the output will be a single tuple containing the start and end time of the entire audio.",
+        "correct_answer": "[('154.1962', '154.7532', 'Vibrato')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 150.0,
+        "audio_end": 160.0,
+        "other": ""
+    },
+    {
+        "question": "Detect the timestep occurrences of Guzheng (Chinese zither) playing techniques in the given audio. The possible techniques include: Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo.\n\nThe output format should be a Python string representation of a list containing tuples of (start time second, end time second, technique), with times in seconds from the start of the given audio, i.e. \"[('<start_1>', '<end_1>', '<technique_1>'), ('<start_2>', '<end_2>', '<technique_2>'), ...]\". If no technique is detected, return [('start_time', 'end_time', 'No Tech')].",
+        "response": "The given audio is a recording of a performance of a piece of music played on a Guzheng (Chinese zither). The performance is characterized by a range of techniques, including Vibrato, Point Note, Upward Portamento, Downward Portamento, Plucks, Glissando, and Tremolo. The audio is of high quality, with a clear and distinct sound. The performance is performed with great skill and precision, showcasing the musician's mastery of the Guzheng. The piece is a beautiful composition, with a range of emotions and moods, from gentle and soothing to more energetic and upbeat. The performance is a testament to the rich cultural heritage of Chinese music and the skill and artistry of its performers.",
+        "correct_answer": "[('0.0', '10.0', 'No Tech')]",
+        "uuid": "",
+        "audioid": "/data/home/qp252387/CMI-bench/data/Guzheng/Guzheng_Tech99/data/audio/test/94.flac",
+        "audio_start": 160.0,
+        "audio_end": 170.0,
+        "other": ""
+    }
+]
