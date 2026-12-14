@@ -8,8 +8,7 @@ NSynth instrument and pitch, MedleyDB, Guzheng_Tech, GTZAN and Ballroom beat/dow
 The other tasks did not change, so their outputs are the existing runs.
 
 Only complete runs are included. Still running:
-- audio_reasoner: MTT, MedleyDB, gtzan_beat, gtzan_downbeat, ballroom_downbeat
-- salmonn: MedleyDB, Nsynth_instrument, Nsynth_pitch
+- audio_reasoner: MTT, gtzan_beat, gtzan_downbeat, ballroom_downbeat
 
 Not rerun on the changed tasks, so those tasks are left out for these models:
 - ltu / ltu_as: the weight links (Dropbox) are disabled.
