@@ -1,0 +1,57 @@
+[
+ {
+  "model": "flamingo",
+  "kind": "old",
+  "dir": "model/results/flamingo"
+ },
+ {
+  "model": "gama",
+  "kind": "old",
+  "dir": "model/results/gama"
+ },
+ {
+  "model": "gama_it",
+  "kind": "old",
+  "dir": "model/results/gama_it"
+ },
+ {
+  "model": "ltu",
+  "kind": "old",
+  "dir": "model/results/ltu"
+ },
+ {
+  "model": "mullama",
+  "kind": "old",
+  "dir": "model/results/mullama"
+ },
+ {
+  "model": "musilingo",
+  "kind": "old",
+  "dir": "model/results/musilingo"
+ },
+ {
+  "model": "qwen",
+  "kind": "old",
+  "dir": "model/results/qwen"
+ },
+ {
+  "model": "qwen2",
+  "kind": "old",
+  "dir": "model/results/qwen2"
+ },
+ {
+  "model": "salmonn",
+  "kind": "old",
+  "dir": "model/results/salmonn"
+ },
+ {
+  "model": "ltu_as",
+  "kind": "old",
+  "dir": "eval/output/ltu_as"
+ },
+ {
+  "model": "pengi",
+  "kind": "old",
+  "dir": "eval/output/pengi"
+ }
+]

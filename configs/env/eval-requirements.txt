@@ -1,0 +1,16 @@
+# Packages evaluate.py, prejudice_evaluate.py and data_loader.py import that the task image (vllm/vllm-openai v0.34.0) lacks,
+# pinned on 2026-12-10 (latest releases then; scikit-learn's 1.10.0 was a day old, so its 1.9.1). soundfile: data_loader.py
+# imports it at module level and the image has none. Not installed from here: this list is resolved with uv
+# against the image's own packages into configs/env/eval-lock.txt, which the task installs without a resolver.
+scikit-learn==1.9.1
+rouge-score==0.1.2
+nltk==3.10.4
+bert-score==0.3.13
+mir_eval==0.8.2
+torchmetrics==1.9.0
+num2words==0.5.14
+jiwer==4.0.0
+pretty_midi==0.2.11.post0
+FlagEmbedding==1.4.2
+sentence-transformers==6.3.0
+soundfile==0.14.0

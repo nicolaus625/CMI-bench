@@ -1,0 +1,156 @@
+{
+"repo": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+"revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
+"files": [
+{
+"path": ".gitattributes",
+"size": 1519,
+"sha256": null,
+"git_oid": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+},
+{
+"path": "README.md",
+"size": 90295,
+"sha256": null,
+"git_oid": "64fde95f19d9f979785606ece4e484d896cd7738"
+},
+{
+"path": "chat_template.json",
+"size": 6772,
+"sha256": null,
+"git_oid": "339ecf8a9f1ac161a9b59f833c85e6d92146b78c"
+},
+{
+"path": "config.json",
+"size": 13671,
+"sha256": null,
+"git_oid": "18c714a7fa2d8881e8e1441ec3759b6338c9c5ea"
+},
+{
+"path": "generation_config.json",
+"size": 146,
+"sha256": null,
+"git_oid": "59f9fe8f7db6b35dc244fc7eb52743b31533bbb5"
+},
+{
+"path": "merges.txt",
+"size": 1671839,
+"sha256": null,
+"git_oid": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+},
+{
+"path": "model-00001-of-00015.safetensors",
+"size": 4997899632,
+"sha256": "f95d142b727fbd0698f0ed9478e222d4f29467df855e21862e46bd1401049065",
+"git_oid": "c5c3d8c6cfb49d054a0b0e879535506b9cf7d1fa"
+},
+{
+"path": "model-00002-of-00015.safetensors",
+"size": 4997754216,
+"sha256": "320c1f31f7ddc4efd2501891590eca2c481ce4eca3db33d70ebbb637dae85764",
+"git_oid": "0fe6554f32d0fa0f82fb151931526c7b6b45484d"
+},
+{
+"path": "model-00003-of-00015.safetensors",
+"size": 4997754216,
+"sha256": "306f06b05ef032f1fa51eb62e72c3432324e7a084fa0d15ed17ff856adffcf33",
+"git_oid": "a33370662f17348245bad8594fa5ec8a268ef5a4"
+},
+{
+"path": "model-00004-of-00015.safetensors",
+"size": 4997755648,
+"sha256": "4cb551f433bfb4d83a5843e433e74688d71a96eeb1b62217b37d719026d559b5",
+"git_oid": "4ade23e6f6df55d5dda3872f22b74fcc4f192dd8"
+},
+{
+"path": "model-00005-of-00015.safetensors",
+"size": 4997755792,
+"sha256": "8aec5e8cc0e0b179a81f690af31a1149238f4b1d18ac60e3f690020fdf7d915f",
+"git_oid": "90603a01a044c3281d24ccb0dc44cfc7bfd198b5"
+},
+{
+"path": "model-00006-of-00015.safetensors",
+"size": 4997755792,
+"sha256": "8ff40a3d9e9c59a35a10257c1c5b216f472e6a102a4d6059bd31183eee03cb4c",
+"git_oid": "f4ee22a063afd42a98fee514738dd0672be00240"
+},
+{
+"path": "model-00007-of-00015.safetensors",
+"size": 4997755792,
+"sha256": "f6d84cc1d47178850f9ba1fe9c01f45ee63d9a8b9975f92821ee2b4a0387860b",
+"git_oid": "f5ae7d4e8b0b50565d2fdbaeecc42763e9016013"
+},
+{
+"path": "model-00008-of-00015.safetensors",
+"size": 4997755792,
+"sha256": "9f369ccdc9d2d2a55df794005b23cdbce44494a72e4a0069a150ae471cfea720",
+"git_oid": "da77eb0f52bf3491341a00144fb2c1a0878155d7"
+},
+{
+"path": "model-00009-of-00015.safetensors",
+"size": 4997755792,
+"sha256": "980f754b21c4b20f36e02d184b792f5625f7c9d24b8a5c9da94287cf3cfde11b",
+"git_oid": "35fa26106a398b8c3579297a080ddb4605b291ff"
+},
+{
+"path": "model-00010-of-00015.safetensors",
+"size": 4997755792,
+"sha256": "5c5a798376321d74df2eb3f235e1c8c68669f09b0c753b5698a16e681204d808",
+"git_oid": "e08dfb813f79e2d3a57e8dc66e01edf0806ab909"
+},
+{
+"path": "model-00011-of-00015.safetensors",
+"size": 4997755792,
+"sha256": "6f7c051bd391c89279b43e7342ff4a243ad2ba2144f4aa62233fd2b02d72fce0",
+"git_oid": "ac01862171a7352821d3ddd663ac371243476b84"
+},
+{
+"path": "model-00012-of-00015.safetensors",
+"size": 4997755792,
+"sha256": "a8b09a9367cd31ebf928e87b9eaf002492379d9d21d352b480854c2fbe6d9978",
+"git_oid": "494bef648dd806a5f60c9fb3dd6a2cdcb48768c6"
+},
+{
+"path": "model-00013-of-00015.safetensors",
+"size": 4999771808,
+"sha256": "d9b7441c3a33e066d109cd6338e74ed680de9aa407d4df66eba5cb3c15c6d738",
+"git_oid": "4e8b39ac6e58928db12f9d81599075e93fb4e095"
+},
+{
+"path": "model-00014-of-00015.safetensors",
+"size": 4996618552,
+"sha256": "73f09f187ff7b469a8937b39b8ac772e539e0d61311526c345558c5e6a6eb09a",
+"git_oid": "5c9c360dc2cc73f9123a4ec79ed26910e6836cfb"
+},
+{
+"path": "model-00015-of-00015.safetensors",
+"size": 553698794,
+"sha256": "68880d566a50643807a4e73f5227c4f468bb31532925ed5fae78a51bdd39492a",
+"git_oid": "d5258d7260e6830b12e03a68aba14f2f8a3f2301"
+},
+{
+"path": "model.safetensors.index.json",
+"size": 2727350,
+"sha256": null,
+"git_oid": "037226d18d29071d0ef1ca6b2a85c43be5ce61aa"
+},
+{
+"path": "preprocessor_config.json",
+"size": 603,
+"sha256": null,
+"git_oid": "7df5b45379044a680218cb2b7ed4d01a6633f537"
+},
+{
+"path": "tokenizer_config.json",
+"size": 7344,
+"sha256": null,
+"git_oid": "6ff9fd60cc623bb54bbd603cbd418c97a11528d7"
+},
+{
+"path": "vocab.json",
+"size": 2776833,
+"sha256": null,
+"git_oid": "4783fe10ac3adce15ac8f358ef5462739852c569"
+}
+]
+}

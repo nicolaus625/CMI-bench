@@ -1,0 +1,126 @@
+{
+"repo": "Qwen/Qwen2.5-Omni-7B",
+"revision": "ae9e1690543ffd5c0221dc27f79834d0294cba00",
+"files": [
+{
+"path": ".gitattributes",
+"size": 1570,
+"sha256": null,
+"git_oid": "52373fe24473b1aa44333d318f578ae6bf04b49b"
+},
+{
+"path": "LICENSE",
+"size": 11343,
+"sha256": null,
+"git_oid": "9b1dd49441cd594560125cc7d79e886d0816cd8f"
+},
+{
+"path": "README.md",
+"size": 36838,
+"sha256": null,
+"git_oid": "9eb4a8e90deb0e208a9db6fdf1ea2e4c6dbf518f"
+},
+{
+"path": "added_tokens.json",
+"size": 579,
+"sha256": null,
+"git_oid": "4562256351969d3b68f81fd5623ae42a9c7fbb25"
+},
+{
+"path": "chat_template.json",
+"size": 1313,
+"sha256": null,
+"git_oid": "e696060ab7ab6e20f60e4e09b18e5da4c1830000"
+},
+{
+"path": "config.json",
+"size": 13186,
+"sha256": null,
+"git_oid": "633e1b2b157826cce16b51dee904750f02a7ac9c"
+},
+{
+"path": "generation_config.json",
+"size": 74,
+"sha256": null,
+"git_oid": "1c1ac9d737684b833c80a438e30fc3ba53e89bd4"
+},
+{
+"path": "merges.txt",
+"size": 1671853,
+"sha256": null,
+"git_oid": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+},
+{
+"path": "model-00001-of-00005.safetensors",
+"size": 4985055504,
+"sha256": "5edb02fd7c98803239468375cc9dc1bff492865c2aa086b78f348597021d6cbc",
+"git_oid": "cbe9943da0e59f3ee03af9e9ed019c534e9abea6"
+},
+{
+"path": "model-00002-of-00005.safetensors",
+"size": 4991496800,
+"sha256": "7c99b55c6e5bc63fd4b19d4dc23cdc3ddac4b0101bb3c0958cc2b5d05c2bbafe",
+"git_oid": "66318604f4ce70d3579cb9bbf5cc42f53a9ee5c8"
+},
+{
+"path": "model-00003-of-00005.safetensors",
+"size": 4991496904,
+"sha256": "ad00c3ac296300db905934ed213c4077ff49b85d30c0099270c814e2c77ec812",
+"git_oid": "392f06b2ba109257f80458b24c3f2339b5c96f3c"
+},
+{
+"path": "model-00004-of-00005.safetensors",
+"size": 4969489824,
+"sha256": "152bc7d81441eaba22547d8d96c03d32dd592ce0e0e1d0e449347a4b23a532d3",
+"git_oid": "04a3b9dbbb7e24ba2ffde279601f7f92adfb03f4"
+},
+{
+"path": "model-00005-of-00005.safetensors",
+"size": 2425322160,
+"sha256": "b8b18276481ba8cdf4fe2c98ac4c7a2da6e0d1c8a51850d162a391760cb2b81e",
+"git_oid": "be5679a915f09aa07fa1c8b506772090fd4231da"
+},
+{
+"path": "model.safetensors.index.json",
+"size": 233160,
+"sha256": null,
+"git_oid": "e8728f00dd29744bb14d7ed4f374c4f05c75b6c5"
+},
+{
+"path": "preprocessor_config.json",
+"size": 667,
+"sha256": null,
+"git_oid": "63c79f1c43bce173ab13d94096dea54b3688436f"
+},
+{
+"path": "special_tokens_map.json",
+"size": 832,
+"sha256": null,
+"git_oid": "8c2a71eaac0f526df324364d953503def113b7a1"
+},
+{
+"path": "spk_dict.pt",
+"size": 259544,
+"sha256": "6a05609b28f5d42b7b748f0f07592545c8f1f6885b9ae8fff64baf56e86b2a18",
+"git_oid": "7c379649ee9423d393e21f4c22fb2478f24b4c17"
+},
+{
+"path": "tokenizer.json",
+"size": 11421870,
+"sha256": "8441917e39ae0244e06d704b95b3124795cec478e297f9afac39ba670d7e9d99",
+"git_oid": "0a8d651380b80b1775af303bdabc6da4e6774ce3"
+},
+{
+"path": "tokenizer_config.json",
+"size": 6469,
+"sha256": null,
+"git_oid": "22c6d3668a32e4fe6dc09331bff96e7cc3a2290f"
+},
+{
+"path": "vocab.json",
+"size": 2776833,
+"sha256": null,
+"git_oid": "4783fe10ac3adce15ac8f358ef5462739852c569"
+}
+]
+}

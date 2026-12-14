@@ -1,0 +1,8 @@
+{
+ "record": 1291776,
+ "url": "https://zenodo.org/api/records/1291776/files/ArabAndalusianDataset.tar.gz/content",
+ "size": 8906241878,
+ "md5": "15d0a4803372273c102e6e8ca4822bbf",
+ "local_prefix": "data/arab_andalusian/",
+ "note": "members are matched by the suffix after local_prefix (documents/<mbid>/<mbid>.mp3)"
+}

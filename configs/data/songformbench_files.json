@@ -1,0 +1,1508 @@
+{
+"repo": "ASLP-lab/SongFormBench",
+"repo_type": "dataset",
+"revision": "acd574ecbf666be535b0d051b71936f6ec9956ec",
+"local_prefix": "data/songformer/",
+"files": [
+{
+"path": "data/audios/CN/BC_01bc5b.mp3",
+"size": 4319607,
+"sha256": "a899ac3ad19e99f9c41fac598ef7d372c617ac0fa4b9ab2a45a1e314b9d029cd"
+},
+{
+"path": "data/audios/CN/BC_032f29.mp3",
+"size": 3561847,
+"sha256": "6579df3def387775a7d7e32cfd22ff621dbc03d2f2a3dca962570e918504e8e7"
+},
+{
+"path": "data/audios/CN/BC_04e35a.mp3",
+"size": 5242043,
+"sha256": "14bf95e4448fd969ef4262b096d9520c153365504cff43a56049a757290c4d0a"
+},
+{
+"path": "data/audios/CN/BC_0628e9.mp3",
+"size": 5702007,
+"sha256": "4ffae896880e8744a618a53dc6c108d2ab4179407ac1c1cd6c0e8f116f331fc3"
+},
+{
+"path": "data/audios/CN/BC_097508.mp3",
+"size": 12133354,
+"sha256": "7f14444163235196e1d622f8275ee6e89c26a892fa57fa2ce950d71819aa10cd"
+},
+{
+"path": "data/audios/CN/BC_09a8cb.mp3",
+"size": 5613608,
+"sha256": "30776c62ba4308a5bf9d53ca6fa568150112f17661163765f7c7d64f6c2c4235"
+},
+{
+"path": "data/audios/CN/BC_0d57a8.mp3",
+"size": 4125256,
+"sha256": "431279f784645574fb80753bbe7c7dfbc3b4497968212a413ad20a566bb8ddd5"
+},
+{
+"path": "data/audios/CN/BC_0dd6dc.mp3",
+"size": 8753940,
+"sha256": "389d87b996ee21725100b798a0d64bca53248a0e905880c3dc8fa42911c403a8"
+},
+{
+"path": "data/audios/CN/BC_0ed1a5.mp3",
+"size": 3680547,
+"sha256": "2d6089fdf38ec38c0d64d302246bf1b220c6e09e02d499258347bf2e1bd8e868"
+},
+{
+"path": "data/audios/CN/BC_102d5a.mp3",
+"size": 6044942,
+"sha256": "8f642e10d148e73d8e331a58287f4509721e285101997016c2562569e6645b70"
+},
+{
+"path": "data/audios/CN/BC_10a455.mp3",
+"size": 5564707,
+"sha256": "9524543caf17ca42cc0a2a6759c69370f3c39f2924199fef8329b130f1a05ab4"
+},
+{
+"path": "data/audios/CN/BC_14af06.mp3",
+"size": 3048175,
+"sha256": "31e12438c95b1dc5b339527b4edc7fd06a0cac9b7cbd168ad8ab3954afb7015a"
+},
+{
+"path": "data/audios/CN/BC_15de31.mp3",
+"size": 5245595,
+"sha256": "7d10947424731cee30a0a956a6d305a868cf9298ce8c9ec8a15f5b7c081a01c4"
+},
+{
+"path": "data/audios/CN/BC_18a49a.mp3",
+"size": 3747003,
+"sha256": "81b65308a41c55059aabc2703c8f3ab453b60a7d4eeda39632517112d3f61598"
+},
+{
+"path": "data/audios/CN/BC_1ceb17.mp3",
+"size": 3727359,
+"sha256": "b1caec2ca208286f83af46ed07b72533d87b0bf90b7a7a48a0ec17a2245d4866"
+},
+{
+"path": "data/audios/CN/BC_260c12.mp3",
+"size": 3902483,
+"sha256": "fec720988297fee9a3c67bd949c3657987a457c9e39f0d022e99a25d57abf71b"
+},
+{
+"path": "data/audios/CN/BC_26e8a5.mp3",
+"size": 4317099,
+"sha256": "797e663c1ee1ed6fdfb15bfaa677974be8486b1283bb2a71a797497a394e6ef1"
+},
+{
+"path": "data/audios/CN/BC_282ece.mp3",
+"size": 4912064,
+"sha256": "90c942f0f6085d650cae6f75f281ebb5bd06df8b8658b7bfd2ae46d2e9b2ccba"
+},
+{
+"path": "data/audios/CN/BC_297b80.mp3",
+"size": 4014914,
+"sha256": "350835073a58806709ca05f8d3805d620b2fcefec82cbf3b31cba1fc0257fa39"
+},
+{
+"path": "data/audios/CN/BC_29b8cc.mp3",
+"size": 4356805,
+"sha256": "f7bca5cfec3183fc8f7294e82368458af5cc921fd532c1aadb2beee79967f422"
+},
+{
+"path": "data/audios/CN/BC_2a49b8.mp3",
+"size": 2936998,
+"sha256": "df7248bb77ee67d765921fa316a5d7199ab5535d6e8efa5a166d764cfe05ae2d"
+},
+{
+"path": "data/audios/CN/BC_2a5770.mp3",
+"size": 6095724,
+"sha256": "f9bb2e6f6c8adf514a9b6484507b413b6828f43e475cb848ebc233d7dc3e4def"
+},
+{
+"path": "data/audios/CN/BC_2b7db0.mp3",
+"size": 4548648,
+"sha256": "5257cd4cbc15720e7526293ac37b64130636d013f94aae4faed3c1200437d0dd"
+},
+{
+"path": "data/audios/CN/BC_2cf9bb.mp3",
+"size": 3319430,
+"sha256": "ae7df68d0539be762516d26860876251db78e4e8ac0ebc237f065620a11bfca8"
+},
+{
+"path": "data/audios/CN/BC_368486.mp3",
+"size": 4964100,
+"sha256": "393e172ec50318a618b8e32bb2fe9a9dfc9a244d735b4041641266e99f95e146"
+},
+{
+"path": "data/audios/CN/BC_36a6f0.mp3",
+"size": 3393827,
+"sha256": "d53dfc9c3e6883d0f90a0b525c78180a88201a93e2f7ea037e72bbc128ea6f37"
+},
+{
+"path": "data/audios/CN/BC_3c7bda.mp3",
+"size": 3299368,
+"sha256": "325d80ef5bf1db7c99c7b1e20205ec5f842832bea9e347f487f322d7c86b4c9b"
+},
+{
+"path": "data/audios/CN/BC_411439.mp3",
+"size": 3650454,
+"sha256": "9bba08b579aed5376ec8d75b878a0cb2fae60b187b2ffe1c70b20e1fc0101ed6"
+},
+{
+"path": "data/audios/CN/BC_42b7f4.mp3",
+"size": 2273279,
+"sha256": "ec7ab39193fb3ea9d2ea21ef1b348e77bf9dde2ba57b8b8fc633c62a4ec708ab"
+},
+{
+"path": "data/audios/CN/BC_463ef1.mp3",
+"size": 2691840,
+"sha256": "8cbc4dd3fdb2555b1a5d66d4432c17f4d50d3d000ff9fc9b1d5d90f287e86ea5"
+},
+{
+"path": "data/audios/CN/BC_4728ac.mp3",
+"size": 4098506,
+"sha256": "136fc54d54a9a8688a3944f4200186548df438c165044f125b625b0b6bdb89ed"
+},
+{
+"path": "data/audios/CN/BC_48839d.mp3",
+"size": 3697266,
+"sha256": "d493639546fc11452915f4a8c040bfc80d3d57175376da30871a671d62e99503"
+},
+{
+"path": "data/audios/CN/BC_48ec47.mp3",
+"size": 10666560,
+"sha256": "a9c23e272f5c47323376b3c6417eae5df0c68f792435ca111047b8f44049efa3"
+},
+{
+"path": "data/audios/CN/BC_49fe3d.mp3",
+"size": 6070647,
+"sha256": "875196ce8c4556fa541d10a69125e5d783c2ea888f6f533ad3b4c501a911a593"
+},
+{
+"path": "data/audios/CN/BC_4cdf7e.mp3",
+"size": 4972877,
+"sha256": "74e49fca9466c6e2c1eb95336f4fee409fa9399d6716688389e475b45a60ff34"
+},
+{
+"path": "data/audios/CN/BC_4e1982.mp3",
+"size": 3842297,
+"sha256": "276a00f0ac386e29410643f6ce84981577dd0418b20fdfee483c9dda493c51ac"
+},
+{
+"path": "data/audios/CN/BC_4eb0b0.mp3",
+"size": 4702666,
+"sha256": "65ed409e8765581aef9ee55b894677e3dab0ed298d944637772b77fbf0e91fc6"
+},
+{
+"path": "data/audios/CN/BC_57b31d.mp3",
+"size": 4008645,
+"sha256": "f96d849d1a8598e79d58880de43eeb988464d98bc9721abf9e1b188c9e93d2d9"
+},
+{
+"path": "data/audios/CN/BC_5cd6a6.mp3",
+"size": 2951208,
+"sha256": "993c4c1b121d7298051b5c7e39a36457042a7458ed06a6fc6657ef5fd8bd60f1"
+},
+{
+"path": "data/audios/CN/BC_5d9d07.mp3",
+"size": 4891793,
+"sha256": "222e7c7313ec6c33052779a6f8e061b0309e5b351fa608c03532df6e6e577399"
+},
+{
+"path": "data/audios/CN/BC_5e5b4e.mp3",
+"size": 2506918,
+"sha256": "55136a424be8a533a52514dcc46fcdb918e635e28072397c4f3274824fe07834"
+},
+{
+"path": "data/audios/CN/BC_5f43b6.mp3",
+"size": 3671770,
+"sha256": "d255258ea706761245abf241fd2db05488519fb46e27bbbf9e0aa35bd1cb2eae"
+},
+{
+"path": "data/audios/CN/BC_5fbd25.mp3",
+"size": 10251493,
+"sha256": "bff821239469a9e315b947d978b5ef8155391ec95ce4328135b68a2f764c11e2"
+},
+{
+"path": "data/audios/CN/BC_637782.mp3",
+"size": 4340923,
+"sha256": "1791f5f6eac2cb397aad4a33f8de042904a83af5c6c9558602cdd179915fff2d"
+},
+{
+"path": "data/audios/CN/BC_67736d.mp3",
+"size": 5379133,
+"sha256": "616ee42d3dde095c67ac87fca0456b763936a5b499a00792d16bd3a9523c9e6d"
+},
+{
+"path": "data/audios/CN/BC_6aaaba.mp3",
+"size": 5028675,
+"sha256": "111f047f4f9095ac6bd09622bb580a164dcfea8decbde098aa9755388e93e500"
+},
+{
+"path": "data/audios/CN/BC_6e30bb.mp3",
+"size": 3555995,
+"sha256": "f1bac82b2165cc5d63e2fba576382bc37c0cbc1b9b1f1690d7981d0e91def9b8"
+},
+{
+"path": "data/audios/CN/BC_730854.mp3",
+"size": 6234905,
+"sha256": "6362cf84eb09ff58cc5cb9d969810756978202ae938ca9981692bb6e039d3f38"
+},
+{
+"path": "data/audios/CN/BC_73302e.mp3",
+"size": 10157076,
+"sha256": "008a217087321ddffcd713c4060242702995ccdf0a582425a57fa41fb5628ddc"
+},
+{
+"path": "data/audios/CN/BC_74d388.mp3",
+"size": 3822653,
+"sha256": "20e5b67c508287304f2e9b754cc7c3940ffee9833228ce870094c4bc3ba75edb"
+},
+{
+"path": "data/audios/CN/BC_74ee2f.mp3",
+"size": 4619910,
+"sha256": "95d3cb30a34063292fbd1ef54667ac56ed06e8cd1ecfb096b68f1d847366e365"
+},
+{
+"path": "data/audios/CN/BC_76d479.mp3",
+"size": 3158098,
+"sha256": "ccc7d847f87a43f168072d40fdddc02a942d744fe227be5e5145056c58b9a6b0"
+},
+{
+"path": "data/audios/CN/BC_816586.mp3",
+"size": 4439979,
+"sha256": "f3aa342d276c7b3c55aba2e2070dd3d09ba30f5bd3081ffd33804be4e1d10896"
+},
+{
+"path": "data/audios/CN/BC_82987a.mp3",
+"size": 4378957,
+"sha256": "d554cf0e1d41128abf2ae80324c02c13cfba07ab8638a75963791c7e24996dc6"
+},
+{
+"path": "data/audios/CN/BC_842fc4.mp3",
+"size": 3982314,
+"sha256": "f1ceb7182a9634a09d80c88e85e8b08e845ca9cef50b796661d8caa62be1bd57"
+},
+{
+"path": "data/audios/CN/BC_844c7c.mp3",
+"size": 4035812,
+"sha256": "ba918e187525512948225b08ee8d06bbef17d4a34ae83651a5a9afb1f4930f28"
+},
+{
+"path": "data/audios/CN/BC_86394e.mp3",
+"size": 3153919,
+"sha256": "6d673f1b9e76cbedfa11fd10782a40467c54aa2fd220a17a280389503a6f36d0"
+},
+{
+"path": "data/audios/CN/BC_899079.mp3",
+"size": 11276160,
+"sha256": "b804626e30a3214746b5e95d42be76f3f838cd839a6672867c8972383bbb873c"
+},
+{
+"path": "data/audios/CN/BC_8b654b.mp3",
+"size": 6414209,
+"sha256": "e8dd57fce42d378309057509c2c2e932f575f6757cabb6d89011d1f286bd9057"
+},
+{
+"path": "data/audios/CN/BC_8f7883.mp3",
+"size": 10368521,
+"sha256": "a206a806dcf39acd02b3f2dfc07e7a88bd3dceeeea9edd7580f9204ffdf45942"
+},
+{
+"path": "data/audios/CN/BC_910509.mp3",
+"size": 6438033,
+"sha256": "4f3ac3cd727080f1dbe1f90ea0e4d7f2a7c3daa59fd68d9aee3c8e16eb5f8711"
+},
+{
+"path": "data/audios/CN/BC_931913.mp3",
+"size": 4474670,
+"sha256": "1ee4b8f4bee9ef35b3e14a186d1ab91b31278d2318888b1fff89ba98657827de"
+},
+{
+"path": "data/audios/CN/BC_946983.mp3",
+"size": 12012264,
+"sha256": "d8a03c137fd911383bfc27ba66931200b282b0cd8999eef6724f812e54279c1d"
+},
+{
+"path": "data/audios/CN/BC_9d8de9.mp3",
+"size": 6731440,
+"sha256": "ad1e8491ceb0e6bbaaa3a74ed64955ef83476c5782d12d7918c8ace1c0ddad87"
+},
+{
+"path": "data/audios/CN/BC_9e4679.mp3",
+"size": 3794650,
+"sha256": "16986c4f95f18502c954244a4244dd7868f4fdd7022279d2c9cc75bca42c90c1"
+},
+{
+"path": "data/audios/CN/BC_a17e6e.mp3",
+"size": 4070085,
+"sha256": "fb0149a43735a517a8521889e0e967fbab874d0efb0db4b83a80ca9bf665fae1"
+},
+{
+"path": "data/audios/CN/BC_a1fc29.mp3",
+"size": 3488286,
+"sha256": "0b60548d62e9587090e6cb4249bf8ca76bef4f602055f11133888e76e99d1303"
+},
+{
+"path": "data/audios/CN/BC_a236e2.mp3",
+"size": 5683826,
+"sha256": "e4d94dd94ccde11164d01c151a9bb3cf062cc8157720bc74b93b5721dbe395ef"
+},
+{
+"path": "data/audios/CN/BC_a7b692.mp3",
+"size": 4399019,
+"sha256": "f7f5f46518c6d0b7d99a20bbee3abc567b4c82814a74dd2178b57d24c4ab8186"
+},
+{
+"path": "data/audios/CN/BC_ab86e3.mp3",
+"size": 10524564,
+"sha256": "22f96dde97f1dd7c05b5874fae5a6b2a5cbb018dace6bb4905b7f6fc979e2d72"
+},
+{
+"path": "data/audios/CN/BC_aba4d0.mp3",
+"size": 6655581,
+"sha256": "855272d3306d10d58bff060855875abfd053e21cfff7a23f7e80d028625c6983"
+},
+{
+"path": "data/audios/CN/BC_ae171e.mp3",
+"size": 2666996,
+"sha256": "5cd97483bed9f8876084ec103d3722d4569f495184ea82dfe1e28fa4ef10d26d"
+},
+{
+"path": "data/audios/CN/BC_ae1740.mp3",
+"size": 3619525,
+"sha256": "a56d58b36da7475e287cc04cdbdc99e5d08739a4c07fc8efc2bd07bb2189b17e"
+},
+{
+"path": "data/audios/CN/BC_b3f0b6.mp3",
+"size": 2559163,
+"sha256": "2bee5ec050a14b73136a61e774d8a61170e7818a43b38afa45fc5f8c83435d2c"
+},
+{
+"path": "data/audios/CN/BC_b4b891.mp3",
+"size": 3017246,
+"sha256": "9ef5c0167b8385508b2068da395c4865a297d5f401a705a0fef67a2bbada8c53"
+},
+{
+"path": "data/audios/CN/BC_b733ce.mp3",
+"size": 2692492,
+"sha256": "e94c7725c901a4560a9e6634e95cc574befb37cbda44201ccbccfc9339c4b16d"
+},
+{
+"path": "data/audios/CN/BC_bbc4d5.mp3",
+"size": 3039398,
+"sha256": "031d45382ef7118a95aec91a983b7ea71be8d4f68c8036eeb84115af6d911328"
+},
+{
+"path": "data/audios/CN/BC_bbdfba.mp3",
+"size": 4291186,
+"sha256": "3c7810198597e0dc7440c85f0268088a62703c125cda70a12b2081b42e297b49"
+},
+{
+"path": "data/audios/CN/BC_bd4f95.mp3",
+"size": 2700851,
+"sha256": "a0e5668d8936f1e266fea3dc594a091989f2a00272d9d211a7372fa0303af0f0"
+},
+{
+"path": "data/audios/CN/BC_c0bd2e.mp3",
+"size": 3508348,
+"sha256": "2599feb9199847e18003d53dc62c8399171fe25b834ccfcc9485f7ae2301d4f3"
+},
+{
+"path": "data/audios/CN/BC_d0e374.mp3",
+"size": 6273148,
+"sha256": "c94289670fa8358d4c7be437cdc0ccaa06c7574fde0fb37e041f461d8978d39e"
+},
+{
+"path": "data/audios/CN/BC_d1c246.mp3",
+"size": 4218461,
+"sha256": "aefcdd6665bf28255505f6e7078f3fc5befafb0e7b628b9e098e9720b794b80c"
+},
+{
+"path": "data/audios/CN/BC_d1e94f.mp3",
+"size": 5085624,
+"sha256": "aedc70faed4c1eed7b7e18e3bce9d94c8ba6cb7f3393a0d5019fdb6c8a785627"
+},
+{
+"path": "data/audios/CN/BC_d27a27.mp3",
+"size": 3708968,
+"sha256": "95a72f1a0ce11518f64a9116f8cc1093ec10914ec19ccf758c2fa6f712bbfd3f"
+},
+{
+"path": "data/audios/CN/BC_dd349f.mp3",
+"size": 9313174,
+"sha256": "f542958dc6717ed32acfec6e52e369931f4592e06f6b2715907fb4abbac55a67"
+},
+{
+"path": "data/audios/CN/BC_dd6b5e.mp3",
+"size": 5988518,
+"sha256": "5b57db8c506b0c91772c77b0e89e2a95755747c8087f8e5780445f525165d017"
+},
+{
+"path": "data/audios/CN/BC_e13fac.mp3",
+"size": 4191293,
+"sha256": "409de5320375e0d131e9658fc2d55b76445d23cd3c155d05682732d7d77a7bd1"
+},
+{
+"path": "data/audios/CN/BC_e28d34.mp3",
+"size": 2491035,
+"sha256": "936fb0e693ce56e217ebfda4a11bb1b89c9166bcc9ec1c790c34e4323f66b78d"
+},
+{
+"path": "data/audios/CN/BC_e5d471.mp3",
+"size": 4498075,
+"sha256": "02587acdfada668d62494414d3cf4ef066ad92d0e4b290e2d616b3e7fe32c2df"
+},
+{
+"path": "data/audios/CN/BC_ebc12b.mp3",
+"size": 4932335,
+"sha256": "b5090030eaa6cac8ec8de406d6a405d1b56d100eb156b7016292e1122161e467"
+},
+{
+"path": "data/audios/CN/BC_ec5e82.mp3",
+"size": 4883225,
+"sha256": "80e77fbfcaf30ec3869319397abda4b38d7fe7e66625370ae55b5d42066e77b6"
+},
+{
+"path": "data/audios/CN/BC_eeb543.mp3",
+"size": 6188511,
+"sha256": "c6e374d7856caa2274a4c88aad7b6717d83a880081c4425b8ba1e44cd79394ac"
+},
+{
+"path": "data/audios/CN/BC_f02cb6.mp3",
+"size": 2283310,
+"sha256": "f3ae6ea97054677285c17bbca6972ffd70ea7e3ce3c81590d0f879ec8e9a20b3"
+},
+{
+"path": "data/audios/CN/BC_f16a30.mp3",
+"size": 4413648,
+"sha256": "46ce3cf5f9d21a60dd520c3ac940eb10b209824f69fa40e44edc46000a11ae07"
+},
+{
+"path": "data/audios/CN/BC_f30aa4.mp3",
+"size": 3633318,
+"sha256": "5e9ce5217c5209665c3115dbbbc9c6e09d584e99b2735d1e114210e006059083"
+},
+{
+"path": "data/audios/CN/BC_f60a41.mp3",
+"size": 2988825,
+"sha256": "d91820b854e79aa2b95ca592f85891eea46461ffc4f238d1a927059dc1593d58"
+},
+{
+"path": "data/audios/CN/BC_f7b047.mp3",
+"size": 5019897,
+"sha256": "1b99e228f97f7955797777e6ff552f8295580e7808d88607d5a68d64d53ca19d"
+},
+{
+"path": "data/audios/CN/BC_fcf993.mp3",
+"size": 3575221,
+"sha256": "4d44bc0db5eb055a3c124b4834a2d766f22541256c22ee8dafcae0c403ff6d97"
+},
+{
+"path": "data/audios/CN/BC_fddbc0.mp3",
+"size": 8934552,
+"sha256": "72c4fd53c3f4cae0ed9b0200c8f2506b55ea093b8c777a261c5873f778fea3ce"
+},
+{
+"path": "data/audios/CN/BC_fed851.mp3",
+"size": 4592640,
+"sha256": "7c0e0803b82f36bd7ec5eee1a076c9fd10e97d2ccefe897ad12cb4748ba83085"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0001_12step.wav",
+"size": 6279212,
+"sha256": "5e00cea33c19f57d2310e89cb6e2f398900dcbecf6d43bbb43235c515a0341af"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0004_abc.wav",
+"size": 7974956,
+"sha256": "d2319d28b5850a84c877c304b139572acd7ff6b00a8410a221596746d252b01f"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0005_again.wav",
+"size": 8464428,
+"sha256": "856c27ff1c92415e2d2cd464509fce5d4ef3223c62f10dfed79b7d3d538721bf"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0013_athingaboutyou.wav",
+"size": 13232172,
+"sha256": "78e723325dd65cc8b8a0f9bfc3f451e79e5c5b82701000b887d2d653a8b5c0e1"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0022_betteroffalone.wav",
+"size": 7110700,
+"sha256": "57b6146011d12fde8bd126dc59f5940a9f137dbc8edd0ca23329c3637bfaca1f"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0028_blackmagic.wav",
+"size": 10795052,
+"sha256": "6d5bfee53cb67130634b1a8eb5b3274395df573b38e4a201b0c4c5c8ea742a09"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0030_bodymovin.wav",
+"size": 7424044,
+"sha256": "bf6898974c47abb27b32ce91292cf22764f7a3dce4dc4b86934f32878f099da3"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0040_bustamove.wav",
+"size": 6785068,
+"sha256": "8e1f0ac5ddb44f00d421294264a69d72c59d406f6243451c6590f3f4c83ff0f0"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0041_calabria.wav",
+"size": 6854700,
+"sha256": "a61e924b5db7f850b7b360550a5a510b3508a15e765fab5e37a9df7605e40266"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0043_callmemaybe.wav",
+"size": 8646700,
+"sha256": "19b2ffda04e15f52142690e95602cf192811828720a86b31cbcb430184297a19"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0044_cameraeye.wav",
+"size": 28532780,
+"sha256": "e87bf607ce9aba3438101970cc4385fb714685200f8f44f1b033afc87ebcb417"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0047_chinacatsunflower.wav",
+"size": 10096684,
+"sha256": "a43a1fda9abaf8ce4084f2841f10f4b64ee20d69112d495799137e797ab00512"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0053_commander.wav",
+"size": 6121516,
+"sha256": "153e391b64e54044f37f48db5343b7321d254d4c5d1c890609ba4a33bb0c6174"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0054_conceited.wav",
+"size": 7157804,
+"sha256": "2f4eb4108d136db22109ce9b46666b244c76a9ba7cf96d4ff9f80c6fd9650e0a"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0067_deep.wav",
+"size": 11679788,
+"sha256": "caf56c56b51e222ee960c09dbdc9b995f6511f53b56768acc1f72f13f3742bb3"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0069_digginmedown.wav",
+"size": 16115756,
+"sha256": "a97e449708a7a5f93dc04dcd8c15f28c973f64ec3cf30de5140b594eae707434"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0073_disturbia.wav",
+"size": 5951532,
+"sha256": "6a6b06c8a654811a56f26279a6e6107f3bde2cdcdf45ec4f8593bedf5e6e4993"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0077_dontsweat.wav",
+"size": 7127084,
+"sha256": "264430543f1a6557f7bcec180ea83148caf48aded6b59ef51a1433f2417da3e8"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0081_downonme.wav",
+"size": 7147564,
+"sha256": "eb7be28b5a95e89043d2cfcc6261f526a697ccb04d7073236f21891bf3a35991"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0088_everybody.wav",
+"size": 7501868,
+"sha256": "230e32653408de28c4b9b429406569442515e5b6da57a1686180643bca29da77"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0090_fearofthedarklive.wav",
+"size": 19793964,
+"sha256": "560ba239f48c160b347b63fc3278f78265505fa0f8419965c84fbb8747bc7d92"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0098_floods.wav",
+"size": 18702380,
+"sha256": "b5c50a6540a7dcb1111ebca4cd858a5795240b51c2341d1611f33472b6181014"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0105_getdownonit.wav",
+"size": 7473196,
+"sha256": "f56cbaa5d8ec7bad11dfc4053d3f68a4a91867db1c073ecd81aa33e9d57d1837"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0107_getlow.wav",
+"size": 8282156,
+"sha256": "afa72b5e3c3d7832814fd41ed0676586e1fe4b80de4e902484c6bd55a927faab"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0112_giveitup.wav",
+"size": 7624748,
+"sha256": "44f55800541941ee81fe45d9e5a97ac53475e4105efe4dc05575fa5b43a0e3bc"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0115_gonnamakeyousweat.wav",
+"size": 7139372,
+"sha256": "804d0d9f4c8b34e98e27e9908e5a3b4c459b740cbd85f1837493515289dbbde1"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0122_heardemall.wav",
+"size": 5619756,
+"sha256": "89d1468446b4c837eed2a9cb8546087d327544b3b2f15ac5b5c993dec52ba563"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0123_heavyduty.wav",
+"size": 13195308,
+"sha256": "51e65164544b182fd6f80e3557f712f2d1362be2ffd20e03de970cdb40e08c5d"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0139_imcomingout.wav",
+"size": 7014444,
+"sha256": "95f918a6d11d0b700a6f408536bbc3a0bb6ff0f8e60b4291ea923fe5a1b3181d"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0141_indaclub.wav",
+"size": 7147564,
+"sha256": "dc005826cbb10da18c1d37447a3462dd92733fbcbc064089e9771057838a003c"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0142_indestructible.wav",
+"size": 12263468,
+"sha256": "7bb4633b821587ffe5ffe8bfc7f83fd80454ee41d340b972f8ceca1a77765300"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0143_informer.wav",
+"size": 6375468,
+"sha256": "9df58b90925751f4d3edc88ade37008a48a435f0f638b9ba19b4421a953d02c9"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0149_johnnyguitar.wav",
+"size": 7872556,
+"sha256": "772530f860c332110280dc53ca5bd3b5822f36a9b019e4071f834c2f6f2d092c"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0153_lalaland.wav",
+"size": 6893612,
+"sha256": "4f08a48f0d0769567eed7745217f5a9602ab16d401b525b7f57f013d389e751a"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0158_letitrock.wav",
+"size": 7020588,
+"sha256": "8f9498e329c5479a061daae314aa18d5c309694f0c128df8405339b16a24b157"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0160_likeag6.wav",
+"size": 7305260,
+"sha256": "1d5e311a44576c498f63cbfda633dcaae4f29b244b63964aceb2ac284b920890"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0165_lucretia.wav",
+"size": 10584108,
+"sha256": "c38cb2cb5ec402710fdab7f538a7ba9f31e91185c4342cb715caa6b7d93fbf59"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0168_maneater.wav",
+"size": 5744684,
+"sha256": "1736a6d03e8d90ba8aa0bcc7322890e82c9dc5b35ecb086326da320ead3565fe"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0184_myprerogative.wav",
+"size": 7362604,
+"sha256": "f616b6888e0758786ed9db9881d2b51c80774402192c5e4b7797fa403f7bba2c"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0185_nasty.wav",
+"size": 7477292,
+"sha256": "a03ffc12bd55e2db78f9499abce0722184022c5cceb4d0ba637979c586ea287a"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0189_neversaynever.wav",
+"size": 6604844,
+"sha256": "2a74b48165bbc25ad4aafb025bb18918798b3bdbc9a870a3e4827b6f92b9c4fe"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0197_nothinonyou.wav",
+"size": 7788588,
+"sha256": "1d3352ecef3da47ba871e55d04a0620243750598a25ddbfdf098591454fc21f4"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0207_oopsohmy.wav",
+"size": 6228012,
+"sha256": "262b7d05dd4499b8f88f01a1b175c0fa6973de85fe393fe909794532fa108f07"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0214_planetrock.wav",
+"size": 6586412,
+"sha256": "70140159077ac0538f4e7713629688ebb19a919c0c57ad3d4b17a38676fe79b8"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0216_poison.wav",
+"size": 6920236,
+"sha256": "b5a3609df3a1fabb339d0ffe0b3e5f5cdb159573590e6fd1083d7f1868de1912"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0231_rightthurr.wav",
+"size": 7020588,
+"sha256": "2ae853bc3b76a26ec519e29dc7e95208fadd2732524ecb3f1104f935b67e1575"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0233_rocknrollnightmare.wav",
+"size": 8699948,
+"sha256": "d7d5735daa3378029eceb8062d3d8d4d11f2a67a4511a55e32247f153933d0f0"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0235_rudeboy.wav",
+"size": 6451244,
+"sha256": "4ac217fc58ba2704c50fd118eed7027558dc34f053bb2f50affb5c5b0aee0600"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0239_sandm.wav",
+"size": 7030828,
+"sha256": "b61665a16b02c9f3ab103d56344ad0d6efc017501ae20b19a50ab05bd2bb79ab"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0248_screamingfor.wav",
+"size": 12724268,
+"sha256": "60ceb53758816c06a4ba771f3f5dab3ba8ca004fe98bbf24ea746cd9359f5864"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0272_teachmehowtojerk.wav",
+"size": 7098412,
+"sha256": "c5bef632803ad0b0573a7953e6b6a62774fc5133b39df2418893e912e433be92"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0273_technologic.wav",
+"size": 6395948,
+"sha256": "8c8254d918567bb7abf8a2c55baf411bb15204345f8be66099d04aa64fc79c65"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0276_texasflood.wav",
+"size": 14430252,
+"sha256": "ccae0b3f676160b542faf1465231a3f52301c59291989bfa5a6a860ac9995152"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0278_thatsthahomie.wav",
+"size": 15349804,
+"sha256": "2997d68a03d1f7ab0bf1ba9e82fb3d3778389c9cec2b2023cc6bd724c9ca8e07"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0279_thebreaks.wav",
+"size": 7434284,
+"sha256": "885ce9ba36cb49fa914295ceddde8ae46e39e5307eb82f3dc21dde43295cac2d"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0280_thedayitriedtolive.wav",
+"size": 14268460,
+"sha256": "ac3079604489312213dc0135cd29e68c40c632e0f1ae25d785965c883b47c8b0"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0286_theragelive.wav",
+"size": 13140012,
+"sha256": "fb5359a4e815bbcdb327e3d9cb55519d6b6157e7adcdb0212fb03bce9a45d4ef"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0306_werunthis.wav",
+"size": 5613612,
+"sha256": "eb7dc16c9b13ebccb37bc19cbe939ae15bcf11438b21ba8abdf514835307b85b"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0319_withoutyou.wav",
+"size": 12116012,
+"sha256": "bb84cb1318b69abebe080c85ec89c2de044717af8de8fe88a84f5c607e8f1d80"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0328_youmakemefeeldc.wav",
+"size": 6819884,
+"sha256": "303751a77d35f96e82b3ebf89729b01d6dd318017010bc0766976a6b2fd96784"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0329_youreajerk.wav",
+"size": 6365228,
+"sha256": "58de03d22b0589f62a24d4a2cd5691e35fc28d91429b2b2823b41fe199a0b92b"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0331_againstallodds.wav",
+"size": 9074732,
+"sha256": "c587d2cba0aae15d4118fe08dab8d4f084f70bee3d896a2b77716914075770c8"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0332_alejandro.wav",
+"size": 11968556,
+"sha256": "16953ed38b7ac36739cf13f71872c4c7e9ed542045bc74b7959f39276fc54c32"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0334_alltherightplaces.wav",
+"size": 8904748,
+"sha256": "dd6955978af187f9b3b7cc7f2702f5311e4035b1b6d5419a3d7510f678a29c17"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0337_alwayssomethingthere.wav",
+"size": 9775148,
+"sha256": "2ee369b8833c6fc709247105df89636e6b1dde66b1f2993b1725901cf468c200"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0346_birthdaydress.wav",
+"size": 8960044,
+"sha256": "8c5b7685d162ea937cce8019be242ba3b93a7860b8129a355a03939a9b11d47a"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0364_deuces.wav",
+"size": 12126252,
+"sha256": "d7ebb003d49176184f5fefcefa73327a4abc9a122156e2881c2dac777b80a400"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0371_downunder.wav",
+"size": 9625644,
+"sha256": "afd2c11e5b41cb776948abb2d7f3a04a0335df2e653692e982ce128c6b16881b"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0374_drunkonyou.wav",
+"size": 9865260,
+"sha256": "8302f79075ab1fc2fd774552feb97e5f519acd4e74f32166a100fd7af3ae9621"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0378_effinperfect.wav",
+"size": 9275436,
+"sha256": "ce2c9749a8e2b06b016af67a64d8aaeddbfff719a9bda9c122fb9c2698a05949"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0392_givemeyourhand.wav",
+"size": 9951276,
+"sha256": "ed72c8b5dd4412b876dd04eb5923dc3cb9b1bca194747c1fe2c5ecd9d8561ea3"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0393_giveyourheartabreak.wav",
+"size": 9017388,
+"sha256": "5ddac5a93c68d0ea1e2fa3e622b440a0e49302c7e3f385eb0737e77f705699b3"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0406_honeybee.wav",
+"size": 9723948,
+"sha256": "133b96097789202a4368b006b154f43d9955ecf1c735ad95c7729c9a0f1dc235"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0415_illbewaiting.wav",
+"size": 10006572,
+"sha256": "20337d97781647400b229f23092849684d7678a31e63495c2cf43592360f1be8"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0419_itgirl.wav",
+"size": 8282156,
+"sha256": "fe0f91af5fa89519a97ebcbd3942e3629db1ba1bb592e6d4a21234a5e86443f6"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0424_justadream.wav",
+"size": 10393644,
+"sha256": "916ae1bc85e7a5ff5610e00cab6c7923f156f0747e4cf941fd459ffa72907f57"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0426_justcantgetenough.wav",
+"size": 9674796,
+"sha256": "03190d2a7dc6e83f881ced65793014c2f8995dffef139e78a748f8c0522c4a0a"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0436_loveactually.wav",
+"size": 10061868,
+"sha256": "7354675358a4e51f33d8c625b75e24c78d4f589bb95eac60c20a64e412418518"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0442_lullaby.wav",
+"size": 12058668,
+"sha256": "bcdcd1071aaa495b60f782f397b680b8b53e9187ac23cdf07e0cb4870c100158"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0448_mine.wav",
+"size": 10577964,
+"sha256": "855d929d29c8cb151de3452816834ef2308bec0951b366931e085ce05b0ab4f3"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0450_more.wav",
+"size": 10037292,
+"sha256": "b588cd96fedc0fd1c6784c9576ea3c2c0f149348995cbf11f470a25bd8cf870d"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0453_mygirl.wav",
+"size": 10577964,
+"sha256": "e8200f112c1d567cce5240e25de5f8a536438b22690611e1ff5b53ab7cb6ade5"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0456_nohands.wav",
+"size": 11573292,
+"sha256": "798e46b2160c87e8769f84acdfee34706495bd00a81d8536368d79fa6440e8f6"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0457_nothing.wav",
+"size": 11860012,
+"sha256": "b920df161bbb7bd731286150cfd46f5ad7885b79ecdb743547922ff38240e890"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0466_onthedarkside.wav",
+"size": 7204908,
+"sha256": "ec96ba35d390491763ac308e36ce8db69e1530295ada5f178133bf41b37d99d9"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0469_ordinaryworld.wav",
+"size": 12394540,
+"sha256": "544b339cc8e013a5b1f938ac77608a9310f3aea7c7df5abd5180c6e6c39333ff"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0470_ours.wav",
+"size": 10938412,
+"sha256": "023b322e02f348f757def689fa1cbdca886c348e1d85372b14c512e629c9869c"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0474_pleasedontgo.wav",
+"size": 8642604,
+"sha256": "603d26dc4cb1ef356a43f7224f47bc1984e17047df198a8838a57fdfff6b3bf0"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0477_poundthealarm.wav",
+"size": 8953900,
+"sha256": "77f40174b2acbe285110fc8f8ceaf13eb40708653f0b1133dcf6cc76b043b8a2"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0479_pricetag.wav",
+"size": 8722476,
+"sha256": "f670bb68e25d43c4784b52a3a4201cb82ed3330836bfb2df170294db871a6daa"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0480_raiseyourglass.wav",
+"size": 8853548,
+"sha256": "c2eb5315d2b190ee811da5a84573a81fb0b83aac9e7a7f1d087103cba9afb3e6"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0483_ridinsolo.wav",
+"size": 8996908,
+"sha256": "d7ea31463d265361ac864446b66cb10c486220bc5b6b84034332a0c3f6e364a1"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0484_rockthatbody.wav",
+"size": 10508332,
+"sha256": "750427a39a05ef96eac797bbe28c9e8f5b4421d0ab105ca45173247a654c768b"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0489_shakeyourbody.wav",
+"size": 9875500,
+"sha256": "5b849de598a3a2cfe6da1216654ef26371fd8d13beb6b70a2b6c60321bc70507"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0491_skyscraper.wav",
+"size": 10205228,
+"sha256": "dbca3bcd3e2a1bf5119964cb6d78e9a0627562c599ed5a2c9a8e9c1cd2fb46fa"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0493_somebodysheartbreak.wav",
+"size": 9996332,
+"sha256": "8dafa567d2d1b9949f2d540a60f05c7292ca7b7872465a3e04d296c1386eb2ed"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0503_stucklikeglue.wav",
+"size": 11313196,
+"sha256": "6b0172a92be840a5cf6e7c367603d863a7e048f335a7aa919f5a39bab6648eec"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0504_suspiciousminds.wav",
+"size": 11270188,
+"sha256": "0f063e26c3c3dc346c33b0cbb656e23849aeaac4eac0bc0a3d81fe4e04c7ffc1"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0512_theshowgoeson.wav",
+"size": 10360876,
+"sha256": "1f62dae225f2a43f650d19951be7ab75899a3bc18af1ca026668c513c699edfc"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0516_thisorthat.wav",
+"size": 8736812,
+"sha256": "ab611b69f45cdc878c9f72daac308d63242e07657b56a9c9c344e51d52a168af"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0517_tilltheworldends.wav",
+"size": 10346540,
+"sha256": "132a1b5f65a823dcff9005d988eb2a90a688edbca90401a360959332a4d70ab7"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0524_undoit.wav",
+"size": 7772204,
+"sha256": "7712d9aed7d34329f62537466c210b8242565f56ad7d3121dc60ac171f3eccc2"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0525_venus.wav",
+"size": 9449516,
+"sha256": "3620a87748331bf47f1fcd7b35c180853253a6bfe7361af10fba132e66ef31af"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0541_youdroppedabombonme.wav",
+"size": 10676268,
+"sha256": "0f115f3cb30602d424ff42c384cdcca63f799ab2dd54e425943258b79a63484f"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0555_allaroundme.wav",
+"size": 8714284,
+"sha256": "47b112ec1c8b861acb5f478181fd2125adcf40d00417e52e0b70a181f093014f"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0557_alligator.wav",
+"size": 7122988,
+"sha256": "5a873bdd97d3513e13a8a508d5bd54b8a4ba66fbc40b3a6b94acc188701abd66"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0558_allnightlong.wav",
+"size": 8593452,
+"sha256": "2ea68bb0755da65deff70ebb4d3b5a65b1fe8c73a95c75facaba28d962a653b3"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0570_aslongasyouloveme.wav",
+"size": 10125356,
+"sha256": "76dfef2d4f899db5eca3a462896a491d34bc35359367f8cfe60b88dac82625a4"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0571_atlantis.wav",
+"size": 10260524,
+"sha256": "6d653fcf49e78bbc4e528444d50137b1bcb0c400d53f16360483e3bb4b5d477b"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0576_barbrastreisand.wav",
+"size": 10211372,
+"sha256": "4d082cdbc9f1bf80524844f5355032c13b7844f9280e4d255e349ded40ee1b7c"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0578_bealright.wav",
+"size": 8370220,
+"sha256": "a9917d09d34136e4587ca8f4369ad5848cd305d800ee9da5d43e154c9ffff244"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0588_believe.wav",
+"size": 9807916,
+"sha256": "35a9a8230e3f263ed4d70481f59a5d7e5de8c70052effd8eb97bd25874b0b095"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0591_biggirlsdontcry.wav",
+"size": 11216940,
+"sha256": "02102b54288a2571788551db328b4d4cae37188383cf12a2901acf4356f97f05"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0592_blameit.wav",
+"size": 11239468,
+"sha256": "2a5dec9020e441ff4cdba09c46fdd496bbfd0bca09a9af0d5933b62e5f6ec51b"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0599_boyfriend.wav",
+"size": 7563308,
+"sha256": "7b7f24cb2517ce596cec1a600c44c37be9e8f632eef0bffd60382f69d6b4bc19"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0611_catchingfeelings.wav",
+"size": 10356780,
+"sha256": "75ca1ccbf2a2de33fde5a4dc7878ddef04545053832a3bde70c04e9ed5cf2b92"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0621_clubcanthandleme.wav",
+"size": 15968300,
+"sha256": "63ddd5db91f9ebf30d4a0cdac81916af6f598b330a29dfbabaa6fae3adba3107"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0623_comeongethigher.wav",
+"size": 9375788,
+"sha256": "86b98fbe7b412107e2949e9f943865e734c6d052bd43428baec4cc7a3fb87c9a"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0626_coolerthanme.wav",
+"size": 9404460,
+"sha256": "45c734038c77b29389d9299c3893f12d8c5395032e3c0b6f20f1941eac26fa53"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0631_curiosity.wav",
+"size": 9404460,
+"sha256": "553d3b482b456a9e4b0c19928187a6cad76c00e566dedefcb5fb1b3afdc08c06"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0649_down.wav",
+"size": 9353260,
+"sha256": "16334dc06ef84a3b06c90cb330d40e4a44cf1b276feceec08e5aa047f2d74cc4"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0653_dynamite.wav",
+"size": 15616044,
+"sha256": "964c8b520d7418497d04f3afeca8c4ff83bf17f1dcf967c29c6f65aa2731af42"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0658_evacuatethedancefloor.wav",
+"size": 9054252,
+"sha256": "153c2648ea03f269011e200c644b8506b2a738f8014663e1355aa5b38a880aad"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0666_fallin.wav",
+"size": 8595500,
+"sha256": "e6977da6b5c069f79613efb7c231e8ab09c4e3dba0a8d60a2343dadc8fb9931a"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0668_fallinganthem.wav",
+"size": 11581484,
+"sha256": "54057ae127e75c4f4e9f042a3e8bf56b8c05b7557fff0235b5c9c480a23a086b"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0671_feedback.wav",
+"size": 10367020,
+"sha256": "ab984e6d8c9da5914e6f89183a001b77ec72b4519f59d087acfca6949342ea9a"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0674_feelsocloseextendedmix.wav",
+"size": 11913260,
+"sha256": "5e2105324616802b214961ab8d784d3781ae1b2f5ba3dc3e71efb3299e235250"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0676_figure8.wav",
+"size": 10917932,
+"sha256": "77d978679f214aa3ff5d7eaf00f0089f4b2931bc0320e969897d9a69ec3d3231"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0685_forgottolaugh.wav",
+"size": 8382508,
+"sha256": "888ad752e8a4b30818688bb1e5905c1a34694fede56d0ffbc80eddc5b4c44897"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0705_haditall.wav",
+"size": 8136748,
+"sha256": "cb9db74699e9ec9b16daba4134f76f103023c8f02b3ca54bf3ff726eda6444e3"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0707_halfwaygone.wav",
+"size": 8527916,
+"sha256": "4d95a541c80d055e038e538c31dd85839ebb7ab9a19bdc8ea09c64f26029349a"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0714_hell.wav",
+"size": 9011244,
+"sha256": "49728ff08953840cee033fa98c5511d45608b80933fdc4a51c01c0db78ff1bbc"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0717_heysoulsister.wav",
+"size": 9437228,
+"sha256": "508b89c2e9bcf37f092452134fc127e7b17f792b3e306f0092007b5cf643ceb9"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0724_hotmessdj.wav",
+"size": 6914092,
+"sha256": "5ac86f4378bcdee71dbc8f9d9900e37a5f2f7a8db9367aa3ae851ab4302b4246"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0729_hurricane.wav",
+"size": 10766380,
+"sha256": "9473778789734d30dd5730b188a581cfd0a7b7c9010bd742f328810bf001c339"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0731_icouldntbeyourfriend.wav",
+"size": 11442220,
+"sha256": "fbd821545bfd9116ea24915d7828bda4e3d830fc8a8ca203cb8c28d6446abc94"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0735_ifuseeamy.wav",
+"size": 9406508,
+"sha256": "415756edb2cf515ad884e2bfb20bddaf8610a0c32a1c3b6c9cc5c4e0d550dbdc"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0741_iknowyoucare.wav",
+"size": 9099308,
+"sha256": "fe1cbdb5a317ccfe72024a38b381c978ac085bf58a99f5dfdecebef12dcd5537"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0743_iminloveiwannadoit.wav",
+"size": 18255916,
+"sha256": "0367f524eee5cfbe952ea2efe31b84cbc09121fd87ec6b6f87e08160bdb7f300"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0744_immabe.wav",
+"size": 10264620,
+"sha256": "d540050366baa4c3f97766602e02d943da2b69ea294d60e94582e4cbcb9ff007"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0747_imreal.wav",
+"size": 11284524,
+"sha256": "8bfd172fdabbc091c32708c9a139c4f5cbe0b4adfe4ee87e15f9e611df4016c4"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0748_imyours.wav",
+"size": 9349164,
+"sha256": "32883364c38266b17a29257e1b73644840d1c49a1f1de28e0bc39da4cb1a00d7"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0752_inmyhead.wav",
+"size": 8675372,
+"sha256": "2eebe18a385f86578910ed99a121d54d0ba65a4f1914d5423cee28d55a414563"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0763_iwasafool.wav",
+"size": 9011244,
+"sha256": "80caa3a76c405769bfbfbfc393ca03232ad1272eee3f6e7dabc4bc9021e2c4ba"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0770_kingofmycastle.wav",
+"size": 9484332,
+"sha256": "fd94cacfc03308505c33b23a49844a618fe75e25c1ff67a501c38a81a82b5fc6"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0777_lebump.wav",
+"size": 9433132,
+"sha256": "d7b9f3a7560fdd70f775d63cee56cfe3addd865a622d94df8b09275bcd456377"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0780_letmebereal.wav",
+"size": 8060972,
+"sha256": "283a2de2465434587fe3e8d4486074021667746cc2fbe2e71da6c6b2616a1de8"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0782_lifeafteryou.wav",
+"size": 9027628,
+"sha256": "d48ab45370094fe6ef199822e0ced18c85da9d4a62a7aef8b8cc0d326c8af3fb"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0783_lighton.wav",
+"size": 10035244,
+"sha256": "a58e5816e87665383ab2589b3caa33f788fd864d92af2c4e90fdc3657e33f7de"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0786_livelikeweredying.wav",
+"size": 9207852,
+"sha256": "bde6b11aaac9d7f8a8c1e478b4a3729b741c39b907ae82f2004bf6d93933dc80"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0787_liveyourlife.wav",
+"size": 12769324,
+"sha256": "4dda49371df0e86e0b1a60de642dae9d23cc7f1c4a05f5b22a428f46a68f308c"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0793_lovegame.wav",
+"size": 9498668,
+"sha256": "eb3107683d05920e4c4cf560e78eda93908342dd315b440bd02e1ab1dbd362cd"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0794_lovegamedave.wav",
+"size": 9175084,
+"sha256": "a3e42f3ce2de1724bb1c65518b661d52b8f3ceafe24725eadb12720d7c01723c"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0797_loveisgone.wav",
+"size": 15695916,
+"sha256": "d70c84dcbee7b30fa0f78f0f87634940a8600dc423dbe81d9546f3095554e467"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0798_lovelikethis.wav",
+"size": 9734188,
+"sha256": "f3edceb399e577547218760066e5fb4c2b9a8ab814acfa12b671962f57168288"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0799_lovesexmagic.wav",
+"size": 9670700,
+"sha256": "1c326c8c7b552babb4f87612a90f106d12b1b47a9b1d06bcb6142719c51510e3"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0800_lovesexmagicjason.wav",
+"size": 8828972,
+"sha256": "07c1c37775acbd84e0938b9c7a4b555265307d536c18498ce6139214350c0445"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0807_makemebetter.wav",
+"size": 11196460,
+"sha256": "505fbf4d8dd9399fc7c01fa2ab28ef1de3c9006273d92fa5cd7bf03addb4b0ea"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0811_miami2ibiza.wav",
+"size": 11118636,
+"sha256": "f562976f2ef04332900cadcb36614b170185b60189e325026e51d83c33861178"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0824_mylifewouldsuckwithoutyous.wav",
+"size": 9531436,
+"sha256": "1baa64e9fcdf5c5b933fecc99be5582759049241f51461ec0cb6ee0e2c53f9ce"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0827_needyounow.wav",
+"size": 10242092,
+"sha256": "7b223c8e4e9f2c18f549b2a96e7ebb9632281468d0dd11642f1d96fd49ca3d62"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0829_nevertoolate.wav",
+"size": 9146412,
+"sha256": "8f8f7ff46ac57e8bb7b87bfef62efa757a69cd97e08c109d6f93069830f15422"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0833_northshore.wav",
+"size": 5478444,
+"sha256": "d2204c27ea3070bbee3f5e25d69594f791cc163b378992fce77cd77a408c73b3"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0835_notetogod.wav",
+"size": 10582060,
+"sha256": "db1b75520b7a706b61a57e1610366b3b598923e3b0eb16a89666d58d04deba30"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0838_nowimallmessedup.wav",
+"size": 10938412,
+"sha256": "dce4f31a5e570392f14b9dfdd8bd3bffbfbdeb5db4a354247e1127b23c9ca7c6"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0851_openurmind.wav",
+"size": 9711660,
+"sha256": "f7423835f4681967daa3d7d3a9ed2bf53860c3dbb0c8da16827abd16d2b65f7b"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0853_outonthetown.wav",
+"size": 11534380,
+"sha256": "90eda7fdeafc400b0d361e7f114eb281c74ea6c042929995e3629be96d47e9d0"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0858_peoplearepeople.wav",
+"size": 9275436,
+"sha256": "698164dd6296da67b1af93949e1b8ba2ab84c87bac8366c57e8b8ac8c38e9968"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0860_pieceofme.wav",
+"size": 9287724,
+"sha256": "c10609d5785861e61519b9653bf4750e8ba0f975cf4b935d674de3cd246aee23"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0864_pleasedontleavememain.wav",
+"size": 10125356,
+"sha256": "46ec5ee00e3405c12af23330be06f31c2bcd71b1012101e5f51dbdb8ef867c80"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0866_pokerfacedave.wav",
+"size": 19355692,
+"sha256": "f9508a20cdfe83ed2166ce0c6860dbcd5e1c85231e122e23bd90c8af69d7af19"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0873_readyornot.wav",
+"size": 8867884,
+"sha256": "c453274e783e7e68e05745d9dd5f092440303c36c2f3130d9a51e01d16193e06"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0886_rudeboy.wav",
+"size": 9801772,
+"sha256": "3c94f8fe2c22754beec67c7a81104c379a147e05ce7dba3d0dbc54ad4307ea32"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0891_savetheworld.wav",
+"size": 9019436,
+"sha256": "96a6acd48dbc3d17fa0fe974bddacac46c42eac27d630b1260cb68bb33693534"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0898_sexyback.wav",
+"size": 10623020,
+"sha256": "5850d1b2c88eab9c1ef4d0b696d4604b3bf4a1a25204e650e3e6c598e0404a5f"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0899_sexycani.wav",
+"size": 9041964,
+"sha256": "ff3256039ddc20087d809990f634226157840ee9198f3bf7dfb37e17dbf865a6"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0904_shewolf.wav",
+"size": 8204332,
+"sha256": "78d53cdcee7994401fa16c4964ea96c00e96462d391a1a98b5b564644e1be6f2"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0910_solo.wav",
+"size": 8835116,
+"sha256": "d5e944b8405cab820cd8a1b9c137a002e74d04ae1fef427041da3fdd9ff47934"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0911_someday.wav",
+"size": 7839788,
+"sha256": "22a8ea9d959f50c10a8ba1d4acafcc957c5981f1bb8914fdd5777d7e2847774a"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0913_somuchlove.wav",
+"size": 14559276,
+"sha256": "1625c5d8f061b35b93570e16605c5a46ee897eb1867d30f2e82c281bcf661b36"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0916_sowhat.wav",
+"size": 9429036,
+"sha256": "d78bf5097493eb40d55061aa539e47407b16d6fcc459319b1e21841713368cae"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0922_suffocate.wav",
+"size": 9461804,
+"sha256": "1484cadf7ea364363ee7cb713498e17e217415dbd7fb8f62ac0ad4ea59863d74"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0923_sunandmoon.wav",
+"size": 16709676,
+"sha256": "0656ed6911687ea307909e144296760ad4b07575d8fedee87137978cc1c22c43"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0928_takeabow.wav",
+"size": 16941100,
+"sha256": "8ccb514a9b5349405c7c00759e870dc46f73225ae78af271e24909323a97cc56"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0930_takeyourtime.wav",
+"size": 10098732,
+"sha256": "e0d02b7b6bbe5b11bfa56cfb4dfed48b7080e66fc5bf332b39208f4a430b8a9b"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0931_takeyouthere.wav",
+"size": 10428460,
+"sha256": "3598b2f97abf7f54c4ff8dc08d86308fbe026b3cad531d818a0439eaf61e8436"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0932_tattoo.wav",
+"size": 10188844,
+"sha256": "c9e96498e5ab01c36e2d2804ae4d58116e89f6b6ddafa5118122fdd5f4aebb03"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0934_teenagedreamkaskade.wav",
+"size": 13254700,
+"sha256": "915d312e9709460fde267b22047fa90022a8b30c0fd1530a83c19bb3a701c39b"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0939_thecure.wav",
+"size": 8917036,
+"sha256": "71698b3210f87c3f48247b479948d4566b5fc756440bec78998092ac1d4d11ca"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0940_thehousethatbuiltme.wav",
+"size": 10860588,
+"sha256": "9fc7d3071cc180b4c0715d5efe5d3c3c85fe5fa942dd34b3fcbcd9c0a2496c68"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0941_theocean.wav",
+"size": 8222764,
+"sha256": "089def95de58097efaffd103f7ee07a7d1308040e6c1ee76b0f1a3ddda67e688"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0945_thewayiareradio.wav",
+"size": 8652844,
+"sha256": "ce12f6cd483219cc93938a28e18f1821eaf2854d615d898887f33615ed29175a"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0959_turnthisclubaround.wav",
+"size": 11913260,
+"sha256": "10df2d425901010724ca7037e39a7ca1303943bb1ac4e13305be36964848c3cf"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0961_unfaithfulfemme.wav",
+"size": 9400364,
+"sha256": "fe457416b7262386a43c05d2d757ce16863f69ee624091dc9b34afc27e98a458"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0965_wakingupinvegascalvin.wav",
+"size": 11972652,
+"sha256": "3d44d0e9d8a8fdf5b94d3f292704f79660c81246b30e0c66e3003e8b29c7bbfb"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0974_whateveryoulike.wav",
+"size": 9699372,
+"sha256": "66d4ca5fad1db315ba390671728a7a2d9092599050b72edc30f604ec66a742f6"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0977_wheelsnow.wav",
+"size": 9672748,
+"sha256": "df171aa9415ada6e4372cec523a9bff91009cfad9a3cee5329c9a82c54ecef35"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0979_whenlovetakesover.wav",
+"size": 8149036,
+"sha256": "b3eea4286f79be254d7593dbb1c62c9ac19c356b675a918c9e78eef17e0c566e"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_0981_whenyouregone.wav",
+"size": 10493996,
+"sha256": "e486cb7d7240a7073e3356e77f28581526100b5187af47d6d49436b8b3c85f5f"
+},
+{
+"path": "data/audios/HarmonixSet/BHX_1000_yourloveismydrug.wav",
+"size": 8198188,
+"sha256": "97b70dceb30d0601d50ddd64d0f6fc6a4c9a985d7e4b565e61330ae9fb76ee3a"
+}
+]
+}

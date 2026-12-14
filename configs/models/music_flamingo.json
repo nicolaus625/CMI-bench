@@ -1,0 +1,84 @@
+{
+"repo": "nvidia/music-flamingo-2601-hf",
+"revision": "6b5be086d52f65a1e204cb0faf70bf54e2741ecd",
+"files": [
+{
+"path": ".gitattributes",
+"size": 1680,
+"sha256": null,
+"git_oid": "37acf0ecde46ba5b8e899eaf8fabb50953de9bcd"
+},
+{
+"path": "README.md",
+"size": 19160,
+"sha256": null,
+"git_oid": "e94a6b2d7142f7259e28c50616066c78f07d2a99"
+},
+{
+"path": "chat_template.jinja",
+"size": 1054,
+"sha256": null,
+"git_oid": "b3197984c7d15b5edecaf211d90e4c946d9b9c82"
+},
+{
+"path": "config.json",
+"size": 2388,
+"sha256": null,
+"git_oid": "9a024b2924f289ec5be10c5e130363786b588ba6"
+},
+{
+"path": "generation_config.json",
+"size": 147,
+"sha256": null,
+"git_oid": "690b1bff951f4059021183a65219fa4e50bf89b0"
+},
+{
+"path": "model.safetensors",
+"size": 16534531504,
+"sha256": "4da26452d3978503fb064023a69f7867a1f235a2a5a89d3d9146ebf2e04eb15b",
+"git_oid": "16c28374a6be3a41d0cb33ab722f31bb0ad6616b"
+},
+{
+"path": "processor_config.json",
+"size": 544,
+"sha256": null,
+"git_oid": "e2ddfd5f417ee11ba5f67d7c4595697efdb32626"
+},
+{
+"path": "static/NVIDIA OneWay Noncommercial License_22Mar2022 (academic).docx",
+"size": 20697,
+"sha256": null,
+"git_oid": "5f20a22dc1a2fe5137c1230f26f69c3047440fb7"
+},
+{
+"path": "static/NVIDIA-OneWay-Noncommercial-License_22Mar2022-academic.docx",
+"size": 20697,
+"sha256": null,
+"git_oid": "5f20a22dc1a2fe5137c1230f26f69c3047440fb7"
+},
+{
+"path": "static/mf_logo.png",
+"size": 257403,
+"sha256": "f4c7f0f87287c2cfbfdf57abd09354b0f3e0b7175d72a3d75196ac7f476acb7b",
+"git_oid": "87f93f62d00c0515be6dad300df1e4f2436db8ad"
+},
+{
+"path": "static/mf_main.png",
+"size": 872602,
+"sha256": "85b1bbd1ca26b27e89af6cea3155f5b8eccce9b017469e12fa71db0cefa437e5",
+"git_oid": "0c843e2337cc241de8833dafe73b93169e161af8"
+},
+{
+"path": "tokenizer.json",
+"size": 11423197,
+"sha256": "a64cc913679c6eaf01ba137504e15a55d174d590944fe06f7b3899b2ae82de31",
+"git_oid": "53f54410ccf41dadac46a6937b07b784f69514d6"
+},
+{
+"path": "tokenizer_config.json",
+"size": 509,
+"sha256": null,
+"git_oid": "f2cb4414c41813bf4f7524f089795045c4cb4201"
+}
+]
+}

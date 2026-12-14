@@ -1,0 +1,117 @@
+[
+ {
+  "model": "audio_flamingo2",
+  "kind": "old",
+  "dir": "model/new_results/audio_flamingo2"
+ },
+ {
+  "model": "audio_flamingo3",
+  "kind": "old",
+  "dir": "model/new_results/audio_flamingo3"
+ },
+ {
+  "model": "audio_reasoner",
+  "kind": "old",
+  "dir": "model/new_results/audio_reasoner"
+ },
+ {
+  "model": "audsemthinker",
+  "kind": "old",
+  "dir": "model/new_results/audsemthinker"
+ },
+ {
+  "model": "baichuan_omni",
+  "kind": "old",
+  "dir": "model/new_results/baichuan_omni"
+ },
+ {
+  "model": "flamingo",
+  "kind": "old",
+  "dir": "model/new_results/flamingo"
+ },
+ {
+  "model": "gama",
+  "kind": "old",
+  "dir": "model/new_results/gama"
+ },
+ {
+  "model": "gama_it",
+  "kind": "old",
+  "dir": "model/new_results/gama_it"
+ },
+ {
+  "model": "gpt_audio",
+  "kind": "old",
+  "dir": "model/new_results/gpt_audio"
+ },
+ {
+  "model": "ltu",
+  "kind": "old",
+  "dir": "model/new_results/ltu"
+ },
+ {
+  "model": "ltu_as",
+  "kind": "old",
+  "dir": "model/new_results/ltu_as"
+ },
+ {
+  "model": "mellow",
+  "kind": "old",
+  "dir": "model/new_results/mellow"
+ },
+ {
+  "model": "moss_audio_8b",
+  "kind": "old",
+  "dir": "model/new_results/moss_audio_8b"
+ },
+ {
+  "model": "mullama",
+  "kind": "old",
+  "dir": "model/new_results/mullama"
+ },
+ {
+  "model": "music_flamingo",
+  "kind": "old",
+  "dir": "model/new_results/music_flamingo"
+ },
+ {
+  "model": "musilingo",
+  "kind": "old",
+  "dir": "model/new_results/musilingo"
+ },
+ {
+  "model": "openomni",
+  "kind": "old",
+  "dir": "model/new_results/openomni"
+ },
+ {
+  "model": "pengi",
+  "kind": "old",
+  "dir": "model/new_results/pengi"
+ },
+ {
+  "model": "qwen",
+  "kind": "old",
+  "dir": "model/new_results/qwen"
+ },
+ {
+  "model": "qwen2",
+  "kind": "old",
+  "dir": "model/new_results/qwen2"
+ },
+ {
+  "model": "qwen2_5_omni",
+  "kind": "old",
+  "dir": "model/new_results/qwen2_5_omni"
+ },
+ {
+  "model": "qwen3_omni",
+  "kind": "old",
+  "dir": "model/new_results/qwen3_omni"
+ },
+ {
+  "model": "salmonn",
+  "kind": "old",
+  "dir": "model/new_results/salmonn"
+ }
+]

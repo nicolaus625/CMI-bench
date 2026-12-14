@@ -1,0 +1,78 @@
+{
+"repo": "FacebookAI/roberta-large",
+"revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+"files": [
+{
+"path": ".gitattributes",
+"size": 445,
+"sha256": null,
+"git_oid": "602b71f15d40ed68c5f96330e3f3175a76a32126"
+},
+{
+"path": "README.md",
+"size": 9295,
+"sha256": null,
+"git_oid": "788f1529102023f84e2b92fbee1d85c2a7f6b79a"
+},
+{
+"path": "config.json",
+"size": 482,
+"sha256": null,
+"git_oid": "b92478606f827116a06a51500cdf1fccb3b96af1"
+},
+{
+"path": "flax_model.msgpack",
+"size": 1421662309,
+"sha256": "267290826382ce535d85a7b59168134949f53f76a19604e3f2a2d1d0ec35f85e",
+"git_oid": "1c6c2840abc07ff32a48f0a8032fd6a7fd7c6266"
+},
+{
+"path": "merges.txt",
+"size": 456318,
+"sha256": null,
+"git_oid": "226b0752cac7789c48f0cb3ec53eda48b7be36cc"
+},
+{
+"path": "model.onnx",
+"size": 1628090491,
+"sha256": "cd19cb4d52d5c845eafa38e067cc321d73238346d29aed213b5517ad5df37da4",
+"git_oid": "3364dc79ed852fb12891b3a5a56e1ff2ab1ad1ff"
+},
+{
+"path": "model.safetensors",
+"size": 1421700479,
+"sha256": "047c85f0b96269cd62e6f732644f067004eebd95af5b5d35965ae2528f13bf38",
+"git_oid": "d40f09b5d7463669f0736e21b3e362041f1e1a7a"
+},
+{
+"path": "pytorch_model.bin",
+"size": 1425941629,
+"sha256": "36a10a8b694fadf9bf4f9049d14e257e88be45313ae02d882af9e60f39b8b2e8",
+"git_oid": "c6535ee9b9cb1a5c27ece70e6568bbc48893f18e"
+},
+{
+"path": "tf_model.h5",
+"size": 1634375628,
+"sha256": "e5a6c9c1643e3b55d0c99721b0c0d166ac88c2911ad96e1b6e4a9d569da1552f",
+"git_oid": "0d175261004f5ba0e62af290fde13d18de0eb8ed"
+},
+{
+"path": "tokenizer.json",
+"size": 1355863,
+"sha256": null,
+"git_oid": "ad0bcbeb288f0d1373d88e0762e66357f55b8311"
+},
+{
+"path": "tokenizer_config.json",
+"size": 25,
+"sha256": null,
+"git_oid": "34ddbd64a4cd3f2d9d8a9120d3662d0bf91baead"
+},
+{
+"path": "vocab.json",
+"size": 898823,
+"sha256": null,
+"git_oid": "5606f48548d99a9829d10a96cd364b816b02cd21"
+}
+]
+}

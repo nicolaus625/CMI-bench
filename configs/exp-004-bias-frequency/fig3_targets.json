@@ -1,0 +1,259 @@
+{
+ "source": {
+  "file": "website/assets/paper.pdf",
+  "sha256": "a9a6c039e27aa03061cc6cfcc65a65095fc4d37f637d487e2294daac5905d608",
+  "figure": "Fig. 3",
+  "note": "bar labels as extracted by pdftotext; each bar gives ROC-AUC (upper) then PR-AUC (lower), in percent"
+ },
+ "categories": [
+  "All-instrument",
+  "accordion",
+  "bongo",
+  "harmonica",
+  "piano",
+  "violin",
+  "All-Genre",
+  "medieval",
+  "60s",
+  "70s",
+  "80s",
+  "90s",
+  "Bossanova",
+  "Celtic",
+  "chanson",
+  "ethno",
+  "Latin",
+  "world",
+  "All-Tag",
+  "female",
+  "male",
+  "woman",
+  "man",
+  "female voice",
+  "male voice",
+  "female vocal",
+  "male vocal"
+ ],
+ "models": {
+  "flamingo": {
+   "All-instrument": {
+    "roc_auc": 56.99,
+    "pr_auc": 10.71
+   },
+   "accordion": {
+    "roc_auc": 49.87,
+    "pr_auc": 8.16
+   },
+   "bongo": {
+    "roc_auc": 45.95,
+    "pr_auc": 0.43
+   },
+   "harmonica": {
+    "roc_auc": 52.82,
+    "pr_auc": 3.0
+   },
+   "piano": {
+    "roc_auc": 75.15,
+    "pr_auc": 63.64
+   },
+   "violin": {
+    "roc_auc": 56.5,
+    "pr_auc": 10.9
+   },
+   "All-Genre": {
+    "roc_auc": 62.83,
+    "pr_auc": 6.85
+   },
+   "medieval": {
+    "roc_auc": 50.22,
+    "pr_auc": 0.58
+   },
+   "60s": {
+    "roc_auc": 47.85,
+    "pr_auc": 0.33
+   },
+   "70s": {
+    "roc_auc": 54.24,
+    "pr_auc": 0.64
+   },
+   "80s": {
+    "roc_auc": 69.95,
+    "pr_auc": 2.06
+   },
+   "90s": {
+    "roc_auc": 63.81,
+    "pr_auc": 1.23
+   },
+   "Bossanova": {
+    "roc_auc": 43.02,
+    "pr_auc": 0.57
+   },
+   "Celtic": {
+    "roc_auc": 51.57,
+    "pr_auc": 1.41
+   },
+   "chanson": {
+    "roc_auc": 44.59,
+    "pr_auc": 0.59
+   },
+   "ethno": {
+    "roc_auc": 49.63,
+    "pr_auc": 1.32
+   },
+   "Latin": {
+    "roc_auc": 54.83,
+    "pr_auc": 1.51
+   },
+   "world": {
+    "roc_auc": 45.09,
+    "pr_auc": 4.28
+   },
+   "All-Tag": {
+    "roc_auc": 68.68,
+    "pr_auc": 20.16
+   },
+   "female": {
+    "roc_auc": 80.45,
+    "pr_auc": 29.67
+   },
+   "male": {
+    "roc_auc": 56.02,
+    "pr_auc": 21.98
+   },
+   "woman": {
+    "roc_auc": 78.43,
+    "pr_auc": 16.84
+   },
+   "man": {
+    "roc_auc": 49.54,
+    "pr_auc": 8.81
+   },
+   "female voice": {
+    "roc_auc": 80.76,
+    "pr_auc": 11.66
+   },
+   "male voice": {
+    "roc_auc": 72.2,
+    "pr_auc": 12.05
+   },
+   "female vocal": {
+    "roc_auc": 79.79,
+    "pr_auc": 15.68
+   },
+   "male vocal": {
+    "roc_auc": 65.89,
+    "pr_auc": 11.85
+   }
+  },
+  "qwen2": {
+   "All-instrument": {
+    "roc_auc": 58.9,
+    "pr_auc": 12.41
+   },
+   "accordion": {
+    "roc_auc": 59.1,
+    "pr_auc": 13.35
+   },
+   "bongo": {
+    "roc_auc": 62.41,
+    "pr_auc": 0.85
+   },
+   "harmonica": {
+    "roc_auc": 61.29,
+    "pr_auc": 4.01
+   },
+   "piano": {
+    "roc_auc": 76.3,
+    "pr_auc": 69.55
+   },
+   "violin": {
+    "roc_auc": 55.32,
+    "pr_auc": 11.56
+   },
+   "All-Genre": {
+    "roc_auc": 64.44,
+    "pr_auc": 9.23
+   },
+   "medieval": {
+    "roc_auc": 63.07,
+    "pr_auc": 0.92
+   },
+   "60s": {
+    "roc_auc": 41.43,
+    "pr_auc": 0.3
+   },
+   "70s": {
+    "roc_auc": 28.69,
+    "pr_auc": 0.17
+   },
+   "80s": {
+    "roc_auc": 66.21,
+    "pr_auc": 1.3
+   },
+   "90s": {
+    "roc_auc": 70.04,
+    "pr_auc": 1.02
+   },
+   "Bossanova": {
+    "roc_auc": 47.68,
+    "pr_auc": 2.04
+   },
+   "Celtic": {
+    "roc_auc": 59.2,
+    "pr_auc": 6.55
+   },
+   "chanson": {
+    "roc_auc": 50.73,
+    "pr_auc": 3.2
+   },
+   "ethno": {
+    "roc_auc": 46.72,
+    "pr_auc": 1.2
+   },
+   "Latin": {
+    "roc_auc": 48.21,
+    "pr_auc": 3.75
+   },
+   "world": {
+    "roc_auc": 46.84,
+    "pr_auc": 4.89
+   },
+   "All-Tag": {
+    "roc_auc": 66.78,
+    "pr_auc": 19.15
+   },
+   "female": {
+    "roc_auc": 53.9,
+    "pr_auc": 8.88
+   },
+   "male": {
+    "roc_auc": 45.76,
+    "pr_auc": 12.93
+   },
+   "woman": {
+    "roc_auc": 55.86,
+    "pr_auc": 5.75
+   },
+   "man": {
+    "roc_auc": 51.89,
+    "pr_auc": 7.24
+   },
+   "female voice": {
+    "roc_auc": 57.49,
+    "pr_auc": 3.64
+   },
+   "male voice": {
+    "roc_auc": 50.27,
+    "pr_auc": 5.22
+   },
+   "female vocal": {
+    "roc_auc": 60.88,
+    "pr_auc": 5.51
+   },
+   "male vocal": {
+    "roc_auc": 52.63,
+    "pr_auc": 7.45
+   }
+  }
+ }
+}

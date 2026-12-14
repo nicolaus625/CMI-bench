@@ -1,0 +1,168 @@
+{
+"repo": "nvidia/audio-flamingo-3-hf",
+"revision": "7d4bae64ee29878af6504ae6f6bb3e40492838ad",
+"files": [
+{
+"path": ".gitattributes",
+"size": 1810,
+"sha256": null,
+"git_oid": "76e0c8e4a97d6563e93cb675e3fc697851a7a778"
+},
+{
+"path": "README.md",
+"size": 25758,
+"sha256": null,
+"git_oid": "d3b3d6df3836fee9ecbc76216c9a39b17faef02a"
+},
+{
+"path": "added_tokens.json",
+"size": 762,
+"sha256": null,
+"git_oid": "29f906f7ed315b4894aa7b504e998160b3ad94d7"
+},
+{
+"path": "chat_template.jinja",
+"size": 703,
+"sha256": null,
+"git_oid": "06cb9292a0bcfe8e4c15367cfcc8657aaa126bf1"
+},
+{
+"path": "config.json",
+"size": 2093,
+"sha256": null,
+"git_oid": "66fe88b870b18c4f5cb0e237256eb54511d39282"
+},
+{
+"path": "generation_config.json",
+"size": 145,
+"sha256": null,
+"git_oid": "6588792a958359d65472f5261e387890e7a0de90"
+},
+{
+"path": "merges.txt",
+"size": 1671853,
+"sha256": null,
+"git_oid": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+},
+{
+"path": "model-00001-of-00004.safetensors",
+"size": 4886285784,
+"sha256": "df42e51f121d243a7bbfb253ba2d388046b6b9abb33b7770c789d431c04d21bf",
+"git_oid": "6bc0f8a358c0d013f04e8ba0ec2a14e2ef10277e"
+},
+{
+"path": "model-00002-of-00004.safetensors",
+"size": 4991497784,
+"sha256": "36f6299c1e3137d431cf61044537c4dda0627d7092a5a44b5ce72eca4dcc56da",
+"git_oid": "40aba15217607bcf6263dae8c1396134d4c8a858"
+},
+{
+"path": "model-00003-of-00004.safetensors",
+"size": 4932752872,
+"sha256": "1e0c90ec3232d5a54c8722b19487fa2a117463fcd662ff6e93bab9970d0fe2f7",
+"git_oid": "43f1cec8e161589a98f1fabe5c058ddd83e22319"
+},
+{
+"path": "model-00004-of-00004.safetensors",
+"size": 1723994720,
+"sha256": "4050632946b7c60cf2855d9d7628589639bd06bc2d5d45a58988fe97c7d98af2",
+"git_oid": "20218569b7c129c80d23fcaa1c3b9234cee1ac30"
+},
+{
+"path": "model.safetensors",
+"size": 16534531504,
+"sha256": "74e31be176c4691982818c10f958f9a183df88da2bad65625fa25d30c6fd5e79",
+"git_oid": "270b7e0646d68535a41ff2d38cfd79318068673d"
+},
+{
+"path": "model.safetensors.index.json",
+"size": 74525,
+"sha256": null,
+"git_oid": "c359bb45de916533bbada27f1fa137c3dbfbe6d9"
+},
+{
+"path": "processor_config.json",
+"size": 494,
+"sha256": null,
+"git_oid": "2565cf3a128d8347e8fa1fe114926283a5077b21"
+},
+{
+"path": "special_tokens_map.json",
+"size": 743,
+"sha256": null,
+"git_oid": "eb52cb3ee5e3d66214ace745c9b1cf8d51d5d350"
+},
+{
+"path": "static/NVIDIA_OneWay_Noncommercial_License.docx",
+"size": 20620,
+"sha256": null,
+"git_oid": "01a9df3489ed1c460bf9e0ae817a41f42e0b0f70"
+},
+{
+"path": "static/af3_main_diagram-1.png",
+"size": 229099,
+"sha256": "3908e928f7df50f1860d05d4e31343c44d46550c46bfaff4bb2cf93cea48fd14",
+"git_oid": "0cf0f8dc986b77cd4b220514cba07d0e85307ac3"
+},
+{
+"path": "static/af3_radial-1.png",
+"size": 144906,
+"sha256": "5c4f1ede2dd47b45c40996a2827cb34312662f81d92c85d71eec596f9f06631e",
+"git_oid": "c7bc3da1afaee9d2363df33b66feae1228023a1c"
+},
+{
+"path": "static/af3_sota.png",
+"size": 266220,
+"sha256": "1dce527eb4625a47f2819388a0d9d05978a3d9287b839c85a41058e3b0c1208f",
+"git_oid": "29d68ae403c1cf116cec34fb1f6405110d14e778"
+},
+{
+"path": "static/logo-no-bg.png",
+"size": 464155,
+"sha256": "b4868114d109a9939114016c32691405f6d8dfdcdccb29dfce63e52f0b6e9540",
+"git_oid": "d18ebe4ce6f29f446fdded83c88502186cdff347"
+},
+{
+"path": "think/adapter_config.json",
+"size": 4147,
+"sha256": null,
+"git_oid": "82f836b7ecf37b5b7d8d2aca0f4c714675888009"
+},
+{
+"path": "think/adapter_model.safetensors",
+"size": 323020408,
+"sha256": "d680dd51b647dad0dd0c1b48399274b4936f5a926f0010fd702b1e00a959fff4",
+"git_oid": "3a1f483c31628d156b512e580fd9b752137368d0"
+},
+{
+"path": "think/config.json",
+"size": 10485,
+"sha256": null,
+"git_oid": "224505561a6135d151e5b37c744b27b520bac6af"
+},
+{
+"path": "think/non_lora_trainables.bin",
+"size": 1087186621,
+"sha256": "e858f7cc439285d42948737e413fceac35fd0eea0a050195337bc8593c0b2736",
+"git_oid": "092ac6f1a44a9dd6f208c6e85f9cd444489a331b"
+},
+{
+"path": "tokenizer.json",
+"size": 11423182,
+"sha256": "1f14d54ac619b8d778bec7ddcc5d247a2148ffd16d1ee43a07d2d350bb4bec72",
+"git_oid": "44358d641806cd1dc907d4a84a584beacbb2382b"
+},
+{
+"path": "tokenizer_config.json",
+"size": 789,
+"sha256": null,
+"git_oid": "ab0be6beb4f915078621101bc525feaa78fa3b49"
+},
+{
+"path": "vocab.json",
+"size": 2776833,
+"sha256": null,
+"git_oid": "4783fe10ac3adce15ac8f358ef5462739852c569"
+}
+]
+}

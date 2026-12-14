@@ -1,0 +1,75 @@
+# exp-003 prompt arms (verbatim). The code (src/cmi_exp/prompts.py) reads this file; the plan defers to it.
+# Version 2 (2026-12-10, after review round 1): item seed from path, start, end (the uuid field, empty in every test record, is kept
+# in the key string); EMO descriptions distinct and anchors one per third of the scale; beat examples list every beat of a 30 s
+# clip (30-90 beats, no trailing ",..."); P2a added.
+# Version 3 (2026-12-10, after review round 2): MF's P2a/P2 layout is "<sound>\n{text}" (the AF-3 training loader moves
+# <sound> to the front, below); Qwen2.5-Omni's P2 is its cookbook's task-role system prompt (below), no longer the speech-output
+# persona; P1 examples are checked at run time against the frozen manifest p1_examples.jsonl (its SHA-256 below). The examples
+# themselves are unchanged from version 2.
+# P0  = the record's own `instruction` (benchmark-fixed), in each model's repo-default wrapper.
+# P1  = P0 (trailing newlines stripped) + "\n\n" + three example lines; examples drawn per item with
+#       random.Random(int(sha256(f"{seed}|{task}|{audio_path}|{audio_start}|{audio_end}|{uuid}").hexdigest()[:16], 16))
+#       (the test records' uuids are all empty; path, start and end are unique within each of the four tasks), so every
+#       model gets the same examples for the same item.
+# P2a = the model's native wrapper (system prompt, audio position) with the P0 text; run only where P2 also changes the
+#       wording (AF3 and MF on GTZAN and GS_key), elsewhere P2a and P2 are the same prompt.
+# P2  = the native wrapper + the native wording where the model's own training data or documentation has one; the P0
+#       constraint text (candidate list, output format) is kept verbatim.
+seed: "20261210"
+n_examples: 3
+p1_manifest: p1_examples.jsonl          # one line per test row of the four tasks: examples and the SHA-256 of the block
+p1_manifest_sha256: c74827caba001c91e193337ba382469e4bccc06fa9cc680795f4687b458b3879
+tasks:
+  GTZAN:
+    file: data/GTZAN/CMI_GTZAN.jsonl
+    p0_question: "You are given an audio clip of a music piece. Identify the genre by selecting exactly one option from the following list: \n"
+    p0_constraint: "Genres: blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock.\nReturn only the name of the predicted genre. No explanation.\n"
+    labels: [blues, classical, country, disco, hip-hop, jazz, metal, pop, reggae, rock]
+    p1_example: "Example {i}, when the genre is {label}: {label}"
+    native_bridge: " Select exactly one option from the following list:\n"
+  EMO_arousal:
+    file: data/EMO/CMI_EMO_arousal.jsonl
+    labels: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+    p1_strata: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]   # one example value from each third of the scale, in random order
+    p1_example: "Example {i}, when the music is {desc}: {label}"
+    p1_desc: {1: "very calm and soothing", 2: "calm and gentle", 3: "relaxed", 4: "fairly calm",
+              5: "neither calm nor energetic", 6: "fairly energetic", 7: "lively and stimulating",
+              8: "intense and energetic", 9: "very intense and energetic"}
+  GS_key:
+    file: data/GS-key/CMI_GS_key.jsonl
+    p0_question: "You are given an audio clip of a music piece.\nEstimate the musical key of the audio by selecting exactly one key from the following list:\n\n"
+    p0_constraint: "C major, Db major, D major, Eb major, E major, F major, Gb major, G major, Ab major, A major, Bb major, B major,\nC minor, Db minor, D minor, Eb minor, E minor, F minor, Gb minor, G minor, Ab minor, A minor, Bb minor, B minor.\n\nReturn only the name of the predicted key. No explanation.\n"
+    labels: [C major, Db major, D major, Eb major, E major, F major, Gb major, G major, Ab major, A major, Bb major, B major,
+             C minor, Db minor, D minor, Eb minor, E minor, F minor, Gb minor, G minor, Ab minor, A minor, Bb minor, B minor]
+    p1_example: "Example {i}, when the key is {label}: {label}"
+    native_bridge: " Select exactly one key from the following list:\n\n"
+  gtzan_beat:
+    file: data/Beat-Transformer/CMI_gtzan_beat.jsonl
+    p1_example: "Example {i}, a 30-second track whose beats are {ibi:.2f} s apart starting at {t0:.2f} s: {beats}"
+    p1_beats: {bpm_min: 60, bpm_max: 180, t0_min: 0.0, t0_max: 0.5, clip_seconds: 30.0, fmt: "{:.2f}s", sep: ","}
+models:
+  qwen3_omni:   # Qwen3-Omni README "Setting for Evaluation": no system prompt; text after the multimodal data
+    p0: {system: "You are a helpful assistant.", order: audio_first}
+    p2: {system: null, order: audio_first, questions: {}}
+  qwen2_5_omni: # QwenLM/Qwen2.5-Omni@d8a31ca5 cookbooks/universal_audio_understanding.ipynb, its text-output audio tasks: a task-role
+                # system prompt ("You are a speech recognition model.", "You are a vocal sound classification model.", ...),
+                # audio then text in the user turn. Ours follow that pattern with the paper's Table I task names. (The README's
+                # "You are Qwen, a virtual human ..." prompt is the one speech output requires; this study reads text only.)
+    p0: {system: "You are a helpful assistant.", order: audio_first}
+    p2: {order: audio_first, questions: {},
+         system_by_task: {GTZAN: "You are a music genre classification model.",
+                          EMO_arousal: "You are a music emotion regression model.",
+                          GS_key: "You are a music key detection model.",
+                          gtzan_beat: "You are a music beat tracking model."}}
+  audio_flamingo3: # NVIDIA/audio-flamingo@1337fb9d (branch audio_flamingo_3) llava/data/dataset.py L335-340: the single-turn
+                   # training loader strips <sound> from wherever the JSON has it and prepends "<sound>" * windows + "\n"; the
+                   # HF chat template renders "<sound>{text}" (= P0)
+    p0: {system: template_default, user: "<sound>{text}"}
+    p2: {system: template_default, user: "<sound>\n{text}",
+         questions: {GTZAN: "What genre does this song belong to?", GS_key: "What is the key of the song?"}}
+  music_flamingo: # built on the AF-3 code (its own training code is not public: the music_flamingo branch holds no loader), so
+                  # the same training layout "<sound>\n{text}"; the 2601-hf chat template renders "<sound>{text}" (= P0);
+                  # questions from nvidia/MF-Skills@cbc4b4ac mfskills/qa/qa.json; system = template default (MF official)
+    p0: {system: template_default, user: "<sound>{text}"}
+    p2: {system: template_default, user: "<sound>\n{text}",
+         questions: {GTZAN: "What is the primary genre of this track?", GS_key: "What is the key of the track?"}}
