@@ -611,7 +611,8 @@ def beat_tracking(result_list, task="beat_tracking"):
         # one unparseable token (e.g. "[0.5", "1.0]" or a trailing "9.71s.") used to
         # zero the whole item (from PR #2)
         for i in re.split(r"[,;\s\[\]()]+", str(beats)):
-            match = re.fullmatch(r"(?:(\d+):)?(\d+(?:\.\d+)?)(?:s+|sec|secs|seconds)?\.?", i.strip())
+            # models sometimes quote each time (`0.31", '0.31s') after the backticked format
+            match = re.fullmatch(r"(?:(\d+):)?(\d+(?:\.\d+)?)(?:s+|sec|secs|seconds)?\.?", i.strip().strip("`'\""))
             if match:
                 tmp.append(int(match.group(1) or 0) * 60 + float(match.group(2)))
         tmp.sort()

@@ -23,3 +23,14 @@ Some sample counts differ between model groups because of skipped samples:
 - A sample with a fatal CUDA error is skipped and listed in `model/results/<model>/*.fatal.json`.
 
 Generation cap on the rerun tasks: `CMI_MAX_NEW_TOKENS=2048` (Audio Flamingo 1: 1024).
+
+## Scores
+
+`CMI_new_instruction.xlsx` / `new_instruction_compare.csv` compare each revised task's main metric with the
+current instructions ("新") and with the original instructions ("旧"). Both are scored with the same `evaluate.py`.
+Accuracy is shown as a percentage.
+
+Old beat scores mostly came from copying the instruction's example (a regular ~0.5 s grid). The new beat
+scores are lower and reflect actual beat tracking.
+
+MedleyDB frame accuracy counts silent frames, so an all-silence answer scores about 35%.
