@@ -1,5 +1,6 @@
 import argparse
 import json
+from collections import Counter
 import os
 from pathlib import Path
 
@@ -243,7 +244,9 @@ def infer_dataset(
         sample_seed=sample_seed,
     )
     results = _load_existing_results(output_path, overwrite=overwrite)
-    completed = {_result_key(result) for result in results}
+    # Count, not a set: SDD repeats the same (empty uuid, audio, span) once per reference
+    # caption, and a set skipped every repeat after the first (706 of 1106 rows run).
+    completed = Counter(_result_key(result) for result in results)
     skipped_multi_audio = 0
     skipped_failed_audio = 0
     skipped_long_audio = 0
@@ -261,7 +264,8 @@ def infer_dataset(
         try:
             source_audio = resolve_audio_path(source_audio)
             record_key = _record_key(record, source_audio)
-            if record_key in completed:
+            if completed[record_key] > 0:
+                completed[record_key] -= 1
                 skipped_existing += 1
                 continue
             if _is_too_long_audio(audio_start, audio_end, max_audio_seconds):
@@ -304,7 +308,6 @@ def infer_dataset(
                 "other": "",
             }
         )
-        completed.add(record_key)
         since_checkpoint += 1
         if checkpoint_every > 0 and since_checkpoint >= checkpoint_every:
             _write_results_atomic(output_path, results)

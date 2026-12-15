@@ -112,14 +112,24 @@ def clipped_audio_file(
             os.remove(temp_path)
 
 
+_SPECIAL_TAG = re.compile(
+    r"<\|[^<>|]*\|>"
+    r"|</?(?:s|unk|pad|bos|eos|think|response|planning|caption|reasoning|summary|conclusion|answer)>",
+    re.IGNORECASE,
+)
+
+
 def normalize_generation_text(text: str) -> str:
     text = text.strip()
     if "<RESPONSE>" in text:
         match = re.search(r"<RESPONSE>\s*(.*?)\s*(?:</RESPONSE>|$)", text, flags=re.DOTALL)
         if match:
             text = match.group(1).strip()
-    text = re.sub(r"<THINK>.*?</THINK>", "", text, flags=re.DOTALL)
-    text = re.sub(r"<[^>]+>", "", text)
+    text = re.sub(r"<THINK>.*?</THINK>", "", text, flags=re.DOTALL | re.IGNORECASE)
+    # Remove only special tokens and reasoning tags. A blanket <...> strip also deleted
+    # answers written in the instruction's own placeholder format ("<0.52>s",
+    # "<time_1>s", "('<start_1>', ...)"), leaving "s, s, s" for the beat tasks.
+    text = _SPECIAL_TAG.sub("", text)
     return text.strip()
 
 

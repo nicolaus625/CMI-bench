@@ -477,6 +477,14 @@ def multi_label_bert(result_list, answer_list, task="emotion", embed="bge"):
         )
         embeddings = torch.from_numpy(model.encode(answer_list))
     elif embed == "gte":
+        import transformers
+        # gte-Qwen2's remote code loads under transformers 5 but its embeddings are wrong
+        # (near-chance ROC-AUC); refuse rather than print plausible-looking scores.
+        if int(transformers.__version__.split(".")[0]) >= 5 and not os.environ.get("CMI_ALLOW_GTE_TF5"):
+            raise RuntimeError(
+                f"GTE scoring needs transformers<5 (found {transformers.__version__}); "
+                "use the cmi-eval-legacy env (transformers 4.44). Set CMI_ALLOW_GTE_TF5=1 to override."
+            )
         apply_gte_compat_patches()
         from sentence_transformers import SentenceTransformer
 
@@ -611,8 +619,8 @@ def beat_tracking(result_list, task="beat_tracking"):
         # one unparseable token (e.g. "[0.5", "1.0]" or a trailing "9.71s.") used to
         # zero the whole item (from PR #2)
         for i in re.split(r"[,;\s\[\]()]+", str(beats)):
-            # models sometimes quote each time (`0.31", '0.31s') after the backticked format
-            match = re.fullmatch(r"(?:(\d+):)?(\d+(?:\.\d+)?)(?:s+|sec|secs|seconds)?\.?", i.strip().strip("`'\""))
+            # models sometimes quote each time (`0.31", '0.31s', <0.31>s) after the backticked format
+            match = re.fullmatch(r"(?:(\d+):)?(\d+(?:\.\d+)?)(?:s+|sec|secs|seconds)?\.?", re.sub(r"[`'\"<>]", "", i.strip()))
             if match:
                 tmp.append(int(match.group(1) or 0) * 60 + float(match.group(2)))
         tmp.sort()
