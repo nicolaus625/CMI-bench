@@ -849,6 +849,11 @@ def melody_evaluation(result_list):
             # next one (MIDI 0 = silence). Expand it as a step function onto the
             # reference time grid, so mir_eval does not glide linearly between notes.
             # Frames before the first predicted tuple count as silence.
+            # Round both grids to the label precision (4 dp): subtracting the clip
+            # offset leaves float jitter (0.1163 -> 0.11629999...), which would
+            # otherwise apply every change point one frame late.
+            response_time = np.round(response_time, 4)
+            correct_time = np.round(correct_time, 4)
             idx = np.searchsorted(response_time, correct_time, side="right") - 1
             step_freq = np.where(idx >= 0, response_freq[np.clip(idx, 0, None)], 0.0)
             overall_accuracy.append(

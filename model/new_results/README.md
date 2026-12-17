@@ -7,8 +7,11 @@ Nine tasks changed instructions in PR #3, so models were rerun on them:
 NSynth instrument and pitch, MedleyDB, Guzheng_Tech, GTZAN and Ballroom beat/downbeat, and Lyra place.
 The other tasks did not change, so their outputs are the existing runs.
 
-Only complete runs are included. Still running:
-- audio_reasoner: MTT, gtzan_beat, gtzan_downbeat, ballroom_downbeat
+Only complete runs are included. Beat/downbeat, Guzheng_Tech and MedleyDB were rerun for every model after a fix to the
+output cleaner (it used to strip `<...>` spans, deleting answers that copied the `<time_1>` placeholders), and SDD was
+completed to all 1106 reference rows. Still running:
+- qwen2_5_omni, audio_flamingo3, audsemthinker, moss_audio_8b, mellow: the beat/downbeat tasks not listed in their folder, Guzheng_Tech, MedleyDB, SDD
+- audio_reasoner: MTT, ballroom_beat, ballroom_downbeat, MedleyDB, SDD
 
 Not rerun on the changed tasks, so those tasks are left out for these models:
 - ltu / ltu_as: the weight links (Dropbox) are disabled.
