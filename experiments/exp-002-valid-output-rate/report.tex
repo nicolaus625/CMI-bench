@@ -1,0 +1,344 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  11pt,
+  a4paper,
+  landscape]{article}
+\usepackage{xcolor}
+\usepackage[margin=18mm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\usepackage{setspace}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+% Compiles with pdfLaTeX (Overleaf's default), XeLaTeX or LuaLaTeX.
+\ifPDFTeX
+  % Characters the utf8 input encoding does not map by default.
+  \DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+  \DeclareUnicodeCharacter{2265}{\ensuremath{\geq}}
+  \DeclareUnicodeCharacter{00D7}{\ensuremath{\times}}
+  \DeclareUnicodeCharacter{00B2}{\textsuperscript{2}}
+  \DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+  \DeclareUnicodeCharacter{2020}{\textdagger}
+  \DeclareUnicodeCharacter{03B3}{\ensuremath{\gamma}}
+  \DeclareUnicodeCharacter{0394}{\ensuremath{\Delta}}
+  \DeclareUnicodeCharacter{03BA}{\ensuremath{\kappa}}
+  \DeclareUnicodeCharacter{03C1}{\ensuremath{\rho}}
+\else
+  % XeLaTeX/LuaLaTeX: Latin Modern has no glyphs for these, so typeset them in math.
+  \catcode`≥=\active
+  \def≥{\ensuremath{\geq}}
+  \catcode`γ=\active
+  \defγ{\ensuremath{\gamma}}
+  \catcode`κ=\active
+  \defκ{\ensuremath{\kappa}}
+  \catcode`ρ=\active
+  \defρ{\ensuremath{\rho}}
+\fi
+\renewcommand{\arraystretch}{1.2}
+\definecolor{cmiCode}{HTML}{8A3B12}
+\let\cmiOldTexttt\texttt
+\renewcommand{\texttt}[1]{\textcolor{cmiCode}{\cmiOldTexttt{#1}}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\setstretch{1.2}
+\section{Valid-output rate report: format errors vs. music
+errors}\label{valid-output-rate-report-format-errors-vs-music-errors}
+
+Project: CMI-bench; experiment: exp-002-valid-output-rate; date: 14
+December 2026 (UTC)
+
+\subsection{1. Main findings}\label{1-main-findings}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{The main new models answer in the required format on almost
+  all non-time-series tasks.}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    The four main new models (Qwen3-Omni, Qwen2.5-Omni, Audio Flamingo
+    3, Music Flamingo) have valid rates above 0.94 on all four families:
+    closed-set, single-value, open-tag and free-text.
+  \item
+    Low scores on closed-set classification and single-value tasks come
+    mainly from wrong answers, i.e. music errors, so the official scores
+    can be read as music ability. The exceptions are AF3 on
+    ArabAndalusian\_nawba (valid rate 0.65) and mizan (0.88), and MF on
+    form (0.85).
+  \item
+    Open-tag and free-text tasks were not decomposed this way, and the
+    spot check shows that the valid rule is lenient on open tags, so no
+    such claim is made for them.
+  \end{itemize}
+\item
+  \textbf{Format errors are concentrated in time-series tasks and in
+  weak models.}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    The time-series family is only 0.60 for Qwen2.5-Omni and Music
+    Flamingo, 0.83 for AF3, and 0.999 for Qwen3-Omni.
+  \item
+    Qwen2.5-Omni gives normal seconds on no beat row at all. Invalid
+    rows arise because the instruction uses
+    \texttt{\textless{}time\_1\textgreater{}s} as a placeholder: the
+    model copies it and writes each time inside angle brackets, and the
+    repository's post-processing then deletes every
+    \texttt{\textless{}...\textgreater{}} fragment. The 550 rows judged
+    valid are all integer grids such as \texttt{000,025,050,…} and count
+    as valid only because the rule is too lenient. Its beat score
+    therefore cannot be read as beat-tracking ability.
+  \item
+    mellow, openomni, baichuan\_omni and audio\_flamingo2 make many
+    format errors. In the original outputs of the old models, pengi and
+    mullama have time-series valid rates below 0.03; gama\_it rerun with
+    the current instructions reaches only 0.014 (0.663 in the original
+    outputs). Cells with a format-error rate ≥ 50\% have too few valid
+    outputs for their scores to be interpretable, and the remaining
+    valid rows often have equally high music-error rates.
+  \end{itemize}
+\item
+  \textbf{Rule spot check}: closed-set matching and DSing refusals are
+  reliable; the valid rate for open tags is overstated (0.82--0.84); one
+  kind of attached remark makes the refusal rule misfire, almost
+  entirely on openomni's MTG\_emotion.
+\end{enumerate}
+
+\subsection{2. What was done}\label{2-what-was-done}
+
+\begin{itemize}
+\tightlist
+\item
+  Data:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    the original outputs of 11 old models in the repository (used for
+    Table V of the paper, 624,890 rows);
+  \item
+    Weixiong's current outputs (12 new models plus the old models rerun
+    with the new instructions, 1,255,347 rows);
+  \item
+    the 42,724 rows from exp-003.
+  \end{itemize}
+\item
+  Each row is first assigned to a category such as valid, refusal, no
+  answer, multiple answers or empty output (rules v3.1, frozen in
+  advance). Valid rows are then scored by the scorer and split into
+  music-correct and music-error.
+\item
+  Claude and Codex each implemented the same rules independently. Their
+  outputs agree row by row on all three input batches (κ = 1.0), so no
+  row needed adjudication.
+\item
+  Valid rates are averaged with equal weight over task families
+  (closed-set, single-value, open-tag, time-series, free-text).
+  Intervals use a joint cluster bootstrap (B = 2,000); paired
+  differences between new and old models use B = 10,000.
+\item
+  Semantic spot check: 300 rows stratified by rule category; Claude and
+  Codex each judged independently whether the rule was right.
+\end{itemize}
+
+\subsection{3. Main results}\label{3-main-results}
+
+\textbf{Valid rate by task family (excerpt)}
+
+\begin{longtable}[]{@{}llllll@{}}
+\toprule\noalign{}
+Model & Closed-set & Single-value & Open-tag & Time-series &
+Free-text \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Qwen3-Omni & 1.000 & 1.000 & 1.000 & 0.999 & 0.998 \\
+Qwen2.5-Omni & 0.999 & 0.994 & 1.000 & 0.605 & 0.999 \\
+Audio Flamingo 3 & 0.940 & 1.000 & 0.999 & 0.830 & 1.000 \\
+Music Flamingo & 0.981 & 1.000 & 0.999 & 0.601 & 1.000 \\
+moss\_audio\_8b & 1.000 & 1.000 & 0.999 & 0.986 & 0.994 \\
+audsemthinker & 0.999 & 0.999 & 1.000 & 0.954 & 1.000 \\
+baichuan\_omni & 0.799 & 0.510 & 0.915 & 0.259 & 0.839 \\
+mellow & 0.154 & 0.184 & 0.631 & 0.020 & 1.000 \\
+qwen2 (old model, current outputs) & 0.998 & 0.942 & 0.999 & 0.918 &
+0.988 \\
+gama\_it (old model, current outputs) & 0.869 & 0.658 & 0.996 & 0.014 &
+0.667 \\
+pengi (old model, original outputs kept) & 0.128 & 0.105 & 1.000 & 0.008
+& 1.000 \\
+\end{longtable}
+
+``Current outputs'' means the outputs in Weixiong's directory: the 13
+tasks whose instructions did not change are identical to the original
+outputs, and the 8 tasks whose instructions changed were rerun with the
+new instructions. All 23 models with intervals are in Table 1 of the
+results document in the same folder (in Chinese); the same table for the
+old models' original outputs is its Table 9.
+
+\textbf{The low scores of the main new models come from wrong answers}:
+on the four ArabAndalusian tasks, music errors account for 0.82--0.95 of
+rows, and on VocalSet\_tech for 0.73--0.80, with format errors
+essentially 0. The exceptions are MF on Guzheng\_Tech (all rows have no
+answer) and AF3 on MedleyDB (almost all rows have no answer); scores in
+these two cells cannot be used to compare ability.
+
+\textbf{Comparison with the old models} (the old side is the current
+outputs; pairs use only tasks both sides have, e.g. the closed-set
+family excludes ArabAndalusian and Lyra; differences are between two
+settings that were actually run): Qwen3-Omni is higher than every paired
+old model on the closed-set, single-value and time-series families (all
+paired intervals above 0). Qwen2.5-Omni and MF are lower than gama, qwen
+and qwen2 on the time-series family; with the original outputs as
+reference, the ranking changes (gama's original outputs reach only
+0.182). exp-003 shows that adding a format example raises the beat valid
+rate of both models to 1.000, so their problem can be fixed by the
+prompt.
+
+\textbf{Instruction fixes affect the old models in different
+directions}: gama improves greatly on MedleyDB and beat; gama\_it on
+beat, and gama and salmonn on Guzheng\_Tech, drop from close to 1.0 to
+0. Scores under the old and new instructions cannot be compared
+directly.
+
+\textbf{Semantic spot check} (the two reviewers give the same category
+on 293/300 rows):
+
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+Rule category & Share judged correct \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Closed-set valid & 0.97--1.00 \\
+DSing refusal & 1.00 \\
+Other refusals & 0.83--0.85 \\
+Open-tag valid & 0.82--0.84 \\
+No answer or multiple answers (exact category) & 0.55--0.57; about 0.85
+for ``valid vs. invalid'' only \\
+\end{longtable}
+
+\subsection{4. Recommendations}\label{4-recommendations}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Report valid rates next to Table V of the paper, and at least mark
+  cells with a format-error rate ≥ 50\%.
+\item
+  Change the \texttt{\textless{}time\_1\textgreater{}s} placeholder in
+  the beat instruction, or change the post-processing that deletes
+  \texttt{\textless{}...\textgreater{}}.
+\item
+  The scorer accepts lenient forms such as backticks, quotes and answers
+  parsed out of refusal text (e.g. MF writes beat times as
+  \texttt{\textasciigrave{}0.31"}, which the rules judge as no answer
+  but the scorer still scores). If the benchmark requires format
+  compliance, the scorer should match the instructions; if not, the
+  paper should state which variants are accepted.
+\item
+  Report scores under the old and new instructions separately.
+\item
+  Fix the resume deduplication in \texttt{model/infer.py}: it
+  deduplicates on (uuid, audio, start/end time), so 400 SDD rows and 2
+  DSing rows that are different test rows on the same clip are silently
+  dropped.
+\item
+  Next version of the rules: for beat, require most times to fall within
+  the clip duration; exclude attached remarks such as ``which are not
+  provided but''; treat ``not specified'' as a refusal; take only the
+  final answer for numeric questions. These changes were proposed after
+  seeing the spot check and are not applied retroactively to these
+  results.
+\end{enumerate}
+
+\subsection{5. Limitations}\label{5-limitations}
+
+\begin{itemize}
+\tightlist
+\item
+  The new outputs come from a single run by Weixiong, whose inference
+  engine and generation limit differ from the paper's original setting;
+  old-vs-new differences are differences between two run settings.
+\item
+  Coverage is incomplete for some new models (Lyra only has rows with
+  audio, long ArabAndalusian audio is skipped, duplicate SDD and DSing
+  clips are lost to deduplication, gpt\_audio is subsampled,
+  audio\_reasoner lacks 4 tasks); valid rates are computed over rows
+  that have outputs.
+\item
+  The planned score pairing on the common valid subset was not done.
+\item
+  The semantic spot check was done only by two language-model reviewers,
+  without a human reviewer.
+\end{itemize}
+
+This report was revised after the final review (Gemini). Detailed
+numbers and the interpretation are in the results and analysis documents
+in the same folder (in Chinese).
+
+\end{document}

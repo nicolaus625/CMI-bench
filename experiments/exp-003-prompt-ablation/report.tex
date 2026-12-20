@@ -1,0 +1,352 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  11pt,
+  a4paper,
+  landscape]{article}
+\usepackage{xcolor}
+\usepackage[margin=18mm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\usepackage{setspace}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+% Compiles with pdfLaTeX (Overleaf's default), XeLaTeX or LuaLaTeX.
+\ifPDFTeX
+  % Characters the utf8 input encoding does not map by default.
+  \DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+  \DeclareUnicodeCharacter{2265}{\ensuremath{\geq}}
+  \DeclareUnicodeCharacter{00D7}{\ensuremath{\times}}
+  \DeclareUnicodeCharacter{00B2}{\textsuperscript{2}}
+  \DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+  \DeclareUnicodeCharacter{2020}{\textdagger}
+  \DeclareUnicodeCharacter{03B3}{\ensuremath{\gamma}}
+  \DeclareUnicodeCharacter{0394}{\ensuremath{\Delta}}
+  \DeclareUnicodeCharacter{03BA}{\ensuremath{\kappa}}
+  \DeclareUnicodeCharacter{03C1}{\ensuremath{\rho}}
+\else
+  % XeLaTeX/LuaLaTeX: Latin Modern has no glyphs for these, so typeset them in math.
+  \catcode`≥=\active
+  \def≥{\ensuremath{\geq}}
+  \catcode`γ=\active
+  \defγ{\ensuremath{\gamma}}
+  \catcode`κ=\active
+  \defκ{\ensuremath{\kappa}}
+  \catcode`ρ=\active
+  \defρ{\ensuremath{\rho}}
+\fi
+\renewcommand{\arraystretch}{1.2}
+\definecolor{cmiCode}{HTML}{8A3B12}
+\let\cmiOldTexttt\texttt
+\renewcommand{\texttt}[1]{\textcolor{cmiCode}{\cmiOldTexttt{#1}}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\setstretch{1.2}
+\section{Prompt ablation report: effect of in-context examples and
+native templates on new
+models}\label{prompt-ablation-report-effect-of-in-context-examples-and-native-templates-on-new-models}
+
+Project: CMI-bench; experiment: exp-003-prompt-ablation; date: 14
+December 2026 (UTC)
+
+\subsection{1. Main findings}\label{1-main-findings}
+
+On 4 new models (Qwen3-Omni, Qwen2.5-Omni, Audio Flamingo 3, Music
+Flamingo) and 4 tasks (GTZAN genre, GS\_key key, EMO\_arousal emotion
+regression, gtzan\_beat beat tracking), we compared three prompts: the
+benchmark's original instruction (P0), the same with 3 labelled examples
+added (P1), and the model's native template (P2).
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Examples help beat tracking but pull answers towards the
+  examples.}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Beat F-measure improves substantively for Qwen3-Omni, Qwen2.5-Omni
+    and Music Flamingo (+0.070, +0.152, +0.085).
+  \item
+    At the same time, the predicted beat intervals of AF3, MF and Q3 all
+    move towards the intervals in the examples. This design cannot
+    separate how much of the gain is ``copying the example tempo''.
+  \item
+    On key detection, examples lower the scores of AF3, MF and Q25
+    (−0.073, −0.077, −0.038). The cause is anchoring: on rows whose gold
+    key is not among the examples, the share of AF3 answers that name a
+    key from the examples rises by a net 34.5 percentage points.
+  \end{itemize}
+\item
+  \textbf{Native templates have essentially no effect.} 20 of the 36
+  main comparisons are native template (P2, P2a) vs. P0, and none is an
+  ``improvement''. The benchmark's uniform wrapper does not visibly
+  underestimate these models.
+\item
+  \textbf{Recommendation}: benchmark instructions should state only the
+  format requirement, without labelled examples. If the beat task needs
+  a format example, use a placeholder unrelated to the audio (e.g.
+  ``0.50s, 1.00s, \ldots{}'').
+\item
+  \textbf{Two decisions for you} (see Section 6): whether to fix
+  Qwen2.5-Omni receiving only the first 30 s of EMO clips, and whether
+  to add a positive control with task tokens.
+\end{enumerate}
+
+\subsection{2. Design and execution}\label{2-design-and-execution}
+
+\begin{itemize}
+\tightlist
+\item
+  Each model × task × prompt arm uses all test rows (GTZAN 290, EMO 125,
+  GS\_key 2,406, gtzan\_beat 290) with a single greedy decode: 42,724
+  rows in total, about 20.3 GPU-hours. Qwen3-Omni runs on vLLM, the
+  others on transformers.
+\item
+  AF3 and MF have an extra P2a arm (native wrapper only, question
+  unchanged) to separate the effect of the wrapper from that of the
+  question wording.
+\item
+  Statistics: paired cluster bootstrap (B = 10,000). The main test
+  family has 36 comparisons with Holm correction. Labels follow rules
+  written in advance:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    ``improvement/decline'': the difference exceeds the substantive
+    threshold (0.02 for accuracy, F-measure and key score; 0.05 for R²);
+  \item
+    ``equivalent'': the difference lies within the threshold;
+  \item
+    otherwise ``different, below the substantive threshold'' or
+    ``insufficient evidence''.
+  \end{itemize}
+\item
+  Valid outputs were classified by two independent implementations
+  (Claude and Codex), which agree row by row.
+\end{itemize}
+
+\subsection{3. Main results}\label{3-main-results}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1047}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1521}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1347}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1521}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1521}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1521}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1521}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Model
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+GTZAN P1
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+GS\_key P1
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Beat P1
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+GTZAN P2
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+GS\_key P2
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Beat P2
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Qwen3-Omni & +0.000 insufficient & −0.002 equivalent & \textbf{+0.070
+improvement} & −0.010 insufficient & −0.001 equivalent & +0.010
+insufficient \\
+Qwen2.5-Omni & +0.034 insufficient & \textbf{−0.038 decline} &
+\textbf{+0.152 improvement} & +0.024 insufficient & +0.042 different† &
++0.021 different† \\
+AF3 & −0.086 different† & \textbf{−0.073 decline} & −0.009 insufficient
+& +0.007 equivalent & −0.009 insufficient & −0.006 equivalent \\
+MF & +0.021 insufficient & \textbf{−0.077 decline} & \textbf{+0.085
+improvement} & +0.014 insufficient & \textbf{−0.038 decline} & +0.002
+insufficient \\
+\end{longtable}
+
+(Differences are the arm minus P0. ``insufficient'' = insufficient
+evidence. † Different, below the substantive threshold. Qwen2.5-Omni's
+P2 changes only the system prompt, to a cookbook-style task role such as
+``You are a music key detection model.''. EMO\_arousal has only 125 rows
+and wide R² intervals: 7 of its 8 comparisons are insufficient evidence,
+and MF's P1 is ``different'' (+0.484); these are not expanded in the
+table.)
+
+\textbf{Anchoring} (P1 vs. P0, computed only on rows whose gold answer
+is not among the examples):
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0990}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3898}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1779}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Model
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+GS\_key: increase in answering a key from the examples
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+GTZAN: same
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Beat interval moving towards the examples (ρ)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+AF3 & +34.5\% (significant) & +15.2\% (significant) & +0.41
+(significant) \\
+MF & +12.6\% (significant) & +3.0\% (not significant) & +0.26
+(significant) \\
+Qwen2.5-Omni & +2.3\% (significant) & not significant & no power to
+detect \\
+Qwen3-Omni & +0.5\% (not significant) & not significant & +0.25
+(significant) \\
+\end{longtable}
+
+\textbf{Format (valid-output rate)}: only beat tracking changes.
+
+\begin{itemize}
+\tightlist
+\item
+  MF's P0 beat valid rate is 0.628: many rows write seconds as
+  \texttt{\textasciigrave{}0.31"}, which the rules do not accept (the
+  repository scorer still scores them). P1 follows the examples and
+  writes \texttt{0.31s}; the valid rate is 1.000 and the answers are
+  also shorter.
+\item
+  Qwen2.5-Omni's P0 beat valid rate is 0.472. 153 rows imitate the
+  \texttt{\textless{}time\_1\textgreater{}s} placeholder in the
+  instruction and write times inside angle brackets
+  (\texttt{\textless{}0.38\textgreater{}s,\ …}), which the repository
+  post-processing reduces to \texttt{s,\ s,\ …}. P1 follows the
+  examples; the valid rate is 1.000.
+\end{itemize}
+
+\subsection{4. What the native-template results can
+answer}\label{4-what-the-native-template-results-can-answer}
+
+\begin{itemize}
+\tightlist
+\item
+  Of the 16 native-template cells, only 4 (AF3 and MF on GTZAN and
+  GS\_key) change the task question; the other 12 change only the system
+  prompt or add a newline, so the test is weak.
+\item
+  None of the 4 models has a native beat template or dedicated time
+  tokens, so for beat tracking ``model-specific tokens'' can only be
+  answered at the level of ``native wrapper and question wording''.
+\item
+  Only cells labelled ``equivalent'' support the statement ``robust to
+  this change'': AF3 GTZAN P2, GS\_key P2a and beat P2, and Qwen3-Omni
+  GS\_key P2.
+\end{itemize}
+
+\subsection{5. Limitations}\label{5-limitations}
+
+\begin{itemize}
+\tightlist
+\item
+  Each cell has a single greedy decode, so the intervals do not include
+  decoding randomness.
+\item
+  Qwen3-Omni runs on vLLM; its absolute beat level and truncation rate
+  are not compared directly with the other models.
+\item
+  Beat scoring uses the repository's current parser (\texttt{95aa841},
+  which strips quotes and backticks around times). Under the old parser,
+  MF beat P1 − P0 is about +0.197 (now +0.085), in the same direction;
+  tests were not rerun under the old parser, so no label is given.
+\item
+  Truncation limits follow each model's adapter (512 for AF3 and MF,
+  1,024 for Q3 and Q25); MF beat P0 is affected by the limit.
+\end{itemize}
+
+\subsection{6. Decisions for you}\label{6-decisions-for-you}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Qwen2.5-Omni receives only the first 30 s of EMO clips}: the
+  repository adapter reads audio back with the default \texttt{end=30},
+  so only the first 30 s of the 45 s EMO clips are used.
+  Within-experiment comparisons are unaffected, but Qwen2.5-Omni's EMO
+  results in Table V of the paper are also affected. Fix it?
+\item
+  \textbf{Task-token positive control}: comparing a plain instruction
+  with Qwen-Audio's training-time task-token format on NSynth-Pitch
+  would test the claim in Section V.A.4 of the paper directly, and needs
+  additional GPU time. Do it?
+\end{enumerate}
+
+This report was revised after the final review (Gemini). Detailed
+numbers and the interpretation are in the results and analysis documents
+in the same folder (in Chinese).
+
+\end{document}

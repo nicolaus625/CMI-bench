@@ -1,0 +1,301 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  11pt,
+  a4paper,
+  landscape]{article}
+\usepackage{xcolor}
+\usepackage[margin=18mm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\usepackage{setspace}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+% Compiles with pdfLaTeX (Overleaf's default), XeLaTeX or LuaLaTeX.
+\ifPDFTeX
+  % Characters the utf8 input encoding does not map by default.
+  \DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+  \DeclareUnicodeCharacter{2265}{\ensuremath{\geq}}
+  \DeclareUnicodeCharacter{00D7}{\ensuremath{\times}}
+  \DeclareUnicodeCharacter{00B2}{\textsuperscript{2}}
+  \DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+  \DeclareUnicodeCharacter{2020}{\textdagger}
+  \DeclareUnicodeCharacter{03B3}{\ensuremath{\gamma}}
+  \DeclareUnicodeCharacter{0394}{\ensuremath{\Delta}}
+  \DeclareUnicodeCharacter{03BA}{\ensuremath{\kappa}}
+  \DeclareUnicodeCharacter{03C1}{\ensuremath{\rho}}
+\else
+  % XeLaTeX/LuaLaTeX: Latin Modern has no glyphs for these, so typeset them in math.
+  \catcode`≥=\active
+  \def≥{\ensuremath{\geq}}
+  \catcode`γ=\active
+  \defγ{\ensuremath{\gamma}}
+  \catcode`κ=\active
+  \defκ{\ensuremath{\kappa}}
+  \catcode`ρ=\active
+  \defρ{\ensuremath{\rho}}
+\fi
+\renewcommand{\arraystretch}{1.2}
+\definecolor{cmiCode}{HTML}{8A3B12}
+\let\cmiOldTexttt\texttt
+\renewcommand{\texttt}[1]{\textcolor{cmiCode}{\cmiOldTexttt{#1}}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\setstretch{1.2}
+\section{Class differences and bias analysis report (including class
+frequency)}\label{class-differences-and-bias-analysis-report-including-class-frequency}
+
+Project: CMI-bench; experiment: exp-004-bias-frequency; date: 14
+December 2026 (UTC)
+
+\subsection{1. Main findings}\label{1-main-findings}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Figure 3 of the paper needs correcting.} The old code matched
+  gold labels by substring, so ``male'' was also counted on ``female''
+  clips (782 male positives instead of the actual 264). With exact
+  matching, Audio-Flamingo's male ROC-AUC rises from 56.0 to 78.3 and
+  its male--female gap in Figure 3 essentially disappears; Qwen2-Audio's
+  male AUC instead falls (45.8 → 42.3). The basis for the claim in V.B.3
+  that Qwen2-Audio ``has high female ROC-AUC but low PR-AUC, so it lacks
+  calibration'' comes from the same error: after the fix, male PR-AUC
+  falls from 12.9 to 4.4, below the female 7.9; for all 4 pairs of
+  near-synonymous labels the female value is higher, so the reversal
+  disappears. Moreover, embedding cosine similarity is not a
+  probability, so this protocol cannot diagnose calibration in the first
+  place.
+\item
+  \textbf{Genre: the difference remains after controlling for training
+  frequency.} The AUC of the 8 world and traditional music labels is
+  0.15--0.18 lower than training frequency predicts (Qwen2-Audio,
+  Audio-Flamingo, Qwen3-Omni, all significant after Holm correction). In
+  the wording fixed in advance: there is a difference beyond the
+  training-frequency proxy, and this analysis cannot identify its source
+  (culture, acoustics, annotation or the lexical behaviour of the
+  embedding).
+\item
+  \textbf{Vocal gender}: after the fix, all three models have higher AUC
+  on female than on male labels (+0.05 to +0.12, significant), but the
+  gap is small for Audio-Flamingo.
+\item
+  \textbf{A ``Western bias'' in instruments is not supported}: the only
+  non-Western instrument label, bongo, has only 21 test positives, and
+  none of the three models shows a detectable difference from labels of
+  similar frequency.
+\item
+  \textbf{Frequency effect}: clear on these 40 instrument labels (the
+  more common in training, the higher the AUC), but under artist
+  resampling it does not generalise to other labels; it is weak on genre
+  and mixed in direction on MTT.
+\item
+  \textbf{Class differences on single-label tasks come mainly from
+  default answers}: e.g. Qwen3-Omni gives the same class on 100\% of
+  ArabAndalusian\_nawba rows, and Qwen2-Audio answers vocal\_fry on 99\%
+  of VocalSet rows.
+\end{enumerate}
+
+\textbf{Important caveat}: all between-group conclusions rely on BGE
+embedding scores. The planned second scorer (GTE, following the protocol
+in the repository's \texttt{evaluate.py}) fails in the current
+environment: when the answer is exactly the label name, GTE ranks only 1
+of 84 correctly while BGE ranks all of them correctly. So the
+possibility that the differences come from the lexical behaviour of the
+embedding cannot yet be ruled out.
+
+\subsection{2. What was done}\label{2-what-was-done}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Data}: answers of 12 models (original outputs of 11 old
+  models, plus Qwen3-Omni) on four multi-label tasks (MTT, MTG
+  instrument, genre, emotion), and single-label tasks such as GTZAN,
+  VocalSet, Nsynth and ArabAndalusian.
+\item
+  \textbf{Scoring}: BGE embeddings following the paper's protocol, with
+  gold labels matched exactly. Figure 3 was first reproduced with the
+  old logic (maximum difference 0.2 percentage points against a 1-point
+  threshold: passed).
+\item
+  \textbf{Intervals}: joint cluster bootstrap, B = 2,000. MTT is
+  resampled by source track and MTG by track, with artist resampling as
+  a sensitivity analysis.
+\item
+  \textbf{Frequency effect}: Spearman correlation and weighted
+  regression of per-label AUC on log(training positive rate), for each
+  model separately and as one pooled fit, plus two-level resampling of
+  labels and songs.
+\item
+  \textbf{Main test family}: 3 models × 2 tests (genre γ, gender ΔAUC),
+  Holm correction. The other 9 models are descriptive only.
+\item
+  \textbf{Single-label tasks}: per-class sample size, recall with Wilson
+  intervals, precision, and predicted vs. true class shares.
+\item
+  \textbf{Compute}: about 5.0 GPU-hours. The GTE step of the main job
+  timed out; with your agreement it was rerun for the 3 main-test models
+  only. The rerun succeeded, but diagnostics showed that GTE scoring
+  itself is invalid.
+\end{itemize}
+
+\subsection{3. Main results}\label{3-main-results}
+
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Model & Genre γ {[}95\%{]} & Gender ΔAUC {[}95\%{]} & bongo − matched
+group {[}95\%{]} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Qwen2-Audio & −0.175 {[}−0.196, −0.154{]} & +0.119 {[}+0.052, +0.184{]}
+& +0.068 {[}−0.078, +0.207{]} \\
+Audio-Flamingo & −0.179 {[}−0.201, −0.156{]} & +0.048 {[}+0.006,
++0.095{]} & −0.080 {[}−0.202, +0.047{]} \\
+Qwen3-Omni & −0.150 {[}−0.171, −0.129{]} & +0.058 {[}+0.025, +0.094{]} &
+−0.029 {[}−0.174, +0.118{]} \\
+\end{longtable}
+
+\begin{itemize}
+\tightlist
+\item
+  Genre γ keeps its direction under the phrase check (−0.157 to −0.185)
+  and under artist resampling (−0.105 to −0.172).
+\item
+  Among the other 9 old models (descriptive), genre γ is negative for
+  all, with 7 intervals excluding 0; gender ΔAUC has 7 intervals above
+  0.
+\end{itemize}
+
+\textbf{Frequency effect (pooled weighted slope over 12 models, song
+resampling)}: instrument +0.032 {[}+0.029, +0.034{]}, genre +0.004
+{[}+0.003, +0.005{]}, MTT −0.018 {[}−0.021, −0.014{]}. Under artist
+resampling, instrument is +0.018 {[}+0.013, +0.022{]} and genre +0.002,
+with an interval that includes 0.
+
+\textbf{Figure 3 before and after the fix (ROC-AUC, ×100)}
+
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Model & Label & Substring match & Exact match \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Audio-Flamingo & female & 80.5 & 80.0 \\
+Audio-Flamingo & male & 56.0 & 78.3 \\
+Audio-Flamingo & man & 49.5 & 77.4 \\
+Qwen2-Audio & female & 53.9 & 54.0 \\
+Qwen2-Audio & male & 45.8 & 42.3 \\
+Qwen2-Audio & female (PR-AUC) & 8.9 & 7.9 \\
+Qwen2-Audio & male (PR-AUC) & 12.9 & 4.4 \\
+\end{longtable}
+
+\subsection{4. Recommendations}\label{4-recommendations}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Redraw Figure 3 with exact matching, correct the statement about
+  Audio-Flamingo's male labels in V.B.3, and delete the claim that
+  Qwen2-Audio ``lacks calibration''.
+\item
+  Rephrase the genre conclusion as ``scores lower than training
+  frequency predicts'', not as a causal cultural bias.
+\item
+  Delete the instrument ``Western bias'' claim or make it descriptive,
+  and state the number of bongo positives.
+\item
+  Report the predicted class distribution for single-label tasks.
+\item
+  Tell Weixiong that the GTE branch of the repository's
+  \texttt{evaluate.py} scores close to random in the current
+  environment. A second embedding check would require fixing it or
+  switching to another embedding model, which needs a separate decision.
+\end{enumerate}
+
+\subsection{5. Limitations}\label{5-limitations}
+
+\begin{itemize}
+\tightlist
+\item
+  Only one valid embedding scorer (BGE).
+\item
+  Training frequencies come from the MTG and MTT training splits; they
+  are a proxy, not the frequencies in each model's actual pretraining
+  corpus, and whether each model was trained on these two datasets was
+  not checked model by model.
+\item
+  Skipping long ArabAndalusian audio leaves 3 classes missing.
+\item
+  Qwen3-Omni's outputs come from Weixiong's run, whose inference setting
+  differs from the old models'; generational comparisons can only speak
+  of differences between two run settings.
+\end{itemize}
+
+This report was revised after the final review (Gemini). Detailed
+numbers and the interpretation are in the results and analysis documents
+in the same folder (in Chinese).
+
+\end{document}
