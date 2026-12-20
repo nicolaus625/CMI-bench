@@ -1,3 +1,5 @@
+% !TEX program = xelatex
+% Compile with XeLaTeX. On Overleaf: Menu > Settings > Compiler > XeLaTeX (the default pdfLaTeX fails).
 % Options for packages loaded elsewhere
 \PassOptionsToPackage{unicode}{hyperref}
 \PassOptionsToPackage{hyphens}{url}
@@ -11,6 +13,7 @@
 \usepackage{amsmath,amssymb}
 \setcounter{secnumdepth}{-\maxdimen} % remove section numbering
 \usepackage{iftex}
+\RequireXeTeX % CJK line breaking below uses XeTeX primitives
 \ifPDFTeX
   \usepackage[T1]{fontenc}
   \usepackage[utf8]{inputenc}
@@ -23,9 +26,14 @@
 \usepackage{lmodern}
 \ifPDFTeX\else
   % xetex/luatex font selection
-    \setmainfont[BoldFont=Noto Sans SC Bold,AutoFakeSlant=0.15]{Noto Sans SC}
-    \setsansfont[BoldFont=Noto Sans SC Bold,AutoFakeSlant=0.15]{Noto Sans SC}
-    \setmonofont[BoldFont=Noto Sans SC Bold,AutoFakeSlant=0.15]{Noto Sans SC}
+    % Body font: Noto Sans SC if installed, else Noto Sans CJK SC (installed on Overleaf),
+    % else FandolHei (ships with TeX Live).
+    \newcommand{\cmiSetFonts}[2]{\setmainfont[#1]{#2}\setsansfont[#1]{#2}\setmonofont[#1]{#2}}
+    \IfFontExistsTF{Noto Sans SC}{%
+      \cmiSetFonts{AutoFakeSlant=0.15}{Noto Sans SC}}{%
+    \IfFontExistsTF{Noto Sans CJK SC}{%
+      \cmiSetFonts{AutoFakeSlant=0.15}{Noto Sans CJK SC}}{%
+      \cmiSetFonts{Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,AutoFakeSlant=0.15}{FandolHei}}}
 \fi
 % Use upquote if available, for straight quotes in verbatim environments
 \IfFileExists{upquote.sty}{\usepackage{upquote}}{}
@@ -59,7 +67,7 @@
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 % Chinese typesetting for pandoc's default LaTeX template under XeLaTeX (compile with xelatex).
 % CJK line breaking comes from XeTeX's ICU line breaker, so neither xeCJK nor ctex is needed.
-% The body font is Noto Sans SC (SIL OFL 1.1); install it, or change the \setmainfont, \setsansfont and \setmonofont lines.
+% The body font is chosen near the top of the preamble (\cmiSetFonts), with fallbacks.
 \XeTeXlinebreaklocale "zh"
 \XeTeXlinebreakskip = 0pt plus 1pt minus 0.1pt
 \renewcommand{\arraystretch}{1.2}
