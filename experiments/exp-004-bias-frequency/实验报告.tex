@@ -1,0 +1,251 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  11pt,
+  a4paper,
+  landscape]{article}
+\usepackage{xcolor}
+\usepackage[margin=18mm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+    \setmainfont[BoldFont=Noto Sans SC Bold,AutoFakeSlant=0.15]{Noto Sans SC}
+    \setsansfont[BoldFont=Noto Sans SC Bold,AutoFakeSlant=0.15]{Noto Sans SC}
+    \setmonofont[BoldFont=Noto Sans SC Bold,AutoFakeSlant=0.15]{Noto Sans SC}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\usepackage{setspace}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+% Chinese typesetting for pandoc's default LaTeX template under XeLaTeX (compile with xelatex).
+% CJK line breaking comes from XeTeX's ICU line breaker, so neither xeCJK nor ctex is needed.
+% The body font is Noto Sans SC (SIL OFL 1.1); install it, or change the \setmainfont, \setsansfont and \setmonofont lines.
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip = 0pt plus 1pt minus 0.1pt
+\renewcommand{\arraystretch}{1.2}
+% The mono font is the same CJK sans as the body, so colour inline code.
+\usepackage{xcolor}
+\definecolor{cmiCode}{HTML}{8A3B12}
+\let\cmiOldTexttt\texttt
+\renewcommand{\texttt}[1]{\textcolor{cmiCode}{\cmiOldTexttt{#1}}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\setstretch{1.2}
+\section{类别差异与偏差分析报告（含类别频率）}\label{ux7c7bux522bux5deeux5f02ux4e0eux504fux5deeux5206ux6790ux62a5ux544aux542bux7c7bux522bux9891ux7387}
+
+项目：CMI-bench　实验：exp-004-bias-frequency　日期：2026 年 12 月 14
+日（UTC）
+
+\subsection{一、主要结论}\label{ux4e00ux4e3bux8981ux7ed3ux8bba}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{论文图 3 需要更正。} 旧代码用子串判断标准标签，``male''
+  也算到了 ``female'' 的片段上（男声正例 782 个，实际 264
+  个）。改成精确匹配后，Audio-Flamingo 的男声 ROC-AUC 从 56.0 升到
+  78.3，图 3 中它的男女差距基本消失；Qwen2-Audio 的男声 AUC
+  反而下降（45.8 → 42.3）。V.B.3 中 Qwen2-Audio``女声 ROC-AUC 高、PR-AUC
+  低，所以缺乏校准''的依据也来自同一错误：修正后男声 PR-AUC 从 12.9 降到
+  4.4，低于女声 7.9，4
+  对近义标签都是女声高，反向现象消失。而且嵌入余弦不是概率，这一协议本来就不能诊断校准。
+\item
+  \textbf{流派：控制训练频次后差异仍在。} 世界音乐和传统 8 个标签的 AUC
+  比训练频次所预期的低
+  0.15--0.18（Qwen2-Audio、Audio-Flamingo、Qwen3-Omni，Holm
+  校正后都显著）。按事先写定的口径：在训练频次代理之外仍有差异，其来源（文化、声学、标注或嵌入的词法）本分析不能识别。
+\item
+  \textbf{人声性别}：修正后，三个模型都是女声标签的 AUC 高于男声（+0.05
+  到 +0.12，显著），但 Audio-Flamingo 的差距很小。
+\item
+  \textbf{乐器的``西方偏差''没有得到支持}：唯一的非西方乐器标签 bongo
+  只有 21 个测试正例，三个模型与频次相近的标签相比都没有可检出的差异。
+\item
+  \textbf{频率效应}：在这 40 个乐器标签上明确（训练中越常见，AUC
+  越高），但按艺人重抽时不能推广到其他标签；在流派上很弱，在 MTT
+  上方向不一。
+\item
+  \textbf{单标签任务的类别差异主要来自默认答案}：例如 Qwen3-Omni 在
+  ArabAndalusian\_nawba 上 100\% 的行都答同一个类，Qwen2-Audio 在
+  VocalSet 上 99\% 答 vocal\_fry。
+\end{enumerate}
+
+\textbf{重要保留}：所有组间结论都依赖 BGE
+嵌入打分。计划中的第二种打分（GTE，按仓库 \texttt{evaluate.py}
+的协议）在当前环境下失效：回答就是标签名时，84 条中 GTE 只排对 1 条，BGE
+全部排对。所以``差异来自嵌入的词法''这一可能还不能排除。
+
+\subsection{二、做了什么}\label{ux4e8cux505aux4e86ux4ec0ux4e48}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{数据}：12 个模型（11 个旧模型的原输出和 Qwen3-Omni）在
+  MTT、MTG 乐器、流派、情绪四个多标签任务上的回答，以及
+  GTZAN、VocalSet、Nsynth、ArabAndalusian 等单标签任务。
+\item
+  \textbf{打分}：按论文的协议用 BGE
+  嵌入，标准标签改为精确匹配。先用旧逻辑复现图 3（最大差 0.2
+  个百分点，门槛 1 个百分点，通过）。
+\item
+  \textbf{区间}：联合簇 bootstrap，B = 2,000。MTT 按源曲目重抽，MTG
+  按曲目重抽，并按艺人重抽作敏感性分析。
+\item
+  \textbf{频率效应}：逐标签 AUC 与 log(训练正例率) 的 Spearman
+  相关和加权回归，每个模型分别做，再做一个合并拟合；另做标签与歌曲两层重抽。
+\item
+  \textbf{主检验族}：3 个模型 × 2 个检验（流派 γ、性别 ΔAUC），Holm
+  校正。其余 9 个模型只作描述。
+\item
+  \textbf{单标签任务}：各类的样本数、召回率及 Wilson
+  区间、精确率、预测比例与真实比例。
+\item
+  \textbf{算力}：约 5.0 卡时。正式任务的 GTE 一步超时；经你同意，只为 3
+  个主检验模型重跑，重跑成功，但诊断发现 GTE 打分本身无效。
+\end{itemize}
+
+\subsection{三、主要结果}\label{ux4e09ux4e3bux8981ux7ed3ux679c}
+
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+模型 & 流派 γ {[}95\%{]} & 性别 ΔAUC {[}95\%{]} & bongo − 匹配组
+{[}95\%{]} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Qwen2-Audio & −0.175 {[}−0.196, −0.154{]} & +0.119 {[}+0.052, +0.184{]}
+& +0.068 {[}−0.078, +0.207{]} \\
+Audio-Flamingo & −0.179 {[}−0.201, −0.156{]} & +0.048 {[}+0.006,
++0.095{]} & −0.080 {[}−0.202, +0.047{]} \\
+Qwen3-Omni & −0.150 {[}−0.171, −0.129{]} & +0.058 {[}+0.025, +0.094{]} &
+−0.029 {[}−0.174, +0.118{]} \\
+\end{longtable}
+
+\begin{itemize}
+\tightlist
+\item
+  流派 γ 在词组核对（−0.157 到 −0.185）和按艺人重抽（−0.105 到
+  −0.172）下方向不变。
+\item
+  其余 9 个旧模型（描述）中，流派 γ 全部为负，其中 7 个区间不含 0；性别
+  ΔAUC 有 7 个区间在 0 以上。
+\end{itemize}
+
+\textbf{频率效应（12 个模型合并的加权斜率，按歌曲重抽）}：乐器 +0.032
+{[}+0.029, +0.034{]}，流派 +0.004 {[}+0.003, +0.005{]}，MTT −0.018
+{[}−0.021, −0.014{]}。按艺人重抽时乐器为 +0.018 {[}+0.013,
++0.022{]}，流派为 +0.002，区间含 0。
+
+\textbf{图 3 修正前后（ROC-AUC，百分制）}
+
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+模型 & 标签 & 子串判断 & 精确匹配 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Audio-Flamingo & female & 80.5 & 80.0 \\
+Audio-Flamingo & male & 56.0 & 78.3 \\
+Audio-Flamingo & man & 49.5 & 77.4 \\
+Qwen2-Audio & female & 53.9 & 54.0 \\
+Qwen2-Audio & male & 45.8 & 42.3 \\
+Qwen2-Audio & female（PR-AUC） & 8.9 & 7.9 \\
+Qwen2-Audio & male（PR-AUC） & 12.9 & 4.4 \\
+\end{longtable}
+
+\subsection{四、建议}\label{ux56dbux5efaux8bae}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  按精确匹配重画图 3，更正 V.B.3 中关于 Audio-Flamingo 男声的叙述，删去
+  Qwen2-Audio``缺乏校准''的说法。
+\item
+  流派结论改为``得分低于训练频次所预期的水平''，不写成因果的文化偏差。
+\item
+  乐器的``西方偏差''删去或改为描述，并列出 bongo 的正例数。
+\item
+  单标签任务报告预测分布。
+\item
+  告知 Weixiong：仓库 \texttt{evaluate.py} 的 GTE
+  分支在当前环境下打分接近随机。若需要第二种嵌入的核对，需要先修复它或换一个嵌入模型，这需要另行决定。
+\end{enumerate}
+
+\subsection{五、局限}\label{ux4e94ux5c40ux9650}
+
+\begin{itemize}
+\tightlist
+\item
+  只有 BGE 一种有效的嵌入打分。
+\item
+  训练频次来自 MTG、MTT
+  的训练划分，只是代理，不是模型真实预训练语料里的频次；各模型是否用这两个数据集训练过，没有逐一核查。
+\item
+  ArabAndalusian 跳过长音频后缺了 3 个类别。
+\item
+  Qwen3-Omni 的输出来自 Weixiong
+  的运行，与旧模型的推理设置不同，代际比较只能说两次运行设置之间的差异。
+\end{itemize}
+
+本报告已按最终审阅（Gemini）修改。详细数字见
+\texttt{实验结果.md}，判读见 \texttt{实验分析.md}。
+
+\end{document}
